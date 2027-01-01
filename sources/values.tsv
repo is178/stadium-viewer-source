@@ -1,0 +1,832 @@
+スタジアム	値の場所	種類	掲載元	資料のページ	説明
+埼玉スタジアム2002	/dims/row_depth	図や空中写真から計測	maps.gsi.go.jp		列の間隔。席が1つずつ描かれた座席図の縮尺を、列の間隔が 0.85 m になるように決めた。角度の合計が 90.00 度で閉じ、前の壁の位置が航空写真と 0.3 m 以内で合う。 2027-01-01 に国土地理院の空中写真3枚に重ねると、屋根の無い南北の1階で、縮尺は 1.000〜1.008 倍。メインとバックは屋根と影で決まらない。
+埼玉スタジアム2002	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。ほかのスタジアムと同じ値。
+埼玉スタジアム2002	/roof	写真から（一部は推定）	maps.gsi.go.jp		
+埼玉スタジアム2002	/parts/outside	推定	このサイト		スタジアムの外の地面。 外の地面。席からはほとんど見えないので、高さと広さは決めの値
+埼玉スタジアム2002	/parts/mouth	推定	このサイト		出入口の天井と、1列目の前の壁の下。 1列目の前の壁の下と、出入口の天井。暗くて形は読めない
+埼玉スタジアム2002	/parts/inside	推定	このサイト		出入口の奥の、明るい壁。 出入口の奥。写真では暗いので、奥行きは決めの値（4.5 m と、隅の出入口は 24 m）
+埼玉スタジアム2002	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		空中写真から。
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/dims/pitch_length	図や空中写真から計測	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	サッカーの試合で使う標準の長さ。国土地理院の空中写真で白線と合うことを確かめた。
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/dims/pitch_width	図や空中写真から計測	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	サッカーの試合で使う標準の幅。国土地理院の空中写真で白線と合うことを確かめた。
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/dims/eye_height_seated	推定	このサイト		足もとの床から、座った人の目まで。ほかのスタジアムと同じ値。
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/dims/eye_height_standing	推定	このサイト		足もとの段から、立った人の目まで。サイドスタンドの1階は椅子が無い。
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/lines	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/lines/bowl	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/lines/main	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/	メイン。南から北へ。1階の前の壁の、ピッチ側の面の線。まっすぐ 80.2 m と、両端の半径 60.25 m の弧。航空写真の壁の足元と、撮影位置の分かる写真9枚から（中央 ±0.2 m、両端 ±1 m）。左右対称とみなした。
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main	写真に合わせた	maps.gsi.go.jp		メインの、席のほかの寸法。撮影位置の分かる写真と航空写真から。
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/front_wall	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/risers1	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/risers2	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/chair	写真に合わせた（一部は推定）	maps.gsi.go.jp		間隔は中央の区画で数えた（1区画 8〜9席）。背の高さは仮定
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/main1_back	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/main1_white_boards	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/terraces	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/centre_box	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/wood_box_seats	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/north_platforms	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/front_wall_gates	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/main2_front	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/overhang	写真に合わせた	maps.gsi.go.jp		2階の前の縁は、1階の L列（s 9.6）の真上
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/main2_walkway	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/stairs2	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/pitchside_seats	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/tunnel	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/step_front	写真に合わせた	maps.gsi.go.jp		段の前の面は、椅子の真ん中（rows の s）から 0.55 m 前。risers1・risers2 と同じ
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/under_wall	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/low_edge	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/ends	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/back1_wall	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/white_board_sizes	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/concourse	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/under_columns	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/centre_detail	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/side_walls	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/main2_details	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/main1_desk_top	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/main/ramp_floor	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/roof/main	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex	写真に合わせた	maps.gsi.go.jp		メインの、席のほかの寸法。撮影位置の分かる写真と航空写真から。
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/north_ramp_wall	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/main2_back	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/press	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/booth_north	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/booth_south	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/upper_box	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/gap_south	写真に合わせた	maps.gsi.go.jp		図面のサイドの壁の端との差。間に外階段
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/box	写真に合わせた（一部は推定）	maps.gsi.go.jp		4・5階の箱。まっすぐな箱なので、w は x＋80.69（弧の所でも曲げない）。z は下の黒い縁、敷居、窓枠の下、窓枠の上。奥の s 26 と、屋根に隠れる上の端は推定
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/window_low	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/corridor	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/balcony	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/box_seats	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/black	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/deck	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/booths	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/rear	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/posts	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/shade_north	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/stair_north	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/ends	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/gap	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/ramp	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/end_wall	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/green_fence	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/annex/speakers	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/ground	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/ground/track	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/ground/aerial_main_side	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/ground/sector	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/ground/javelin	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/shell/ground/covers	写真に合わせた	maps.gsi.go.jp		
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/parts/track	写真から	maps.gsi.go.jp		青い陸上トラックの走路、8レーンと白い線。 まっすぐな延びは、メイン側は北、バック側は南だけ
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/parts/sandpit	写真から	maps.gsi.go.jp		砂場と青い覆い。バック側に2つ、メイン側に2つ
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/parts/land	推定	このサイト		スタンドの外の地面。 隙間から少し見えるだけで、写真では舗装か草か読めない所が多い
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/parts/town	推定	このサイト		地平線の低い家並み。 上の階の席からしか見えず、写った写真が無い
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/parts/sector	写真から	maps.gsi.go.jp		北のゴール裏の、砲丸投げの落下域。灰色の扇形の床
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		空中写真から。
+Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	web/stadiums/todoroki/geometry.js の visitors.bowl（バック側の、ビジター席の境）	推定	このサイト		写真では、日によって境の位置が違う。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/place	図や空中写真から計測	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	ピッチの中央と、+x（ビジターのゴール）の向き。真北から時計回り。国土地理院の2019年の航空写真（約0.48 m/画素）の白線の全部に、長方形を一度に当てた。白線の大きさは 104.86 × 67.77 m と出たので、105 × 68 とした。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。ほかのスタジアムと同じ値。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/eye_height_standing	推定	このサイト		立った人の目の高さ（段の上の面から）。身長 1.7 m の人とした。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/chair_width	推定	このサイト		椅子の幅。横の間隔は、写真でバック・MR の1〜15列・ビジター指定席が 0.435〜0.445 m、サンライズが約 0.453 m だったので、それより少し細い値にした。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/seat_height	推定	このサイト		床から座面まで。椅子の足もとの床と座面が、同じ写真で測れる所が無かった。座面の高さは写真から測ってあり、床は、この値を引いて出した。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/row_depth_ss	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	SS の1〜10列。11列から後ろは 0.745。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/row_depth_mr	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	MR の1〜7列。8〜15列は 0.762、16〜29列は 0.785、28列と29列の間は 0.795。ビジター指定席は 0.764。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/row_depth_back	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	バックの1〜7列。8〜16列は 0.76、17〜24列は 0.786。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/row_depth_sunrise	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	サンライズシートの1〜7列。8〜15列は 0.745。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/row_depth_terrace	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	柏熱地帯の段の奥行き。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/row_depth_away	図や空中写真から計測	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	ビジターゴール裏の段の奥行き。11段の線が航空写真に見える。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/stand_place	写真に合わせた	maps.gsi.go.jp		立見の1人分の幅。手すりの柱の間隔 0.92 m の半分で、段の白い印の間隔とも合う。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/seat_front	推定	このサイト		椅子の真ん中（席の表の at）から、座面のピッチ側の縁まで。写真で測ったのは縁の方。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/decks/ss	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	at はピッチの中央から椅子の真ん中までの長さ（座面のピッチ側の縁 + 0.25 m）。床は、写真で測った座面の縁の高さ − 0.41 m。列の数（20）は変えていない。1〜10列と11列から後ろは、別の段（10列と11列の間に横の通路）。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/decks/mr	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	
+三協フロンテア柏スタジアム（日立柏サッカー場）	/decks/visitor	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	
+三協フロンテア柏スタジアム（日立柏サッカー場）	/decks/back	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	
+三協フロンテア柏スタジアム（日立柏サッカー場）	/decks/sunrise	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	
+三協フロンテア柏スタジアム（日立柏サッカー場）	/decks/terrace	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	
+三協フロンテア柏スタジアム（日立柏サッカー場）	/decks/away	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	
+三協フロンテア柏スタジアム（日立柏サッカー場）	/decks/corner	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	at と向き（45度）は航空写真から。床は、椅子の背もたれの上端（1列目 6.31〜6.42、3列目 7.34〜7.46）から 0.77 m 引いた。視線の開きが 12 度しか無く、±0.2 m ほど動く。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/fronts	見出し			前の壁、手すり、柵。at はピッチの中央からの長さ、top は上端の高さ、foot は下端の高さ（書いていない物は、測っていない）、right と left は座って右と左の端（席の表の u と同じ向き）。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/fronts/items/mr_wall	写真に合わせた	maps.gsi.go.jp		15列の後ろの灰色の壁。横の位置は航空写真から。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/walks	見出し			横の通路。after の列と、その次の列の間。at は通路の前と後ろの縁（ピッチの中央からの長さ）、floor は床の高さ。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/origins	見出し			
+三協フロンテア柏スタジアム（日立柏サッカー場）	/origins/seats	写真に合わせた	maps.gsi.go.jp		席の番号と並びは座席図から読んだ事実。位置（u）は図からではなく、写真と国土地理院の空中写真から。柏熱地帯の番号は、手すりと白い印の間隔からこのサイトで付けた。柏熱地帯の6〜9列のメイン側の端（u 47.7）は、写真では約 44 m に見え、合っていない。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/seats	写真に合わせた	maps.gsi.go.jp		
+三協フロンテア柏スタジアム（日立柏サッカー場）	/shell/roof	写真から	commons.wikimedia.org、maps.gsi.go.jp		屋根、照明の柱、大型画面と、スタンドの後ろの壁より上で空を切る物。座標はピッチの座標（m）。後ろの壁そのものは shell.stands、外の木と建物は shell.rooms。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/shell/roof/screen	写真に合わせた	commons.wikimedia.org		items は [y の端, y の端, 上半分の色, 下半分の色]。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/shell/roof/visitor	写真に合わせた	maps.gsi.go.jp、commons.wikimedia.org		
+三協フロンテア柏スタジアム（日立柏サッカー場）	/shell/roof/back/towers	写真に合わせた（一部は推定）	maps.gsi.go.jp		
+三協フロンテア柏スタジアム（日立柏サッカー場）	/shell/rooms	写真から	maps.gsi.go.jp		SS の建物と1階、ベンチ、スタンドの側面、ピッチのまわりの板と床、外に見える物。x・y・z はピッチの座標（m）。[a, b] は端から端。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/shell/rooms/far	写真から	maps.gsi.go.jp		
+三協フロンテア柏スタジアム（日立柏サッカー場）	/shell/stands	見出し			客席の段、後ろの壁、出入口の口。u・s・z は板の上の場所（m）。列の段と通路の位置は席の表から計算し、ここには席の表に無い寸法だけを置く。
+三協フロンテア柏スタジアム（日立柏サッカー場）	/shell/stands/rear	写真から	maps.gsi.go.jp		
+三協フロンテア柏スタジアム（日立柏サッカー場）	/shell/stands/terrace_end	写真から（一部は推定）	maps.gsi.go.jp		
+三協フロンテア柏スタジアム（日立柏サッカー場）	/parts/screen_main	写真から	commons.wikimedia.org		大型画面、1つ。8.5 × 5.7、上に赤い帯、白い箱の奥行き 1.35
+三協フロンテア柏スタジアム（日立柏サッカー場）	/parts/screen_side_boards	写真から	commons.wikimedia.org		大型画面のわきの板、4枚、3 × 約6
+三協フロンテア柏スタジアム（日立柏サッカー場）	/parts/screen_speakers	写真から	commons.wikimedia.org		大型画面のわきの黒いスピーカー、2つ
+三協フロンテア柏スタジアム（日立柏サッカー場）	/parts/corner_band_back	推定	このサイト		コーナーの帯の裏と、上下の縁。 裏の写真が無い。灰色とした
+三協フロンテア柏スタジアム（日立柏サッカー場）	/parts/gate_away_v2	写真から	maps.gsi.go.jp		V2の黄の階段。同じ向きの2本が並ぶ。奥の1本は最後列の床（z 3.3）へ、手前の1本は踊り場（z 2.1）へ上がり、そこから短い段で 9・10 列へつながる。 横の位置と下の端は、2019年の航空写真から
+三協フロンテア柏スタジアム（日立柏サッカー場）	/parts/far_ground	推定	このサイト		外の地面。z およそ0、アスファルトと土の灰。スタンドのすき間の奥にだけ見える。 スタンドのすき間の奥に少し写るだけで、高さは芝と同じ z0 と仮に置いた
+三協フロンテア柏スタジアム（日立柏サッカー場）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		2019年の空中写真の白線から。/place と同じ値。
+豊田スタジアム	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。ほかのスタジアムと同じ値。写真には人が写っておらず、撮った人の姿勢も分からないので、写真からは決められない。
+豊田スタジアム	/shell/chairs	写真から（一部は推定）	commons.wikimedia.org		
+豊田スタジアム	/shell/roof	写真から	commons.wikimedia.org		x と y はピッチの中央からの絶対値（m）、z はピッチの面から。メインとバック、南と北は鏡に映した同じ形で、片側にだけある物は、その節に書く。高さの誤差は ±0.5 m。
+豊田スタジアム	/shell/roof/deck	写真から	commons.wikimedia.org		front は屋根の面の先の縁の |y| で、高さは truss.top。rear は後ろの縁 [x, y, z]。x 67 から先は、隅 (88, 67) を通って先の骨の上へ斜めに切れる。purlins は左右の桁の |y| の、最初・間隔・数。beam と purlin は [幅, 深さ]。
+豊田スタジアム	/shell/roof/truss	写真から（一部は推定）	commons.wikimedia.org		top と low は、上の線と下の線の節 [x, z]。y は2つの線の |y|。南北の端は tip [x, y, z] の1点に集まる（北は見えないので、南と同じと置いた）。back は、下の節から屋根の側へ出る細い材が届く |y|。wide は太さ（上の線、下の線、斜め材、屋根の側の材）。
+豊田スタジアム	/shell/roof/second	写真から	commons.wikimedia.org		下の線の真下に添う2本目の管。北半分だけ（x −4.5 から）。
+豊田スタジアム	/shell/roof/rail	写真から	commons.wikimedia.org		開閉屋根が走るレール。南の先では、縁より先へ tail の x まで、低い所を伸びる。posts は、先の骨の上に載せる短い柱の x。
+豊田スタジアム	/shell/roof/tip_cable	写真から	commons.wikimedia.org		南の先だけ。[x, y, z] の上と下。
+豊田スタジアム	/shell/roof/keel	写真から	commons.wikimedia.org		席の上を前後に渡る弓なりの骨。at は屋根の面での x、low は [下の線の x, [[|y|, z], …]]。ends は屋根の面に付く |y|。web は斜め材が付く |y| の最初と間隔。
+豊田スタジアム	/shell/roof/back	写真から	commons.wikimedia.org		
+豊田スタジアム	/shell/roof/walk	写真から	commons.wikimedia.org		点検の通路。front は先の骨の中の床 [x, z]、back は裏の横の通路（屋根の面から下げる長さ drop）、lamp は裏の灯を載せる通路の床 [x, z]。wide は床の幅。boxes は通路に立つ盤の x、speakers は南の先の黒い箱の x。
+豊田スタジアム	/shell/roof/hung	写真から	commons.wikimedia.org		先の骨から下がる物。cages は籠の [x, 真ん中の z]（−97 は南だけ）、arms は弓なりの白い腕の [x, 下の z, 上の z]、black は黒い細長い物の [x, y, 下の z, 上の z, 幅]（メインだけ）。
+豊田スタジアム	/shell/roof/mast	写真から	commons.wikimedia.org		
+豊田スタジアム	/shell/roof/stay	写真から	commons.wikimedia.org		
+豊田スタジアム	/shell/roof/beam	写真から	commons.wikimedia.org		四隅の、柱の後ろを通って両どなりの壁をつなぐ黒い横棒。side は北・南の側、long はメイン・バックの側の端。hooks は、下の支えの、side からの割合。rail は、上に張った細い線の、梁の上からの高さ。
+豊田スタジアム	/shell/roof/fold	写真から	commons.wikimedia.org		北にたたまれた開閉屋根。tubes は布の管13本の [x, 中央の下の z, 端の先の z]。end は管の端の |y|（1本目と13本目）、arm は腕の外の端の |y|。rise は、端と中央の間で下の線が上がる分。
+豊田スタジアム	/shell/roof/skirt	写真から	commons.wikimedia.org		前垂れ。foot は下の縁 [|y|, x, z]、crest は上の端の高さ [|y|, z]、corner は両端の上の角の |y|。section は、下から上への [x のずれ, 高さの割合]。前へのふくらみは、端へ行くほど消える。
+豊田スタジアム	/shell/roof/bogie	写真から	commons.wikimedia.org		いちばん奥の車輪の台車。
+豊田スタジアム	/shell/roof/bridge	写真から	commons.wikimedia.org		北の鉄骨の橋。top は上の線 [|y|, z]、mesh は斜め材の間隔。
+豊田スタジアム	/shell/roof/lamps	写真から	commons.wikimedia.org		
+豊田スタジアム	/shell/roof/screen_north	写真から	commons.wikimedia.org		北の大型画面。橋から吊る。南を向く。y と z は光る面。panel は時計の付いた白い板の y、clocks は時計の [z, 径]、digit は数字の窓の [z, 幅, 高さ]。
+豊田スタジアム	/shell/roof/cover	写真から（一部は推定）	commons.wikimedia.org		日かげの計算に使う、上からふさぐ物。through は日を通す割合。たたまれた布は二重の膜が何枚も重なるので、ほとんど通さない（推定）。
+豊田スタジアム	/shell/stands	写真から	commons.wikimedia.org		
+豊田スタジアム	/shell/stands/walls	写真から	commons.wikimedia.org		
+豊田スタジアム	/shell/stands/side	写真から	commons.wikimedia.org		
+豊田スタジアム	/shell/stands/diagonal	写真から	commons.wikimedia.org		3枚目の壁の両端の、4F の通路から 3F の最後の列の後ろへ下りる階段の、斜めの白い壁。上の縁の [|u|, z]。
+豊田スタジアム	/shell/stands/centre	写真から	commons.wikimedia.org		メイン中央。pits は、席の中の口の前の [u, u]、床は floor_row 列の床、面は s（|y| 62.6）、lintel は白いまぐさの z。terraces は、記者席とスーパールームの前の、席の印から前の端・後ろの端までの長さ。
+豊田スタジアム	/shell/rails	写真から	commons.wikimedia.org		
+豊田スタジアム	/shell/rails/side	写真から	commons.wikimedia.org		gate は、縦の通路の正面の2枚の扉の幅と、下・中の横棒の高さ。柱は、扉から first、その先は gap ごと。
+豊田スタジアム	/shell/rails/leg	写真から	commons.wikimedia.org		両サイドの1階の、通路のいちばん下の両脇の短い柱。
+豊田スタジアム	/shell/rails/back	写真から（一部は推定）	commons.wikimedia.org		
+豊田スタジアム	/shell/rails/tier	写真から（一部は推定）	commons.wikimedia.org		
+豊田スタジアム	/shell/rails/main_36	写真から	commons.wikimedia.org		メインの36列の前の手すりの、tier と違う所。high と silver は、壁の上（dims.wall_36_top_main）から。上の棒の線は写真と 1 画素以内で合い、高さと前後は、その線の上で、列の床から 1.15（バックの 44列の前と同じ高さ）になる所に決めた。柱の間隔 1.05、5本で1枚、継ぎ目の2本の間 0.30 も、写真から出した値が tier とほぼ同じ。
+豊田スタジアム	/shell/rails/stair	写真から（一部は推定）	commons.wikimedia.org		口の通路の両脇（rail_gate_stair）と、席の切り欠きの上と両脇（rail_gate_top）。under は、銀の細い棒が上の棒より下がる長さ。over は、切り欠きの上の低い壁か板の上の縁から。
+豊田スタジアム	/shell/rails/exit	写真から	commons.wikimedia.org		メインの選手口のまわりと、四隅の1階の端。中央の壁の形は shell.rooms.gate。last は、隅で上がる終わりの列。 高さは front.top にそろえる。
+豊田スタジアム	/shell/rails/ledge	写真から	commons.wikimedia.org		両サイドの壁の、灰色の板の上の手すり。
+豊田スタジアム	/shell/rails/concourse	写真から	commons.wikimedia.org		低い層の後ろの黒い手すり。s は 1F後 の板の値。bays は、バックの壁のくぼみ（shell.rooms.concourse.recess）の前。corner は、両サイドの板の u と、屋根の柱の足で切れる所。
+豊田スタジアム	/shell/rails/lamps	写真から（一部は推定）	commons.wikimedia.org		
+豊田スタジアム	/shell/rails/projector	写真から	commons.wikimedia.org		バックの帯の両端の、投光器のような機械。灰色の板、黒い箱、白い筒。形は写真の画素が粗く、おおよそ。
+豊田スタジアム	/shell/rooms	写真から	commons.wikimedia.org		
+豊田スタジアム	/shell/rooms/concourse	写真から（一部は推定）	commons.wikimedia.org		
+豊田スタジアム	/shell/rooms/corner	写真から（一部は推定）	commons.wikimedia.org		
+豊田スタジアム	/shell/rooms/gate	写真から	commons.wikimedia.org		選手の出入口。walls は両わきの白い壁の、扉の側と芝の側の端。上の縁は、芝の側 low から扉の側 high へ上がる。
+豊田スタジアム	/shell/rooms/bench	写真から	commons.wikimedia.org		
+豊田スタジアム	/shell/rooms/carts	写真から（一部は推定）	commons.wikimedia.org		四隅の壁の前の、車輪の付いた黒い台車。形は画素が粗いので推定。
+豊田スタジアム	/shell/match	写真から（一部は推定）	commons.wikimedia.org		
+豊田スタジアム	/parts/seat_red_arm	写真から	commons.wikimedia.org		赤い跳ね上げ椅子（肘掛けあり）。メインとバックの1〜3階と、1階の貴賓席
+豊田スタジアム	/parts/seat_red_plain	写真から	commons.wikimedia.org		赤い跳ね上げ椅子（肘掛けなし）。メインとバックの4階
+豊田スタジアム	/parts/seat_letters	写真から	commons.wikimedia.org		4階の、TOYOTA の字に並ぶ明るい灰の椅子。 番号はバックで1席ずつ読み、メインは同じ並びとした
+豊田スタジアム	/parts/seat_pink	写真から	commons.wikimedia.org		桃色の一体の椅子。両サイド
+豊田スタジアム	/parts/seat_white_side	写真から	commons.wikimedia.org		青みの白の一体の椅子。南の2階の、大型画面の両脇
+豊田スタジアム	/parts/seat_number	写真から	commons.wikimedia.org		赤い椅子の背の裏の、番号の札。 灰の札だけで、数字は書いていない
+豊田スタジアム	/parts/roof_deck	写真から	commons.wikimedia.org		メインとバックの弓なりの屋根の面。両端は三角に細る。2枚。 桝の中の細い材と筋かいは、面の模様で描く
+豊田スタジアム	/parts/roof_grid	写真から	commons.wikimedia.org		屋根の裏の格子。前後の梁が約7 mごと、左右の桁が約5 mごと、筋かい
+豊田スタジアム	/parts/roof_eave	写真から	commons.wikimedia.org		先の骨と白い縁の間の、幅約2 mの軒裏。梯子のような細い骨
+豊田スタジアム	/parts/roof_truss_web	写真から	commons.wikimedia.org		先の大きな骨の斜め材。Vが続くジグザグ
+豊田スタジアム	/parts/roof_truss_back	写真から	commons.wikimedia.org		先の骨の下の節から、屋根の側へ出る細い斜め材
+豊田スタジアム	/parts/roof_truss_tip	写真から	commons.wikimedia.org		先の骨の南の端。くちばしの形で1点に集まる。2か所
+豊田スタジアム	/parts/roof_second_chord	写真から	commons.wikimedia.org		下の線の真下に添う2本目の管。北半分だけ。 北半分だけ
+豊田スタジアム	/parts/roof_fascia	写真から	commons.wikimedia.org		先の白い縁。折れ線、縦の目地が約1.6 mごと
+豊田スタジアム	/parts/roof_rail	写真から	commons.wikimedia.org		白い縁の上に沿う、開閉屋根のレール
+豊田スタジアム	/parts/roof_rail_post	写真から	commons.wikimedia.org		レールの南の先を、先の骨に載せる短い柱。1つの屋根に2本
+豊田スタジアム	/parts/roof_tip_cable	写真から	commons.wikimedia.org		南の先から南スタンドの縁へ下りる黒い綱。2本
+豊田スタジアム	/parts/roof_keel	写真から	commons.wikimedia.org		席の上を前後に渡る、弓なりの大きな骨。1つの屋根に5本
+豊田スタジアム	/parts/roof_keel_web	写真から	commons.wikimedia.org		弓なりの骨と屋根の面をつなぐVの材。約10 mごと
+豊田スタジアム	/parts/roof_back_strut	写真から	commons.wikimedia.org		開いた所の黒い支え。控え壁の真上に、下が広い A の形で立つ。 真下の控え壁の x（shell.stands.pilasters）を読んで、その真上に立てた
+豊田スタジアム	/parts/roof_back_post	写真から	commons.wikimedia.org		開いた所の端の四角い柱。x ±68、計4本
+豊田スタジアム	/parts/roof_back_edge	写真から	commons.wikimedia.org		屋根の後ろの縁の板と、裏に沿う暗い細い管
+豊田スタジアム	/parts/roof_catwalk_front	写真から	commons.wikimedia.org		先の骨の中の点検の通路と手すり
+豊田スタジアム	/parts/roof_box	写真から	commons.wikimedia.org		先の通路に立つ白〜灰の盤
+豊田スタジアム	/parts/roof_speaker	写真から	commons.wikimedia.org		南の先の通路の黒い箱。1つの屋根に2つ
+豊田スタジアム	/parts/roof_cage	写真から	commons.wikimedia.org		先の通路の下に下がる四角い枠の籠と、中の機器。1つの屋根に8つ
+豊田スタジアム	/parts/roof_catwalk_back	写真から	commons.wikimedia.org		屋根の裏の横の通路と吊り棒。|y| 76、|x| 45〜68
+豊田スタジアム	/parts/mast_spire	写真から	commons.wikimedia.org		柱の針のような先。z 96 まで
+豊田スタジアム	/parts/mast_collar	写真から	commons.wikimedia.org		柱の上の、綱の付け根の輪と金具
+豊田スタジアム	/parts/mast_ladder	写真から	commons.wikimedia.org		柱の面に沿う黒い細い縦の線
+豊田スタジアム	/parts/mast_stay	写真から	commons.wikimedia.org		柱の足から屋根の先へ上がる黒い控えの綱。4隅に2本ずつ
+豊田スタジアム	/parts/mast_beam	写真から	commons.wikimedia.org		柱と両どなりの壁をつなぐ太い黒い横棒。4隅。 梁の上の手すりは mast_beam_rail に分けた
+豊田スタジアム	/parts/mast_beam_hook	写真から	commons.wikimedia.org		横棒の下の支えと、そこから梁へ張る細い線
+豊田スタジアム	/parts/mast_foot	写真から	commons.wikimedia.org		屋根の柱と支えの足が載る、八角の台
+豊田スタジアム	/parts/roof_fold_skirt	写真から	commons.wikimedia.org		たたまれた開閉屋根の、いちばん手前の大きな布
+豊田スタジアム	/parts/roof_fold_wave	写真から	commons.wikimedia.org		たたまれた布の管。1本目（roof_fold_first）の奥の12本
+豊田スタジアム	/parts/roof_fold_arm	写真から	commons.wikimedia.org		管の端を先の骨のレールまで持つ黒い格子の腕。片側13本。 格子は、1枚の面に模様で描く
+豊田スタジアム	/parts/roof_fold_cage	写真から	commons.wikimedia.org		いちばん手前の腕の、白い枠の籠。2つ
+豊田スタジアム	/parts/roof_fold_plate	写真から	commons.wikimedia.org		腕の外の端の、縦の白っぽい板。片側13枚
+豊田スタジアム	/parts/roof_fold_bogie	写真から	commons.wikimedia.org		いちばん奥の車輪の台車。2か所
+豊田スタジアム	/parts/roof_north_truss	写真から	commons.wikimedia.org		北の鉄骨の橋。y −48〜+48、上に手すり
+豊田スタジアム	/parts/roof_north_girder	写真から	commons.wikimedia.org		橋の両端の、板で囲った箱の梁
+豊田スタジアム	/parts/roof_north_winch	写真から	commons.wikimedia.org		橋の中の灰黒の箱と、丸い黒い巻き上げ機
+豊田スタジアム	/parts/roof_north_pole	写真から	commons.wikimedia.org		橋の上の細い棒
+豊田スタジアム	/parts/lamp_corner	写真から	commons.wikimedia.org		南北スタンドの隅の縁に立つ灯の台。4つ、1つに16個
+豊田スタジアム	/parts/screen_north	写真から	commons.wikimedia.org		北の大型画面の表示の面。19.2×9.5 m
+豊田スタジアム	/parts/screen_north_panel	写真から	commons.wikimedia.org		北の画面のメイン側の白い板
+豊田スタジアム	/parts/screen_north_clock	写真から	commons.wikimedia.org		白い板の丸い時計。2つ
+豊田スタジアム	/parts/screen_north_digit	写真から	commons.wikimedia.org		白い板の下の、黒い横長の数字の窓
+豊田スタジアム	/parts/screen_north_shelf	写真から	commons.wikimedia.org		北の画面の下の黒い棚と、下の小さな箱
+豊田スタジアム	/parts/screen_north_leg	写真から	commons.wikimedia.org		北の画面の左右の、台形の縦の枠
+豊田スタジアム	/parts/screen_north_brace	写真から	commons.wikimedia.org		橋から棚の角へ折れて下りる斜めの支え。左右に2本組
+豊田スタジアム	/parts/side_corner_link	写真から	commons.wikimedia.org		四隅の2階をつなぐ灰色の横の梁、4本。z 14.9〜16.6
+豊田スタジアム	/parts/roof_fold_top	推定	commons.wikimedia.org		たたまれた屋根の、上へ向いた布の面。 上から撮った写真は外の遠景だけ。前垂れの頂から奥へ、管の上をつないだ
+豊田スタジアム	/parts/roof_rail_line	写真から	commons.wikimedia.org		白い縁の上の、レールの細い手すりのような線
+豊田スタジアム	/parts/roof_catwalk_rail	写真から（一部は推定）	commons.wikimedia.org		点検の通路の手すり。 柱の間隔 2.4 m は推定
+豊田スタジアム	/parts/roof_catwalk_rod	写真から（一部は推定）	commons.wikimedia.org		屋根の裏の通路を吊る棒。 間隔 5 m は推定
+豊田スタジアム	/parts/mast_beam_rail	写真から	commons.wikimedia.org		横棒の上に張った細い線3本
+豊田スタジアム	/parts/roof_north_rail	写真から（一部は推定）	commons.wikimedia.org		北の鉄骨の橋の上の手すり。 柱の間隔 2.5 m は推定
+豊田スタジアム	/parts/rail_front_side	写真から	commons.wikimedia.org		両サイドの1階のいちばん前の手すり。上の縁は z 2.52 にそろい、細い横棒3本。柱は門から0.45、その先0.98おき
+豊田スタジアム	/parts/rail_aisle_post	写真から	commons.wikimedia.org		両サイドの1階の、通路のいちばん下の両脇の短い柱
+豊田スタジアム	/parts/rail_back_1f	写真から（一部は推定）	commons.wikimedia.org		27列の後ろの床に立つ枠。組ごとに1つ、幅4.7、上の縁 z 12.3。屋根の柱の足もとにあたる組には無い
+豊田スタジアム	/parts/rail_row_side	写真から	commons.wikimedia.org		両サイドの上の層の、列ごとの手すり。高さ0.8。大型画面の前の、席の無い段にもある。南は、画面のまわりの白い板の下の段まで
+豊田スタジアム	/parts/rail_wall	写真から	commons.wikimedia.org		2階の後ろ・3階・4階の前の壁の上の手すり。高さ0.95、中ほどに銀の細い棒
+豊田スタジアム	/parts/rail_pitch_exit	写真から	commons.wikimedia.org		メインの選手口のまわりと、四隅の1階の端を段に沿って上がる手すり。 四隅の終わりの列は13列と読んだ（±1列）
+豊田スタジアム	/parts/wall_side_rail	写真から	commons.wikimedia.org		両サイドの壁の、灰色の板の上の手すり
+豊田スタジアム	/parts/wall_lip_lamps	写真から	commons.wikimedia.org		2階の帯の下の、下向きの小さな灯具、45個。帯の前の縁から 0.5 m 奥に、細い腕で下がる。 位置と向きは shell.rails.lamps.lip
+豊田スタジアム	/parts/wall_tier_projector	写真から	commons.wikimedia.org		バックの帯の両端の、投光器のような機械。 写真の画素が粗く、形はおおよそ
+豊田スタジアム	/parts/room_concourse_rail	写真から	commons.wikimedia.org		低い層の後ろの黒い手すり。バックの壁のくぼみの前と、四隅
+豊田スタジアム	/parts/step_rows	写真から	commons.wikimedia.org		客席の段。前の端に暗い溝が2本
+豊田スタジアム	/parts/step_aisle	写真から	commons.wikimedia.org		縦の通路の踏み段。1列を2段に分ける
+豊田スタジアム	/parts/step_walk_1f	写真から	commons.wikimedia.org		メインとバックの1階、9列と10列の間の横の通路
+豊田スタジアム	/parts/step_walk_front	写真から	commons.wikimedia.org		1列目の前の平らな通路と、その縁石
+豊田スタジアム	/parts/step_empty_screen	写真から	commons.wikimedia.org		両サイドの2階、大型画面の下と前の、椅子の無い段
+豊田スタジアム	/parts/wall_front_deck	写真から	commons.wikimedia.org		メインの1列目の前の、幅3 mの平らなコンクリートの床
+豊田スタジアム	/parts/wall_back_boxes	写真から	commons.wikimedia.org		バックの前の壁の黒い小箱、6つ
+豊田スタジアム	/parts/wall_back_vents	写真から	commons.wikimedia.org		バックの前の壁の両端の換気の格子、2つ。 写真では小さくて形まで読めない
+豊田スタジアム	/parts/wall_side_cap	写真から	commons.wikimedia.org		北と南の壁の上のコンクリートの笠。幅 0.14 m
+豊田スタジアム	/parts/wall_side_planks	写真から	commons.wikimedia.org		しまわれた可動席の前板。横長の灰色の板が9枚で1かたまり、片側に5かたまり
+豊田スタジアム	/parts/wall_side_panel	写真から	commons.wikimedia.org		北と南の壁の下の、青みの灰色の平らな板
+豊田スタジアム	/parts/wall_side_gaps	写真から	commons.wikimedia.org		可動席の板のかたまりの間の、三角のよろい板
+豊田スタジアム	/parts/wall_tier_soffit	写真から	commons.wikimedia.org		白い帯の下の、傾いたコンクリートの裏
+豊田スタジアム	/parts/gate_seat_cutouts	写真から	commons.wikimedia.org		席の段の中の、階段の見える四角い切り欠き。 段の向きは座席図の出入口の絵。中の段の1つずつの高さは、全体の高さと奥行きから割った
+豊田スタジアム	/parts/wall_rear	写真から	commons.wikimedia.org		メインとバックのいちばん後ろのコンクリートの壁
+豊田スタジアム	/parts/wall_rear_pilasters	写真から	commons.wikimedia.org		メインとバックのいちばん後ろの壁の、手前に立つ、上が広がった控え壁、片側11本。上の面は、前の縁から、後ろでまっすぐ続く壁の上の縁まで斜めに上がる
+豊田スタジアム	/parts/gate_corner_slopes	写真から	commons.wikimedia.org		メインとバックの1階の端の、斜めに上がる白い壁、4枚
+豊田スタジアム	/parts/step_aisle_half	写真から	commons.wikimedia.org		縦の通路の、1列を2段に分ける踏み段の上の段。 1段の高さは、列の床の高さの差の半分
+豊田スタジアム	/parts/step_diagonal	写真から（一部は推定）	commons.wikimedia.org		4階の両端から3階の後ろへ下りる階段の踏み段。 階段があることは斜めの壁と座席図で分かる。段の数は、高さを約 17 cm で割った推定
+豊田スタジアム	/parts/gate_cutout_boards	写真から	commons.wikimedia.org		切り欠きの口の上の白い板。 文字とロゴは描かない
+豊田スタジアム	/parts/gate_inside	写真から	commons.wikimedia.org		出入口の口の奥の、中の壁と天井。 奥行きは 2.5〜3.2 m と置いた。中は暗くて見えない
+豊田スタジアム	/parts/gate_players	写真から	commons.wikimedia.org		選手の出入口
+豊田スタジアム	/parts/gate_players_walls	写真から	commons.wikimedia.org		選手の出入口の両側の、手前へ広がる白い壁、2枚
+豊田スタジアム	/parts/room_bench	写真から	commons.wikimedia.org		透明な丸い屋根のベンチの骨組み、2つ
+豊田スタジアム	/parts/room_concourse	写真から	commons.wikimedia.org		階の間の暗がり。最後の列の後ろの通路と天井
+豊田スタジアム	/parts/room_concourse_wall	写真から	commons.wikimedia.org		コンコースの奥のコンクリートの壁と、上の層の裏の縁から壁までの間をふさぐ面。 ふさぐ面は、影の中で写真に写らない。写真で空が見えないことから足した
+豊田スタジアム	/parts/room_concourse_doors	写真から	commons.wikimedia.org		コンコースの壁の扉と、メイン x ±41.7 の明るい口
+豊田スタジアム	/parts/room_concourse_speakers	写真から（一部は推定）	commons.wikimedia.org		コンコースの天井から下がる黒い箱。バックの7個
+豊田スタジアム	/parts/room_concourse_columns	写真から（一部は推定）	commons.wikimedia.org		北と南のコンコースの柱、片側7本
+豊田スタジアム	/parts/room_concourse_glass	写真から（一部は推定）	commons.wikimedia.org		北と南のコンコースの、縦枠のガラス。南は |y| 19.6、北は 17.5 まで
+豊田スタジアム	/parts/room_corner_glass	写真から	commons.wikimedia.org		四隅の、黒い枠のガラスの仕切りと扉。ガラスは z 12.95 まで
+豊田スタジアム	/parts/gate_corner_tunnels	写真から（一部は推定）	commons.wikimedia.org		南東と南西の1階の、車と人の出入口の暗がり、2つ。 口は看板の線から 3.15 m の幅。中の奥行き 13 m は推定
+豊田スタジアム	/parts/gate_corner_wall	写真から	commons.wikimedia.org		北東の1階の、口の無いコンクリートの壁
+豊田スタジアム	/parts/gate_corner_beam	写真から	commons.wikimedia.org		3つの隅の開口の上のコンクリートの梁
+豊田スタジアム	/parts/gate_corner_piers	写真から	commons.wikimedia.org		隅と両サイドの壁を分けるコンクリートの柱形、4本
+豊田スタジアム	/parts/side_corner_carts	写真から（一部は推定）	commons.wikimedia.org		四隅の口の前の、車輪の付いた黒い台車。 数は北東5、北西4、南西1。1台の形は推定
+豊田スタジアム	/parts/far_bridge	写真から（一部は推定）	commons.wikimedia.org		南西の橋の白い弧と床（豊田大橋）。 向きと見かけの大きさは写真。距離は推定
+豊田スタジアム	/parts/room_concourse_recess	写真から（一部は推定）	commons.wikimedia.org		コンコースの奥の壁の、暗いくぼみ。 奥行き 2.6 m は推定
+豊田スタジアム	/parts/room_concourse_frame	写真から	commons.wikimedia.org		両サイドのコンコースのガラスの黒い枠
+豊田スタジアム	/parts/room_concourse_panel	写真から	commons.wikimedia.org		両サイドのコンコースの、黄土色の扉形の板
+豊田スタジアム	/parts/room_concourse_gap	写真から（一部は推定）	commons.wikimedia.org		黄土色の板のわきの、外の光が見える細い口。 南の写真だけ。北は、扉との並びを南と同じと置いた
+豊田スタジアム	/parts/room_concourse_brace	写真から	commons.wikimedia.org		南のコンコースの両端の、V の形の斜めの材。 南の写真だけ。北は写真で見つからないので作らない
+豊田スタジアム	/parts/room_corner_pane	写真から	commons.wikimedia.org		四隅のガラスの仕切りの、ガラスの面
+豊田スタジアム	/parts/room_corner_hut	写真から（一部は推定）	commons.wikimedia.org		南東の隅の灰色の箱。 1枚の写真だけ。高さは推定
+豊田スタジアム	/parts/room_corner_column	写真から	commons.wikimedia.org		四隅の丸い柱
+豊田スタジアム	/parts/room_bench_roof	写真から	commons.wikimedia.org		ベンチの透明な丸い屋根
+豊田スタジアム	/parts/room_bench_seat	写真から（一部は推定）	commons.wikimedia.org		ベンチの赤い座席の列。 席の数と形は推定
+豊田スタジアム	/parts/far_deck	推定	commons.wikimedia.org		スタジアムのまわりの広場の床。 高さ 11 m は、コンコースの床 11.24 と続くと見て置いた。客席からは、四隅の切れ目のガラスごしに少し見えるだけ
+豊田スタジアム	/parts/gate_players_rail	写真から（一部は推定）	commons.wikimedia.org		選手の出入口の両わきの壁の上の手すり。 柱の間は推定
+豊田スタジアム	/parts/far_bridge_hangers	写真から（一部は推定）	commons.wikimedia.org		橋の弧から下がる線。 本数は推定
+豊田スタジアム	/parts/pitch_boards	写真から（一部は推定）	commons.wikimedia.org		試合の日の、ピッチのまわりの看板。バックに1列、ゴール裏に1列ずつ、メインはベンチの前を空ける。 メインの側の切れ目は推定。ロゴと広告の文字は描かない
+豊田スタジアム	/parts/match_cloths	写真から	commons.wikimedia.org		試合の日の、前の壁に掛ける横断幕。北の1階と2階、バックの1階のいちばん前、南の1階。 場所と色だけを写した。言葉はサイト共通の短い言葉
+豊田スタジアム	/parts/supporter_flags	推定	commons.wikimedia.org		試合の日の、応援席で振る旗。北がホーム、南がアウェー
+豊田スタジアム	/parts/room_concourse_stair	写真から（一部は推定）	commons.wikimedia.org		南のコンコースの両端の、外へ抜ける口の下をふさぐ黒い物（外の階段と見る）。 上の縁の高さ（z 13.3〜14.9）は推定。北には無い
+豊田スタジアム	/parts/screen_north_walk	推定	commons.wikimedia.org		北の画面の裏の、点検の足場の床と、棚の横と後ろの面
+豊田スタジアム	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		2枚の空中写真から。1枚は2023年。
+豊田スタジアム	web/stadiums/toyota/crowd.js（3Dの応援席の範囲）	推定	commons.wikimedia.org		席種の名前と写真に写る横断幕から、北の1階をホーム側と見た。南の1階は入場口の情報も参考に、ビジター側と推定した。今の分け方とは違うかもしれない。
+豊田スタジアム	web/stadiums/toyota/index.js の kit（服の色）	推定	このサイト		何から決めたかの記録は残っていない。
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/dims/eye_height_seated	推定	このサイト		
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/plan	写真に合わせた	maps.gsi.go.jp		x と y の組（m）。平面図と屋根伏図の線を読んだ。front_wall は1層の前の壁の表で、間の隅は開いている（隅の開口）。upper_front は2層の前の縁。roof の3つは、内の縁、外寄りの折れ線、外の端。図面の線を、y に +0.42 動かしてある。図面では、天然芝の端がタッチラインの外 4.92（メイン）と 4.08（バック）だが、写真ではメインで 4.5 で、芝の真ん中に線が引いてある。国土地理院の空中写真に重ねて確かめると（動かす前の値）、形と大きさは合い、高い所にあるぶん x に -1.9、y に +1.6 ずれて写る。
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/decks/back	写真に合わせた	commons.wikimedia.org		列の位置は座席図を平面図に重ねた値。床の高さは断面図。どのスタンドも同じ。客席とピッチの横のずれは、写真に合わせて図面から 0.42 直した（図面は 0.91、写真は 0.49）。高さは芝の面から。図面は1階の床（1FL）からで、写真では芝の面が 1FL より 0.07 高いので、その分を引いた。
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/decks/se	写真に合わせた	commons.wikimedia.org		列の位置は座席図を平面図に重ねた値。床の高さは矩計図。客席とピッチの横のずれは、写真に合わせて図面から 0.42 直した（図面は 0.91、写真は 0.49）。高さは芝の面から。図面は1階の床（1FL）からで、写真では芝の面が 1FL より 0.07 高いので、その分を引いた。
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/decks/south	写真に合わせた	commons.wikimedia.org		列の位置は座席図を平面図に重ねた値。床の高さは断面図。どのスタンドも同じ。高さは芝の面から。図面は1階の床（1FL）からで、写真では芝の面が 1FL より 0.07 高いので、その分を引いた。
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/decks/se_upper	写真に合わせた	commons.wikimedia.org		列の位置は座席図を平面図に重ねた値。床の高さは断面図。5列目の前に通路がある。客席とピッチの横のずれは、写真に合わせて図面から 0.42 直した（図面は 0.91、写真は 0.49）。高さは芝の面から。図面は1階の床（1FL）からで、写真では芝の面が 1FL より 0.07 高いので、その分を引いた。
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/decks/south_upper	写真に合わせた	commons.wikimedia.org		列の位置は座席図を平面図に重ねた値。床の高さは断面図。5列目の前に通路がある。高さは芝の面から。図面は1階の床（1FL）からで、写真では芝の面が 1FL より 0.07 高いので、その分を引いた。
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/shell/rails/upper_gate	写真に合わせた	commons.wikimedia.org		2層の前の、縦の通路の正面に立つ枠。
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/shell/rails/skybox	写真から	commons.wikimedia.org		メイン3階の席の前。プレミアムと同じ作り。
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/shell/rails/upper_back	写真から	commons.wikimedia.org		2層のメイン側の端の、椅子の無い段のいちばん上。段は shell.stands.main2。
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/shell/rails/cup	写真から	commons.wikimedia.org		前の壁の内側の、1列目の人のカップ受け。席ごとに1つ。below は壁の内側の上端から、out は壁の内側の面から。
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/room_vip_floor	推定	このサイト		ガラスの中の床。 ガラスごしで床の色が読めない。中の壁に合わせた暗い茶
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/room_box_glass	写真から	commons.wikimedia.org		メイン3階のスカイボックスのガラス、14室
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/room_box_frame	写真から	commons.wikimedia.org		そのガラスの黒い枠と戸
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/room_box_pillar	写真から	commons.wikimedia.org		ガラスの間の打放しの柱形、8.5mごとに幅 0.8 m
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/room_box_seats	写真から	commons.wikimedia.org		スカイボックスの前の黒い革の椅子、3列 318 脚。階段の所で切れる
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/pitch_bench_roof	写真から	commons.wikimedia.org		ベンチの透明の屋根、2枚
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/pitch_turf	写真から	commons.wikimedia.org		線の外の天然の芝
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/pitch_led_end	写真から	commons.wikimedia.org		南北の芝の外に立つ、長さ46.1mの帯の画面、2本。文字の無い紫
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/gate_upper_back	写真から	commons.wikimedia.org		バックの2層の出入口の口、6か所
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/wall_back_rear	写真から	commons.wikimedia.org		バックの2層の後ろの灰色の壁
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/wall_main4_end_boxes	写真から	commons.wikimedia.org		メイン上の両端の灰色の箱、2つ
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/wall_main2_end_stairs	写真から	commons.wikimedia.org		メインの両端と2層の間の袖壁と、椅子の無い段（客席の組と重なる）
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/gate_tunnel_inside	推定	このサイト		選手の出入口の奥の壁と天井。 奥まで写った写真が無く、奥行きは推定
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/gate_tunnel_floor	推定	このサイト		選手の出入口の床。 奥まで写った写真が無く、奥行きは推定
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/rail_cup	写真から	commons.wikimedia.org		前の壁の内側の、1列目の人の黒いカップ受け。席ごとに1つ
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/rail_front_upper	写真から	commons.wikimedia.org		2層の前の手すり。笠1本、平たい柱、間隔約1.1。1列目の床から0.75。ガラスは無い
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/rail_front_upper_gate	写真から	commons.wikimedia.org		2層の前の、縦の通路の正面だけに足された四角い枠。笠より約0.4高い
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/rail_landing	写真から	commons.wikimedia.org		踊り場と、折れ目の踊り場の前の、平たい柱3本の四角い枠と、笠と中棒。44か所の全部。 笠は踊り場の床から0.80、枠は1.065。近い4枚と遠い4枚の間の値
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/rail_skybox	写真から	commons.wikimedia.org		スカイボックスの前の、平たい笠の手すり
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	/parts/rail_upper_back	写真から	commons.wikimedia.org		2層のメイン側の端の、椅子の無い段のいちばん上の手すり。 奥の網の柵は作っていない
+サンガスタジアム by KYOCERA（京都府立京都スタジアム）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		2022年の空中写真から。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/dims/pitch_offset	写真に合わせた	commons.wikimedia.org		1階床はピッチより高い。A・Cの前壁の上下と中層・上層の下端を断面と比較。段の床に一度だけ加算。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/dims/eye_height_wheelchair	推定	このサイト		車いす利用時の床から目までを推定。車いす区画で目の高さと床が同時に分かる写真がない。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/dims/front_wall_short	写真に合わせた	commons.wikimedia.org		下層前壁の水平位置。断面・平面図の測線で写真の縁を照合。奥行きは図に依存。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/dims/vip_floors	写真に合わせた	commons.wikimedia.org		A・B・Cと四隅の中層3列。C通路脇の1・3列から。 1階床基準。測点間は断面の段差に補正量を線形補間。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/dims/upper_floors	写真に合わせた	commons.wikimedia.org		A・B・Cと四隅。前3列はA・C前壁下端と図面の段差。通路後ろはCの4・12・19列。Bの前3列は観戦不可。 1階床基準。測点間は断面の段差に補正量を線形補間。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/dims/north_upper_start	写真に合わせた	commons.wikimedia.org		D上層前壁の下層前壁からの距離。x=84.80m。図面と写真の前壁下端を照合。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/dims/north_upper_first_depth	写真に合わせた	commons.wikimedia.org		D上層の前3列は同じ奥行き。前壁から通路まで約2.9m。図面の張り出しを参照し、前3列の背の列と照合。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/dims/north_upper_floors	写真に合わせた	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/dims/vip_wall_top	写真に合わせた	commons.wikimedia.org		中層の張り出し。A・B・Cと四隅。 ピッチから12.39m。値は1階床基準。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/dims/upper_front_wall_top	写真に合わせた	commons.wikimedia.org		上層の張り出し。A・B・Cと四隅。 ピッチから16.27m。値は1階床基準。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/dims/north_upper_back_start	写真に合わせた	commons.wikimedia.org		D上層4列目の段鼻はx=89.90m。いちばん後ろの列を動かさず、奥行0.80mの段を12段にした位置。横通路の幅が、ほかの3辺（2.4m）とほぼ同じになる。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/dims/north_upper_walk	写真に合わせた	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/dims/north_upper_walk_end	写真に合わせた	commons.wikimedia.org		D上層の横通路奥の壁はx=89.60m。4列目の前の端から0.3m手前。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/plan	図や空中写真から計測（一部は推定）	maps.gsi.go.jp		ピッチ座標。前壁は平面図。屋根の開口は国土地理院標準地図の穴と配置図。屋根の外端は図面、隅と客席外周の切り欠きは概算。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/blocks/items/173	写真に合わせた（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/blocks/items/174	写真に合わせた（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/blocks/items/175	写真に合わせた（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/blocks/items/176	写真に合わせた（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/blocks/items/177	写真に合わせた（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/blocks/items/178	写真に合わせた（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/blocks/items/179	写真に合わせた（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/blocks/items/180	写真に合わせた（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/blocks/items/181	写真に合わせた（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/blocks/items/182	写真に合わせた（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/blocks/items/183	写真に合わせた（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/origins	見出し			
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/roof	写真に合わせた	commons.wikimedia.org、maps.gsi.go.jp		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/roof/edge	写真から	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/roof/rear	推定	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/roof/lighting	写真から（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/stands	写真に合わせた	commons.wikimedia.org		zはピッチ基準。各列の床は席表の段高、前壁は写真と断面図の補正値。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/stands/front	写真から	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/stands/gate	写真から（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/stands/home	写真から（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/stands/exits	写真から（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/rails	写真から	commons.wikimedia.org		単位はm。棒は中心までの高さ。壁天端と通路の床はshell.stands。椅子の範囲は席表。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/rails/lower	写真から	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/rails/vip	写真から（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/rails/home	写真から	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/rails/loop	写真から（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/rails/exit	写真から	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/rails/cup	写真から（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/rails/signs	写真から	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/rooms	写真に合わせた	commons.wikimedia.org		高さはピッチからのm。柱は図面の通り芯、VIPとホームの境は席表、地面は写真の投影。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/rooms/press	写真から	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/rooms/desk	推定	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/shell/rooms/bench	写真から（一部は推定）	commons.wikimedia.org		
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/seat_table	写真から	commons.wikimedia.org		A29〜A34の前3列の紺の椅子。中央の机と席の端の違いは席表を優先
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/seat_wide	写真から	commons.wikimedia.org		VB6〜10のワイド席。写真は12脚、位置は席表の13脚を優先
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/roof_fascia	写真から	commons.wikimedia.org		軒先の二段の幕板と水切り
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/roof_corner_wall	写真から	commons.wikimedia.org		斜めのトラスの背面を塞ぐ白い壁4面
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/roof_skirt	写真から	commons.wikimedia.org		外周の直線4辺から斜めに下がる覆い、各辺2枚
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/roof_corner_gap	写真から	commons.wikimedia.org		上層四隅の光が入る帯、縦枠と外側の透明な手すり
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/roof_walk_other	推定	このサイト		メイン北、バック両側、ホームの戻り橋4本。 外柱の配置に合わせ、メイン南とアウェイの橋を反対側にも仮置き
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/lamp_corner	写真から	commons.wikimedia.org		各隅の5段のLED投光器、上から10・8・6・6・4灯を4組、計136灯
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/lamp_shelf	写真から	commons.wikimedia.org		四隅の投光器の棚5段ずつと受け材
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/screen_rails	写真から	commons.wikimedia.org		画面両脇の階段手すりと台の境の低い柵
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/seat_press_desk	推定	commons.wikimedia.org		記者席前の横長の天板
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_team	写真から	commons.wikimedia.org		左右のベンチのくぼみと外側の袖壁
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_canopy	写真から	commons.wikimedia.org		ベンチの透明な傾斜屋根2枚と押さえ枠
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_bench_seats	写真から	commons.wikimedia.org		ベンチ内の青い背の高い椅子2組
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/room_piers	写真から	commons.wikimedia.org		3階と4階の間口を区切る角柱
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/room_corners	写真から	commons.wikimedia.org		四隅に回る柱と窓
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/room_recess	写真から	commons.wikimedia.org		下層の奥の壁、開いた通路と天井
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/room_vip	写真から	commons.wikimedia.org		VIP 席背面のガラスと引戸
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/room_vip_open	写真から	commons.wikimedia.org		B の東寄りにある開いた4階通路
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/room_press	写真から	commons.wikimedia.org		A29〜A34 後ろの段状の記者席と正面壁
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/room_broadcast	写真から	commons.wikimedia.org		A 中央の放送席の箱と上の庇
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/room_glass	写真から	commons.wikimedia.org		放送席正面の横長窓と側窓
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/room_press_deck	写真から	commons.wikimedia.org		放送席前の撮影床と手すり
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/room_media	写真から	commons.wikimedia.org		上層正面の撮影用スペース
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/side_apron	写真から	commons.wikimedia.org		天然芝を囲む短い芝の帯
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/side_paving	写真から	commons.wikimedia.org		ゴール裏、バックと四隅の舗装
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/side_drain	写真から	commons.wikimedia.org		前壁の足元に沿う細い溝と角形の蓋
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/side_boards	写真から	commons.wikimedia.org		バック側の自立看板と三角の脚
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/side_led	写真から	commons.wikimedia.org		両ゴール裏の電光看板2列
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/step_cut	写真から	commons.wikimedia.org		四隅の搬入口とAの選手口の切欠き、水平な蓋と袖壁
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/step_upper_front	写真から	commons.wikimedia.org		A・B・Cと隅の上層前3列の段床、Bは中央を空ける
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/step_home_mid	写真から	commons.wikimedia.org		Dの4階の一般席11群、25〜33列相当の9段
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/step_home_link	写真から	commons.wikimedia.org		D下層と4階をつなぐ折れ階段、踊り場、下の開口
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/step_home_front	写真から	commons.wikimedia.org		D上層の高い前壁と前3列、中央を空けた左右各6群
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/step_home_cross	写真から	commons.wikimedia.org		D上層前3列の後ろの横通路と4つの開口、両端の段差
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/wall_front	写真から	commons.wikimedia.org		四面の下層前壁
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/wall_feet	写真から	commons.wikimedia.org		前壁下の暗い開口と短い支柱
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/wall_boxes	写真から	commons.wikimedia.org		A の左右と C 中央で客席に食い込む白い箱3か所
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_cuts	写真から	commons.wikimedia.org		四隅の下層を切る側壁8枚と通路4本
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_lintel	写真から	commons.wikimedia.org		門の奥で席を支える横梁4本
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_doors	写真から	commons.wikimedia.org		各門の奥の灰色の戸と脇の小扉
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_gutter	写真から	commons.wikimedia.org		門前を横切る排水溝
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_other_grates	推定	commons.wikimedia.org		北西・北東・南東の溝
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_players	写真から	commons.wikimedia.org		A10 選手通路と両側の壁
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_inner	写真から	commons.wikimedia.org		選手口の内枠と短いひさし
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/wall_low_back	写真から	commons.wikimedia.org		下層最後列の後ろの低い壁と柵
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_lower	写真から	commons.wikimedia.org		下層階段の出口と柱間の開口
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/wall_vip	写真から	commons.wikimedia.org		3面と隅の VIP 張り出し、前壁、底板
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/wall_home_mid	写真から	commons.wikimedia.org		D 中層前の腰壁11区画
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_home_lower	写真から	commons.wikimedia.org		D 下層の奥に並ぶ開口と中層への階段10本
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_b	写真から	commons.wikimedia.org		B 正面の上層出入口3か所
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_shade	写真から	commons.wikimedia.org		門の戸の両脇と選手口の内枠の陰
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/exit_door	写真から	commons.wikimedia.org		灰色の閉じた戸と小扉
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/step_brass	写真から	commons.wikimedia.org		門前の溝の両側の金属の縁
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/rail_lower	写真から	commons.wikimedia.org		下層最前の腰壁の上の横棒1本と支柱
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/rail_tunnel	推定	commons.wikimedia.org		Aの選手口の階段の短い手すりと蓋の上の横棒
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/rail_lower_rear	写真から	commons.wikimedia.org		下層最後列と平場の間の2本桟の柵
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/rail_vip	写真から	commons.wikimedia.org		VIP張り出しの前壁上の丸棒1本と支柱
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/rail_vip_stair	写真から	commons.wikimedia.org		VIPの縦通路を下る斜めの棒と開放部の後ろの柵
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/rail_home_mid	写真から	commons.wikimedia.org		D中層の通路間の前壁の上の横棒
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/rail_home_link	写真から	commons.wikimedia.org		D中層の踊り場の縦格子と折れ階段の斜めの3本桟
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/rail_upper	写真から	commons.wikimedia.org		上層最前の腰壁の上の丸棒1本と平たい支柱
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/rail_cross_back	写真から	commons.wikimedia.org		上層横通路の奥の腰壁の上の横棒
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/rail_upper_loop	写真から	commons.wikimedia.org		上層とD中層の縦通路に沿う短い逆U字の手すり
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/wall_cups	写真から	commons.wikimedia.org		前壁内側の黒いカップ受け
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/wall_ad	写真から	commons.wikimedia.org		VIP と上層の前壁に付く広告板
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/room_press_sign	写真から	commons.wikimedia.org		放送席上部の白い横板
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/rail_block	写真から	commons.wikimedia.org		上層4列前とD中層の腰壁にあるブロック番号
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_bench_floor	写真から	commons.wikimedia.org		選手口から両ベンチの下に続く床
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/side_gate_approach	写真から	commons.wikimedia.org		四隅の入口から溝までの舗装
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/side_tunnel	写真から	commons.wikimedia.org		四隅の門と選手口の奥の床
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/gate_inner_frame	写真から	commons.wikimedia.org		選手口の白い縦枠とひさしの縁
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/side_grates	写真から	commons.wikimedia.org		前壁下の排水溝の格子蓋
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/seat_desk_parts	推定	commons.wikimedia.org		机の脚、仕切りと前板
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/room_press_rail	写真から	commons.wikimedia.org		放送席前と両端の階段の手すり
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/seat_shell	写真から	commons.wikimedia.org		一般席の青い背と跳ね上げ座面
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/seat_press	写真から（一部は推定）	commons.wikimedia.org		A中央の部屋の左右にある短い段の席、記者席と推定
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	/parts/seat_vip_center	写真から	commons.wikimedia.org		VA10中央の濃灰の独立席、最前の3・2・2・3席を明るい背にする
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		標準地図の建物の穴と、配置図から。建った後の空中写真は無い。
+パナソニック スタジアム 吹田（市立吹田サッカースタジアム）	web/stadiums/suita/support.js の kit（服の色）	推定	このサイト		何から決めたかの記録は残っていない。
+YANMAR HANASAKA STADIUM（長居球技場）	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。人が座った写真で床と目が両方見える物が無いので、ほかのスタジアムと同じ値。
+YANMAR HANASAKA STADIUM（長居球技場）	/dims/eye_from_back	推定	このサイト		座った人の目の位置（decks の at）は、椅子の背の上の端より、これだけ前。人の姿勢なので写真では測れない。ほかのスタジアムと同じ見方。
+YANMAR HANASAKA STADIUM（長居球技場）	/dims/front_wall_main_top	写真に合わせた	commons.wikimedia.org		メインの前の壁の上の縁。手すりの内側の白い板の上端。コンクリートの壁の上の面（1列目の床）は 0.1。
+YANMAR HANASAKA STADIUM（長居球技場）	/dims/front_wall_main_upper	写真に合わせた	commons.wikimedia.org		メイン上層の前の壁の上の縁（−y）。
+YANMAR HANASAKA STADIUM（長居球技場）	/dims/front_wall_main_upper_top	写真に合わせた	commons.wikimedia.org		メイン上層の前の壁の上の縁の高さ。
+YANMAR HANASAKA STADIUM（長居球技場）	/dims/back_wall_main_upper	写真に合わせた	commons.wikimedia.org		メイン上層の後ろの壁の表（−y）。写真を一度に解くと 69.97 ± 0.3。38列目の椅子の背（70.02）が手前に収まる所に置く。上の縁は z 21.83。
+YANMAR HANASAKA STADIUM（長居球技場）	/dims/front_wall_south	写真に合わせた	maps.gsi.go.jp		国土地理院の空中写真は、南の1列目の前にある低い縁の位置を確かめるために使った。
+YANMAR HANASAKA STADIUM（長居球技場）	/dims/aisle_width_south	写真に合わせた	maps.gsi.go.jp		
+YANMAR HANASAKA STADIUM（長居球技場）	/decks/main	写真に合わせた	commons.wikimedia.org		
+YANMAR HANASAKA STADIUM（長居球技場）	/decks/main_upper	写真に合わせた	commons.wikimedia.org		
+YANMAR HANASAKA STADIUM（長居球技場）	/decks/south	写真に合わせた	maps.gsi.go.jp		国土地理院の空中写真は、南スタンドの10列目の位置を確かめるために使った。
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/roof	写真から	commons.wikimedia.org		m。原点はピッチの中央。メインは y をそのまま書く。南の画面の前の面は、南の最後の列の後ろの端より back_of_row だけ後ろ。バックの y は back_upper の最後の列の後ろの端からの差、北の後ろの壁の x は north_upper の最後の列の後ろの端からの差（席の表が動くと、一緒に動く）。どの屋根も日を通さない。
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/rooms	写真から	commons.wikimedia.org		長さは m。席の近くの物は、席の表（pen.js の tread）からの差で持つ。back・up は、その列の踏み面の後ろの端と床からの差。x・y・z と書いた物はピッチの座標。
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/rooms/press	写真から	commons.wikimedia.org		out は上層の最後の列（37列）の後ろの端から前へ、z はその列の床からの差。desks は記者席の机の段で、z は24列目の床から。
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/rooms/net	写真から	commons.wikimedia.org		
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/rooms/boards	写真から	commons.wikimedia.org		
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/rooms/corners	写真から	commons.wikimedia.org		
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/rooms/around	写真から	maps.gsi.go.jp		blocks は [名前, 角 [x, y] の並び（見える面の順）, 上端 z, 面ごとの見え方]。見え方は styles の番号。
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/rooms/around/athletic	写真から	maps.gsi.go.jp		
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/stands	写真から	commons.wikimedia.org		
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/stands/main_gates	写真から	commons.wikimedia.org		wide は口の u の範囲（左右の壁の内側の面）、wall は壁の外側の面。cheek は壁の上の縁。red は、えんじ色の面の終わる s
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/stands/main_upper	写真から（一部は推定）	commons.wikimedia.org		front は前の壁の断面（外の下の端から、上の縁、内側の棚、通路の床まで）。口は [真ん中の |u|]。landing は口の床、lane は左右の台の間（通路）の幅、stage は通路の両わきの台の高さ、stage_front は台の前の縁の s（22列目の前）、face は梁の前の面と穴の上、cheek は両わきの壁の上の縁、curb は台の外の端から席に沿って上がる低い壁
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/stands/back	写真から	commons.wikimedia.org		
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/rails	写真から	commons.wikimedia.org		長さは m。u と s は板の上の場所（web/stadiums/sakura/pen.js の spot と同じ）、z は芝からの高さ。足もとの高さは、列の段（pen.js の tread）と shell.stands から読むので、ここには書かない。top は棒の上端の z、high は足もとからの高さ、mid・bars は中の横棒の高さ、gap は柱の間隔、wide は棒の太さ、post は柱の太さ。通路の所の切れ目は、席の表の通路から計算する。lamps は、緑の出口の明かりの位置と、光る向き [x, y]。
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/rails/main_front	写真から	commons.wikimedia.org		
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/rails/back_front	写真から	commons.wikimedia.org		
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/rails/back_walk	写真から	commons.wikimedia.org		
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/rails/back_end	写真から	commons.wikimedia.org		up・wide・in は、壁の上の縁に沿う管。rail は、下段の端の低い縁の上の、段に沿った手すり
+YANMAR HANASAKA STADIUM（長居球技場）	/shell/rails/screen_top	写真から	commons.wikimedia.org		
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/seat_back	写真から	commons.wikimedia.org		バックの茶色の、背のある一体成形の椅子
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/seat_press	写真から	commons.wikimedia.org		記者席の白い机に付いた椅子。 数は机の段から置いた
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/rail_press_deck	写真から	commons.wikimedia.org		記者席の箱の下の、立ち見の床の前の手すり
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/room_press_terrace	写真から	commons.wikimedia.org		箱の下の床と、机の段
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/room_press_desk	写真から	commons.wikimedia.org		部屋の前の、白い机の列。 左右5段、中央3段
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/side_corner_floor	推定	commons.wikimedia.org		隅の床
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/side_back_net	写真から	commons.wikimedia.org		バックの芝ぎわの、網と柱22本
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/side_led_back	写真から	commons.wikimedia.org		LED の看板の裏と横
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/side_led_south_brace	写真から	commons.wikimedia.org		南の看板の裏の、斜めの支えと重り
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/side_goal_net_post	写真から（一部は推定）	commons.wikimedia.org		ゴールの後ろの、網を張る黒い柱4本。 北は1本だけ写り、南と同じと置いた
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/gate_nw_red	写真から	commons.wikimedia.org		北西の、えんじ色の2枚の扉
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/gate_nw_red_bar	写真から	commons.wikimedia.org		その扉の、横の骨
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/side_nw_canopy	写真から	commons.wikimedia.org		門の後ろの、青いひさし
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/side_nw_low_buildings	写真から	commons.wikimedia.org		北西の、低い灰色の建物
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/far_viaduct	写真から	commons.wikimedia.org		西の JR 阪和線の高架
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/far_viaduct_gantry	写真から	commons.wikimedia.org		高架の上の、架線の柱
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/far_apartment_nw	写真から	commons.wikimedia.org		北西の白いマンション。 塔屋の看板は描かない
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/far_apartment_n_beige	写真から（一部は推定）	commons.wikimedia.org		北のベージュのマンション
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/far_tower_n	写真から	commons.wikimedia.org		北の、三角の屋根の茶色い塔
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/far_block_nw_tall	写真から（一部は推定）	commons.wikimedia.org		北西の、灰色の高い建物。 奥行きは推定
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/far_block_nw_yellow	写真から（一部は推定）	commons.wikimedia.org		北西の、黄色みの建物。 奥行きは推定
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/far_blocks_s	写真から（一部は推定）	maps.gsi.go.jp		南の、団地と低い建物、白い塔
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/roof_main_deck	写真から	commons.wikimedia.org		メインの屋根の板。先が高く後ろへ下がる。裏は炭色の山形の板
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/mast_main_antenna_a	写真から（一部は推定）	commons.wikimedia.org		部屋の南の、四角い板が3枚付いた柱。 細かい形は推定
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/mast_main_antenna_b	写真から（一部は推定）	commons.wikimedia.org		部屋の北寄りの、丸い物が重なった柱。 細かい形は推定
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/mast_main_post_c	写真から	commons.wikimedia.org		部屋の北の細い柱
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/roof_back_rear_posts	写真から	commons.wikimedia.org		バックの後ろの太い傾いた柱、16本
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/roof_north_deck	写真から	commons.wikimedia.org		北の屋根の板。先が高く後ろへ下がる
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/roof_north_fascia	写真から	commons.wikimedia.org		北の屋根の先の縁
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/roof_north_truss	写真から	commons.wikimedia.org		北の屋根の前後のトラス、9本
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/roof_north_top_pipe	写真から	commons.wikimedia.org		北の屋根の上に出た白い太い管
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/roof_north_outriggers	写真から	commons.wikimedia.org		北の両端の外の、「く」の字の白い支え
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/roof_north_back_wall	写真から（一部は推定）	commons.wikimedia.org		北の後ろのベージュの壁と柱型9本。 日なたの色は写真から分からないので推定
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/screen_box	写真から	commons.wikimedia.org、maps.gsi.go.jp		南の大型画面の箱。25.0 × 12.4 × 4.6 m
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/screen_clock	写真から	commons.wikimedia.org		画面の左上の時計
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/screen_timer	写真から	commons.wikimedia.org		画面の左の、試合の時計
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/screen_name_board	写真から	commons.wikimedia.org		画面の左の、名前の札。 写真の札には企業の名前がある。色の板だけにした
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/screen_digits	写真から	commons.wikimedia.org		画面の左下の、数字の時計
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/screen_flagpoles	写真から	commons.wikimedia.org		画面の上の旗ざお、3本
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/screen_top_lamps	写真から	commons.wikimedia.org		画面の箱の上の小さい灯の柱、3本
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/screen_feet	写真から	commons.wikimedia.org		画面の下のコンクリートの足、2つ。今の写真では観客に隠れるので、同じ箱の昔の写真で決めた
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/screen_feet_brackets	写真から	commons.wikimedia.org		足の前の上の受け、4つ
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/mast_southwest_courts	推定	commons.wikimedia.org		南西の外の、テニスコートの茶色い照明柱、3本
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/screen_box_side	写真から	commons.wikimedia.org		大型画面の箱の、前の面のほかの側面
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/mast_southwest_baskets	推定	commons.wikimedia.org		南西の外の、テニスコートの照明柱の先の灯のかご
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/step_back	写真から	commons.wikimedia.org		バックの縦の通路の踏み段。洗い出し風のコンクリート、1列に2段
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/terrace_back	写真から	commons.wikimedia.org		バックの客席の段。ざらざらの暗い灰色で、立ち上がりに金属の帯
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/walk_back	写真から	commons.wikimedia.org		バックの下段と上段の間の横の通路
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/walk_south	推定	このサイト		南の中ほどの壁の後ろの横の通路。 壁の縁から後ろは、どの写真にも写っていない。奥行きと高さは推定
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/gate_main_low_wide	写真から	commons.wikimedia.org		メイン下層の幅の広い口2つの、穴の内側と両わきの壁。 梁は、別の部品
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/wall_main_end_lower	写真から	commons.wikimedia.org		メイン下層の両端の壁
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/wall_back_front_inner	写真から	commons.wikimedia.org		黒い帯の外側と内側の、コンクリートの面
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/wall_back_mid_low	写真から	commons.wikimedia.org		19列目の後ろの、手すりが立つ白い低い壁
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/wall_back_end	写真から	commons.wikimedia.org		バックの両端の壁
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/wall_back_end_cap	写真から	commons.wikimedia.org		バックの両端の壁の上の、白っぽい縁
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/panel_main_front	写真から	commons.wikimedia.org		1列目の前の手すりの、ピッチ側に付く白い板
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/rail_back_front	写真から	commons.wikimedia.org		バックの1列目の前の、白い手すり
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/rail_back_walk	写真から	commons.wikimedia.org		バックの19列の後ろの、銀の丸い手すり。青い部屋の上だけ中の棒が2本
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/sign_back_block	写真から（一部は推定）	commons.wikimedia.org		その手すりの柱の間の、紺の札と区画の字
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/sign_back_walk	写真から	commons.wikimedia.org		口のある区画の札に付く、口の番号。 「通路」の字は、使える字に無いので描かない
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/rail_back_end	写真から	commons.wikimedia.org		バックの両端の壁の上の縁に沿う、銀の管
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/rail_back_sides	写真から	commons.wikimedia.org		バック下段の、両端の低い縁の上の手すり
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/screen_top_rail	写真から	commons.wikimedia.org		大型画面の箱の上の、作業用の手すり
+YANMAR HANASAKA STADIUM（長居球技場）	/parts/side_boards_back	写真から（一部は推定）	commons.wikimedia.org		試合の日に、バック側のタッチラインの外に並ぶ広告板、18枚
+YANMAR HANASAKA STADIUM（長居球技場）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		建て替え前の空中写真から。
+YANMAR HANASAKA STADIUM（長居球技場）	web/stadiums/sakura/support.js の kit（服の色）	推定	このサイト		描いた絵の見え方で調整した。
+ノエビアスタジアム神戸（御崎公園球技場）	/names	公表値	www.city.kobe.lg.jp	https://www.city.kobe.lg.jp/a05822/kigyorenkei/namingrights.html	
+ノエビアスタジアム神戸（御崎公園球技場）	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。ほかのスタジアムと同じ値で、人の体の値なので、写真からは決まらない。席の床を直した後、無人の写真の撮影位置は、床から 0.9〜2.0 m（真ん中 1.2 m）。
+ノエビアスタジアム神戸（御崎公園球技場）	/dims/eye_height_wheelchair	推定	このサイト		車いすに座った人の目の高さ。仮の値。車いすの席から撮った写真が無い。
+ノエビアスタジアム神戸（御崎公園球技場）	/plan	写真に合わせた	maps.gsi.go.jp	https://maps.gsi.go.jp/	
+ノエビアスタジアム神戸（御崎公園球技場）	/origins	見出し			
+ノエビアスタジアム神戸（御崎公園球技場）	/shell/turf	推定	このサイト		仮の値。天然芝は、ピッチの線の 3 m 外までとし、その外は前の壁まで人工芝。lawn はピッチの中央から天然芝の端までの長さ [x, y]、surround は人工芝の色、light はその色を読んだ光の強さ。
+ノエビアスタジアム神戸（御崎公園球技場）	/shell/roof	写真から	commons.wikimedia.org		
+ノエビアスタジアム神戸（御崎公園球技場）	/shell/roof/through	写真から（一部は推定）	commons.wikimedia.org		日を通す割合。0 は通さない
+ノエビアスタジアム神戸（御崎公園球技場）	/shell/rails	写真に合わせた	commons.wikimedia.org		
+ノエビアスタジアム神戸（御崎公園球技場）	/shell/rails/bracket	写真から（一部は推定）	commons.wikimedia.org		北の腰壁を下から受ける鉄の腕木。17本は写真で数え、残りは同じ間で足した推定
+ノエビアスタジアム神戸（御崎公園球技場）	/shell/stands	写真から	commons.wikimedia.org		u は座ってピッチの中央から左への長さ、s は後ろへの長さ、z は芝からの高さ（m）。段の床の奥行きと高さは rises と decks から計算するので、ここには無い。
+ノエビアスタジアム神戸（御崎公園球技場）	/shell/stands/north	写真から	commons.wikimedia.org		北の前の壁。top は dims の写し。腰壁は1段目の前の縁に沿って張り出し、その下の recess_in 奥に壁がある。pillar は柱形、door は白い扉、panel は垂れる板の y
+ノエビアスタジアム神戸（御崎公園球技場）	/shell/rooms	写真から	commons.wikimedia.org		x は北が＋、y はバックが＋、z は芝からの高さ（m）。色は、0〜255 の [赤, 緑, 青] か、# の6桁。
+ノエビアスタジアム神戸（御崎公園球技場）	/shell/rooms/cloth	写真から	commons.wikimedia.org		
+ノエビアスタジアム神戸（御崎公園球技場）	/shell/rooms/corner	写真から（一部は推定）	commons.wikimedia.org		
+ノエビアスタジアム神戸（御崎公園球技場）	/shell/rooms/end_window	写真から	commons.wikimedia.org		
+ノエビアスタジアム神戸（御崎公園球技場）	/shell/rooms/outside	写真から（一部は推定）	commons.wikimedia.org		
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_ceiling	写真から	commons.wikimedia.org		メインとバックの、光を通さない天井の板
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_rear_truss	写真から	commons.wikimedia.org		窓の上を弓なりに回る、後ろの骨組み
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_rear_cladding	写真から	commons.wikimedia.org		後ろの骨組みの奥の、青みの灰の外壁板
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/mast_column	写真から	commons.wikimedia.org		屋根を受けるコンクリートの柱。1つの屋根に6本、計12本
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/mast_arm	写真から	commons.wikimedia.org		柱の頭から枝に分かれる4本の腕
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_front_truss	写真から	commons.wikimedia.org		北と南の屋根の先の、白いトラス。逆V12個、縦材23本
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_front_deck	写真から	commons.wikimedia.org		白いトラスの奥に見える、白い波板の裏
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_panel_mid	写真から	commons.wikimedia.org		開いて重なった動く板の、中の段。北と南
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_panel_top	写真から	commons.wikimedia.org		開いて重なった動く板の、上の段。北と南
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_panel_brace	写真から	commons.wikimedia.org		上の段の両端の、大きなXの筋かい
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_ns_rib	写真から	commons.wikimedia.org		北と南の屋根の裏の、前後の桟。11本ずつ
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_north_ceiling	写真から	commons.wikimedia.org		北の屋根の裏の、光を通さない板
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_south_deck	写真から	commons.wikimedia.org		南の屋根の、光を通す波板と格子。外側だけ白く光る
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_south_purlin	写真から	commons.wikimedia.org		南の屋根の裏の、横の梁。6本
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_south_brace	写真から	commons.wikimedia.org		南の屋根の裏の、ひし形の筋かい
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_ns_rear_truss	写真から	commons.wikimedia.org		北と南の客席の後ろの上のトラス
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_ns_glow	写真から	commons.wikimedia.org		後ろのトラスの奥の、光を通す格子の帯。北も南も
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_ns_eave	写真から	commons.wikimedia.org		
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/mast_leg	写真から	commons.wikimedia.org		弓なりの骨が四隅で下りる脚。太い弦2本
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_corner_gap	写真から	commons.wikimedia.org		脚と北・南の天井の間の、暗い三角の開いた所と太い斜材
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_speaker_front	写真から	commons.wikimedia.org		白いトラスの中の、スピーカーらしい箱。 北は数えられず、南と同じと決めた
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/screen_led	写真から	commons.wikimedia.org		大型画面。北東と南西、幅12.0×高さ6.8m
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/screen_clock	写真から	commons.wikimedia.org		画面の左の、時計と計時の付いた黒い板
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/screen_name	写真から	commons.wikimedia.org		画面の上の、スタジアム名の白い板
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/screen_support	写真から	commons.wikimedia.org		画面の下の受けと、名前の板の細い支え
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_corner_brace	写真から	commons.wikimedia.org		四隅の、脚の節から上の梁へ伸びる太い斜材。 本数は写真で2〜3本。1つの節に3本と決めた
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_panel_post	写真から	commons.wikimedia.org		重なった動く板の、柱と下の横梁
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_panel_eave	写真から	commons.wikimedia.org		重なった動く板の、上の白い縁
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_panel_shadow	写真から（一部は推定）	commons.wikimedia.org		重なった動く板の間の、暗い奥。 中の奥行きは推定。暗くて形は見えない
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_south_glow	写真から	commons.wikimedia.org		南の天井の、後ろ寄りの光を通す所
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/roof_speaker_white	写真から	commons.wikimedia.org		南と北の白いトラスの中の、白い箱2つ。 北は、南と同じと決めた
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/screen_word	写真から	commons.wikimedia.org		画面の上の板の字と、計時の盤の 45。 板の字は競技場の名前（企業名）なので、一般の言葉 STADIUM に替えた
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/wall_north_bracket	写真から	commons.wikimedia.org		北の前の壁から出る、銀の腕木
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/far_end_window	写真から	commons.wikimedia.org		北と南のいちばん後ろの窓、18組ずつ
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/far_end_beam	写真から	commons.wikimedia.org		
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/far_end_pillar	写真から	commons.wikimedia.org		
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/far_hill	写真から	commons.wikimedia.org		北の開いた所から見える山、空、建物。 3Dで描ける 700 m より手前に置くため、本当の遠さでなく 590 m に、見える高さをそろえて置いた
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/side_turf	写真から	commons.wikimedia.org		芝の外の人工芝の帯
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/side_floor_north	写真から	commons.wikimedia.org		北の壁の前の明るい緑の床
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/side_curb_north	写真から	commons.wikimedia.org		北の奥まった壁の足もとのコンクリートの縁
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/gate_player	写真から	commons.wikimedia.org		選手の出入口の門、えんじに白い縁、1つ
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/gate_north	写真から（一部は推定）	commons.wikimedia.org		北の口 119〜122、4つ。 122番の位置だけ、ほかの間隔からの推定
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/gate_back_center	写真から	commons.wikimedia.org		バック中央の出入口の切り込み、1つ
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/gate_back_center_beam	写真から	commons.wikimedia.org		バック中央の出入口の上の白い梁、1本（字は描かない）
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/wall_north_parapet	写真から	commons.wikimedia.org		北の前の張り出した腰壁、1枚
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/wall_north_recess	写真から	commons.wikimedia.org		北の腰壁の下の奥まった壁、1枚
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/wall_north_pillar	写真から	commons.wikimedia.org		北の奥まった壁の柱形、8本
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/wall_north_door	写真から	commons.wikimedia.org		北の奥まった壁の白い扉、6枚
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/wall_north_hole	写真から	commons.wikimedia.org		北の壁の東の端の黒い口、1つ
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/wall_north_end	写真から	commons.wikimedia.org		北の壁の東の端の、足もとまで続く壁、1枚
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/far_end_wall	写真から	commons.wikimedia.org		北と南の最後列の後ろ、窓の下の壁、2枚
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/step_mouth_day	写真から（一部は推定）	commons.wikimedia.org		北の口の奥に見える、外の明るさ。 見える明るさだけ。奥の形は推定
+ノエビアスタジアム神戸（御崎公園球技場）	/parts/seat_pitch_chair	推定	このサイト		THE PITCH の椅子（えんじ）。 大きく写った写真が無い。VIP と同じ形とした
+ノエビアスタジアム神戸（御崎公園球技場）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		空中写真から。
+ノエビアスタジアム神戸（御崎公園球技場）	web/stadiums/kobe/index.js の kit（服の色）	推定	このサイト		描いた絵の見え方で調整した。
+エディオンピースウイング広島（広島サッカースタジアム）	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。ほかのスタジアムと同じ値。
+エディオンピースウイング広島（広島サッカースタジアム）	/dims/eye_height_wheelchair	推定	このサイト		車いすに座った人の目の高さ。仮の値。
+エディオンピースウイング広島（広島サッカースタジアム）	/dims/roof_inner_north	写真に合わせた	maps.gsi.go.jp		北の屋根の前の縁まで。写真から測り直した /shell/roof/edge と同じ。平面図では 58.5、確認に使った国土地理院の空中写真では 60.0。
+エディオンピースウイング広島（広島サッカースタジアム）	/dims/roof_back_height	推定	このサイト		メインとバックの屋根の後ろの縁の高さ。測っていない仮の値。
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/chairs	写真から（一部は推定）	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rooms/back3	写真に合わせた（一部は推定）	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rooms/back4	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rooms/main4_ends	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rooms/north_doors	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rooms/gates	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rooms/ground	写真に合わせた（一部は推定）	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rooms/boards	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rooms/bench	写真に合わせた（一部は推定）	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rooms/corner_deck	写真に合わせた（一部は推定）	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rooms/around	写真に合わせた（一部は推定）	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/stands/parapet_3f	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/stands/balcony	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/stands/mouths	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/stands/back_mouth	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/stands/south_back	写真から	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/roof	写真から	commons.wikimedia.org		長さは m、x は北が正、y は中央の線からの距離（メインとバックは同じ形）、z は芝から上。屋根の下面の高さは、南北の断面（south.line、edge.z と edge.deck、north.line）から求める。中央の線からの距離が drop_from を超えると、超えた距離と x に応じて高さを下げる。
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/bar	写真から	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/front_sides	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/aisle_front	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/board	写真から	commons.wikimedia.org		手すりの下の黒い案内の板。両端の柱の間に1枚ずつ、口のあるブロックは真ん中にも1枚。字は後ろの通路の側だけで、ブロックの番号と列だけにした。
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/aisle_back	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/stair_gate	写真に合わせた	commons.wikimedia.org		上の段の縦の通路の下り口に立つ枠。南の後ろの段と2層。踊り場（26列・5列の高さ）の前の縁に立ち、tops は踊り場の床から棒4本まで。上から2本目が両わきへ延び、口の側は段に沿って下り、席の側は棒2本の手すりへつながる。幅は柱の真ん中の間。
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/stair_side	写真に合わせた	commons.wikimedia.org		縦の通路の両わきの、逆U字の細い枠。踊り場の2列上から、2列に1つ。上の棒は、段に沿って前へ下がる。
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/upper_front	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/mouth	写真に合わせた（一部は推定）	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/band	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/corner_front	写真から	commons.wikimedia.org		隅の15列の前の壁の棒1本。高さは15列の床から 0.73（ほかの手すりと同じ決まり）。内側に黒いコップ受け。
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/back_deck	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/corner_view	写真に合わせた	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/south_back	写真に合わせた	commons.wikimedia.org		南のいちばん後ろの壁の上の、縦の桟の柵。壁の上の縁からが見える。
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/upper_back	写真から	commons.wikimedia.org		2層のいちばん後ろの透明な板。上は背もたれから 0.95 上。いちばん後ろの列が変わる所で、段々になる。
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/row_label	写真から（一部は推定）	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/exit_sign	写真に合わせた（一部は推定）	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/ads_main	写真から	commons.wikimedia.org		メインの前の壁の板。文字とロゴは描かず、白を多く、青と赤を混ぜる。x の範囲から、縦の通路の正面を空ける。
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/ads_upper	写真から	commons.wikimedia.org		2層の前の壁と、南の隅の4階の板の、色の板。灯具の黒い箱の所で切れる。
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/upper_lamps	写真から	commons.wikimedia.org		2層の前の壁の、黒い小さい箱。9.0 おき。at は箱の前の面の真ん中（x, y, z）、aim は向き。夜に光るかは写真で確かめられていない。
+エディオンピースウイング広島（広島サッカースタジアム）	/shell/rails/terrace_lamps	写真から	commons.wikimedia.org		
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/seat_purple	写真から	commons.wikimedia.org		ふつうの椅子（紫）
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/seat_blue	写真から	commons.wikimedia.org		ふつうの椅子（青）
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/seat_grey	写真から	commons.wikimedia.org		ふつうの椅子（明るい灰色。南の 33列から後ろと、2層の後ろ）
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/seat_upper_black	写真から（一部は推定）	commons.wikimedia.org		2層の中央の前3列の黒い椅子。507・509、528〜530。 黒いことだけ写真で確認（メイン側）。椅子の形とバック側の色は推定
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/seat_row_plate	写真から	commons.wikimedia.org		列の端の席の足に付く、黒い丸い札
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/room_4f_board	写真から	commons.wikimedia.org		パーティーテラスの端に1つだけ残る、幅 2.2 の短い箱の天板
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/room_4f_board_board	写真から	commons.wikimedia.org		パーティーテラスの端に1つだけ残る、幅 2.2 の短い箱の座る側の板
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/room_4f_board_front	写真から	commons.wikimedia.org		パーティーテラスの端に1つだけ残る、幅 2.2 の短い箱の前の青紫の板
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/room_press_desk	写真から（一部は推定）	commons.wikimedia.org		記者席の白い机。12か所×3列、1つに2席
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/room_press_chair	写真から	commons.wikimedia.org		記者席の3列の黒い椅子
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_wing_deck	写真から	commons.wikimedia.org		メインとバックの弓なりの屋根の板（折板、日を通さない）、2枚
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_wing_edge	写真から	commons.wikimedia.org		弓なりの屋根の先の縁の白い帯と、とい、2本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_wing_rafter	写真から	commons.wikimedia.org		弓なりの屋根の骨、4.5mごとに29本ずつ、58本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_wing_purlin	写真から	commons.wikimedia.org		弓なりの屋根の、骨をつなぐ細い桁、2.5mごとに21本ずつ
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_wing_brace	写真から（一部は推定）	commons.wikimedia.org		弓なりの屋根の裏の、X形の丸い材
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_keel	写真から	commons.wikimedia.org		弓なりの屋根の途中を渡る箱形の大きなトラス、2本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_strut	写真から	commons.wikimedia.org		大きなトラスから下がるV字の材（3本で1組、地面に着かない）、片側2組、4組
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_string	写真から	commons.wikimedia.org		V字の先を通る、張った綱（2本1組）、片側1組
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_string_clamp	写真から	commons.wikimedia.org		張った綱の端の留め具、4個
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_rear_column	写真から（一部は推定）	commons.wikimedia.org		最後列の後ろの、外へ倒れる柱、片側15本、30本。 上の端と傾きは写真。下の端の高さだけは、構造の断面図からの推定
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_keel_box	写真から	commons.wikimedia.org		大きなトラスの中の灰白の箱、片側2個、4個
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_ladder	写真から	commons.wikimedia.org		北の隅の、屋根の裏に沿って下りる点検階段、2本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/mast_south	写真から	commons.wikimedia.org		南の隅の太い斜めの柱、隅ごとに2本、4本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/mast_south_head	写真から	commons.wikimedia.org		南の柱の頭の、トラスと綱が集まる金具、2個
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/mast_north	写真から	commons.wikimedia.org		北の隅の太い斜めの柱、隅ごとに1本、2本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_corner_wall	写真から	commons.wikimedia.org		北の2つの隅をふさぐ、灰色の板の壁。下は4階の床まで
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_north_deck	写真から	commons.wikimedia.org		北の屋根の板（折板、日を通さない）
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_north_edge	写真から	commons.wikimedia.org		北の屋根の前の縁の白い帯と、とい
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_north_rafter	写真から	commons.wikimedia.org		北の屋根の骨、8.5mごとに10本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_north_purlin	写真から	commons.wikimedia.org		北の屋根の桁（3.2mごと）と、細い筋（骨の間に3本ずつ）
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_north_brace	写真から	commons.wikimedia.org		北の屋根の裏の、X形の丸い材、全部の間
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_north_strut	写真から	commons.wikimedia.org		北の4階から屋根の骨へ伸びる斜めの支え、12本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_north_post	写真から	commons.wikimedia.org		北の4階の後ろの細い縦の柱、12本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_north_walk	写真から	commons.wikimedia.org		北の屋根から下がる、端から端までの点検の通路、1本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_north_wall	写真から	commons.wikimedia.org		北の4階の後ろの白い壁。4階の床から屋根まで全体と、隅の斜めの2枚
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_canopy	写真から（一部は推定）	commons.wikimedia.org		南の屋根の前の、日を通す庇の板。 日を通す割合 0.65 は推定（空が白く透けて見える濃さから）。日なたの計算では、板は素通しにして、骨とといだけを影にする
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_edge	写真から	commons.wikimedia.org		南の庇の前の縁（はしご形の2本の線）
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_rafter	写真から	commons.wikimedia.org		南の庇の骨、4.25mごとに19本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_purlin	写真から	commons.wikimedia.org		南の庇の桁6本と、板の押さえの細い線
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_gutter	写真から	commons.wikimedia.org		南の庇の、骨1つおきの暗い溝のとい
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_brace	写真から	commons.wikimedia.org		南の庇の両端の、ジグザグの丸い材
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_keel	写真から	commons.wikimedia.org		南の屋根の箱形の大きなトラス、1本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_strut	写真から	commons.wikimedia.org		南のトラスから下がるV字の材（2本で1組）、4組
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_string	写真から	commons.wikimedia.org		南のV字の先を通る、白い箱形の張った材、1本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_wall	写真から（一部は推定）	commons.wikimedia.org		南の最後列の後ろの、屋根につながる白い曲がった壁
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_rib	写真から	commons.wikimedia.org		曲がった壁の内側の骨、4.25mごと、27本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_girt	写真から	commons.wikimedia.org		壁の横の材。約 3 m おき（斜め材の節の高さと、その中間）
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_wall_brace	写真から	commons.wikimedia.org		曲がった壁の、ひし形の網に見える丸い材
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/lamp_wing_front	写真から	commons.wikimedia.org		弓なりの屋根の先の照明の列、片側34台、68台
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_walk_front	写真から	commons.wikimedia.org		先の照明の下の通路、2本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/lamp_wing_keel	写真から	commons.wikimedia.org		大きなトラスの中の照明の列、片側34台、68台
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_walk_keel	写真から	commons.wikimedia.org		大きなトラスの中の通路、翼の2本と南の1本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_walk_cross	写真から	commons.wikimedia.org		先の通路と大きなトラスを結ぶ渡り、メインに1本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/lamp_corner_south	写真から	commons.wikimedia.org		南の隅の照明の群れ、3段6列の18台ずつ、36台
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_walk_corner	写真から	commons.wikimedia.org		南の隅の照明の下の斜めの通路、2本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/lamp_corner_north	写真から	commons.wikimedia.org		北の隅の照明の群れ、14台ずつ、28台
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/lamp_event	写真から（一部は推定）	commons.wikimedia.org		通路の上の黒い動く照明、翼に6台ずつ、北に2台、14台。 写真で確かめたのは翼のバックの3台と北の2台。残りは間隔からの推定
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_speaker_wing	写真から	commons.wikimedia.org		大きなトラスのすぐ下の黒いスピーカー、片側に縦長7台と、横に2台並ぶ物3組、26台。 メインの x −38〜38 と、バックの −16〜39 は写真。残りはメインと同じ並びとみた
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_speaker_north	写真から	commons.wikimedia.org		北の黒いスピーカー、通路の下に4台、壁の上の縁に3台
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_speaker_south	写真から	commons.wikimedia.org		南の黒いスピーカー、画面の下に3台、トラスの下に7台
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_node_box	写真から	commons.wikimedia.org		北の屋根の節の小さな黒い箱、9個
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/screen_north	写真から	commons.wikimedia.org		北の大型画面、横32m高さ9m、1面
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/screen_north_frame	写真から	commons.wikimedia.org		北の大型画面の後ろの鋼の枠（厚さ2.5m、柱は4.25mごと）と、横のはしご形の塔
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/screen_south	写真から	commons.wikimedia.org		南の大型画面、横16m高さ9m、1面
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/screen_clock	写真から	commons.wikimedia.org		南の画面の隣の時計の板（時計、45分計、数字の窓6つ）、1枚
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/screen_south_frame	写真から	commons.wikimedia.org		南の画面の後ろと横のはしご形の塔、上の短い柱、下の網の通路
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_rear_girder	写真から（一部は推定）	commons.wikimedia.org		弓なりの屋根の後ろの縁を通る桁、2本。 後ろの縁の両端の、柱より外の所は推定
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_rear_edge	写真から	commons.wikimedia.org		弓なりの屋根の後ろの縁の、白い縁取り
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_corner_trim	写真から	commons.wikimedia.org		南の2つの隅の、開いた所の縁取り
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_keel_web	写真から	commons.wikimedia.org		大きなトラスの、W 形の丸い材
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_keel_web	写真から	commons.wikimedia.org		南の大きなトラスの、W 形の丸い材
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_north_pipe	写真から	commons.wikimedia.org		北の画面の枠と斜めの支えをつなぐ細い棒
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_edge_bracket	写真から	commons.wikimedia.org		先の縁の、骨の先ごとの受け金具
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_rung	写真から	commons.wikimedia.org		南の庇の前の縁の、はしごの横棒
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_strut_foot	写真から	commons.wikimedia.org		翼の V 字の材の先の、塊の金具、4個
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_head_fork	写真から	commons.wikimedia.org		南の柱の頭で綱2本を受ける、二また金具、4個
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_south_receiver	写真から	commons.wikimedia.org		南の庇の、骨の横の小さい受け金具
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/roof_wall_fence	写真から	commons.wikimedia.org		北の4階の後ろの壁の上の、低い柵
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/lamp_face	写真から	commons.wikimedia.org		照明の光る面。1台に横長の棒3本、200台
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/lamp_corner_frame	写真から	commons.wikimedia.org		隅の照明の群れを支える枠、4つ
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/screen_back	写真から	commons.wikimedia.org		大型画面のすぐ後ろの黒い箱の並び。 箱は画面にじかに付けた。間があると、北の4階から見上げたときに、画面の裏の光がのぞく
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/screen_clock_marks	写真から	commons.wikimedia.org		時計の板の針、目盛り、数字の窓
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_ns_front	写真から	commons.wikimedia.org		北と南の1列目の前の壁の上の棒1本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_aisle_front	写真から	commons.wikimedia.org		横の通路の手前の、棒1本の手すり。2脚に1本の柱（バックの 136〜142 は丸い棒、ほかは板）と、前へ折れる端
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_back_deck	写真から（一部は推定）	commons.wikimedia.org		バルコニーの14列の後ろと、3階の車いす・思いやりの席の前の棒1本。 メインと北の3階は、バックと同じとした
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_aisle_board	写真から	commons.wikimedia.org		手すりの下の黒い案内の板（ブロックの番号と列だけ）
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_aisle_back	写真から	commons.wikimedia.org		横の通路の奥の、棒2本の手すり
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_mouth_short	写真から	commons.wikimedia.org		出入口の口のわきの、短い棒2本の手すり
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_stair_gate	写真から	commons.wikimedia.org		上の段の縦の通路の下り口に立つ、背の高い枠と、両わきへ下りる棒
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_stair_side	写真から（一部は推定）	commons.wikimedia.org		縦の通路の両わきの、逆U字の細い枠。2列に1つ。 2層の始まりの列は、南と同じ決まりからの推定
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_upper_front	写真から	commons.wikimedia.org		2層の前の壁の上の棒1本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_mouth_side	写真から（一部は推定）	commons.wikimedia.org		出入口の口の、両わきの壁の上の斜めの棒。手前の端で下りて、となりの手すりにつながる。バックの口の、棒の端の形は推定
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_mouth_top	写真から	commons.wikimedia.org		出入口の口の、後ろの壁の上の棒
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_balcony_upper	写真から	commons.wikimedia.org		23列の前の帯の上の棒（バルコニーの上と、引き出し式の段の上）
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_corner_front	写真から	commons.wikimedia.org		隅の15列の前の壁の棒1本と、内側のコップ受け
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_corner_side	写真から（一部は推定）	commons.wikimedia.org		四隅の門へ落ちる壁の上の棒2本。 写真で確かめたのは南東だけで、ほかは同じとした
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_vip_block	写真から	commons.wikimedia.org		VIP の外の4つのかたまりの前の棒1本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_south_back	写真から	commons.wikimedia.org		南のいちばん後ろの壁の上の、縦の桟の柵
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_upper_back	写真から	commons.wikimedia.org		2層のいちばん後ろの透明な板
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/rail_upper_back_post	写真から	commons.wikimedia.org		2層のいちばん後ろの透明な板の、細い柱
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/step_row_label	写真から	commons.wikimedia.org		縦の通路の、段の前の面の列の番号（南の27列から後ろ）
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_upper_lamp	写真から	commons.wikimedia.org		2層の前の壁の、黒い小さい灯具。 夜に光るかは写真で確かめられていない
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_terrace_lamp	写真から	commons.wikimedia.org		南の両隅の4階の板の上の、黒い小さい灯具
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/door_exit_sign	写真から（一部は推定）	commons.wikimedia.org		出入口の口のまぐさの、光る緑の表示。 北は同じとした
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/pitch_ad_board_main	写真から	commons.wikimedia.org		メインの前の壁の看板（色だけ）
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/pitch_ad_board_upper	写真から	commons.wikimedia.org		2層の前の壁と、南の両隅の4階の板の看板（色だけ）
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/pitch_kerb	写真から	commons.wikimedia.org		前の壁の足もとの、コンクリートの細い帯。幅 0.42
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/pitch_drain_grate	写真から	commons.wikimedia.org		足もとの帯の、灰色の格子のふた。片側に8つ
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/pitch_floor_box	写真から	commons.wikimedia.org		北と南の壁の足もとの、小さい箱
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/room_gate_inner	写真から	commons.wikimedia.org		隅の門の奥の灰色の壁と、口のすぐ奥の床と、南東の門の柱と巻き上げたシャッター。 壁は、北西と南西が口から 1.3 m、北東が 2.6 m で終わる（±0.3 m）
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/pitch_bench_roof	写真から	commons.wikimedia.org		ベンチの透明な屋根。2つ、1つに板10枚
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/pitch_official_shelter	写真から	commons.wikimedia.org		2つのベンチの間の、白い枠の透明な丸屋根。1つ
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/room_column	写真から	commons.wikimedia.org		3階と4階の黒い角の柱。メイン14本・バック14本と、北
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/room_3f_back	写真から	commons.wikimedia.org		3階の奥の、茶色と黒の壁
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/room_line_light	写真から	commons.wikimedia.org		3階の天井の、電球色の線の照明。柱の間ごとに1本
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/room_4f_back	写真から	commons.wikimedia.org		バックの4階の奥の、茶色と黒の壁とガラス
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/door_north_4f	写真から（一部は推定）	commons.wikimedia.org		北の4階の白い壁の、黒い出入口。3つ。 柱の間の割合で読んだ。北東の隅の1つは写真の端で切れていて、外の縁は推定
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/pitch_turf_band	写真から	commons.wikimedia.org		天然芝の外の、明るい黄緑の人工芝の帯。幅 4.7 と 5.7
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/pitch_led_board	写真から	commons.wikimedia.org		ピッチの脇の、黒い電光の板。南・北・バック
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/pitch_tech_area	写真から	commons.wikimedia.org		ベンチの前の、白い破線。2組
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/out_sw_buildings	写真から	commons.wikimedia.org		南西の隅から見える、白・灰・茶のビル
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/out_north_buildings	写真から	commons.wikimedia.org		北の屋根の上に頭だけ出る、白いビル
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/out_under_terrace	写真から	commons.wikimedia.org		南の隅の4階の床の下のすき間に見える、低い木
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/pitch_bench_bar	写真から	commons.wikimedia.org		ベンチの透明な屋根の、白い骨
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/pitch_led_back	写真から	commons.wikimedia.org		電光の板の裏と横の面
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/pitch_led_prop	推定	このサイト		電光の板の裏の、斜めの支え。 裏がはっきり写った写真が無い。自分で立つ板に要る支えとして、1 m おきに置いた
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/room_door_frame	写真から	commons.wikimedia.org		北の4階の出入口の黒い枠
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/door_north_light	写真から	commons.wikimedia.org		北の4階の出入口の奥の、明るい所
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/room_gate_door	写真から	commons.wikimedia.org		北西と南西の門の、口の手前の横の壁の、暗い灰色の片開きの扉。 高さは写真で 1.5〜1.9
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/out_under_wall	写真から	commons.wikimedia.org		南の隅の4階の床の下に見える、ベージュの低い壁
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/out_under_rail	写真から	commons.wikimedia.org		その壁の上の、外の柵
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/out_back_house	写真から	commons.wikimedia.org		バックの外と南の隅の外の、白っぽい建物
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/out_ground	推定	このサイト		スタジアムの外の地面。 席からはほとんど見えない。外の物の足もとが浮かないように置いた
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/step_terrace	写真から	commons.wikimedia.org		客席のコンクリートの段。 前の縁と高さは席の表の列から計算した。床は列の後ろの縁まで1枚で続く
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/step_stair	写真から	commons.wikimedia.org		縦の通路の、コンクリートの踏み段。1列に2段、2層は3段。 1層は1列に2段、2層と4階の北は3段。座席図の踏み段の箱と位置を合わせた
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/step_crossaisle	写真から	commons.wikimedia.org		横の通路と、その奥の立ち上がり。南北と2層。 横の通路、踊り場、口の床。バックの後ろの足もとの幅1mの床も含む
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_front_long	写真から	commons.wikimedia.org		メインとバックの1列目の前の、白いコンクリートの低い壁。上の縁は芝の側 0.87、客席の側 0.77、厚さ 0.13
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_front_end	写真から	commons.wikimedia.org		北と南の1列目の前の、白いコンクリートの壁
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_front_gate	写真から（一部は推定）	commons.wikimedia.org		前の壁の、通路の正面にはまる灰色の金属の板。北2・南2・バック2・メイン5。 メインのうち2枚（x -48.4 と 48.4）は、写真で見えず、通路との並びから推定
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/door_corner_gate	写真から	commons.wikimedia.org		南西・北西・北東の隅の、ピッチの高さの出入口。3つ。口の幅 6.3・6.0・4.1、上の縁 3.4
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_gate_side	写真から	commons.wikimedia.org		隅の門の両側の、奥へ上がる打放しの壁
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_gate_beam	写真から	commons.wikimedia.org		隅の門の上を横切る、上の段の前の壁
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_se_gate_side	写真から	commons.wikimedia.org		南東の門の両側の、打放しの壁
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/room_3f_board	写真から	commons.wikimedia.org		3階の、カウンターの席の前の紺の板。 上の机は椅子と机の組
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_ribbon_board	写真から	commons.wikimedia.org		4階の前の、電光の帯。芝の側と下の面だけで、内側はコンクリート
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_terrace_panel	写真から	commons.wikimedia.org		南西と南東の4階の前の、灰色の縦溝の板。2面
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/door_back_vomitory	写真から	commons.wikimedia.org		バックの1層の、北寄りの大きな口
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_back_vomitory_box	写真から	commons.wikimedia.org		バックの大きな口の上の、142 の車いすの席の前の白い壁。 両わきの wall_3f_low と同じ作り。x 41.0〜47.9、上の縁 8.68
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_upper_front	写真から	commons.wikimedia.org		2層の前の、灰色の縦溝の壁。メインとバック
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/door_upper_vomitory	写真から	commons.wikimedia.org		2層の客席の口。メイン7つ・バック7つ
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_upper_side	写真から	commons.wikimedia.org		2層の両端の、打放しの壁
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/door_south_lower	写真から	commons.wikimedia.org		南の客席の、下の大きな口。2つ
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/door_south_upper	写真から	commons.wikimedia.org		南の客席の、上の口。4つ
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/door_north_vomitory	写真から	commons.wikimedia.org		北の客席の口。2つ
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_north_vomitory_board	写真から	commons.wikimedia.org		北の口の上の、白い横長の壁。2枚。 縁の位置は座席図の線に合わせた
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_south_cross	写真から	commons.wikimedia.org		南の太い横の通路の前の、低い立ち上がり
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_south_back	写真から	commons.wikimedia.org		南のいちばん後ろの壁
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/step_aisle	写真から	commons.wikimedia.org		縦の通路の、段の床と立ち上がり
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_3f_low	写真から（一部は推定）	commons.wikimedia.org		3階の、車いすと思いやりの席の前の白い低い壁。137 と 159 も。 101・102・131 は写真に写らず、向かい合うブロックと同じとした
+エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_south_end	写真から	commons.wikimedia.org		南の上の段の、両端の壁
+エディオンピースウイング広島（広島サッカースタジアム）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		向きは、工事中の空中写真の屋根の骨組みから。中央は、その写真を図面と座席図に合わせて決めた。撮影の時、白線はまだ無かった。
+エディオンピースウイング広島（広島サッカースタジアム）	web/stadiums/hiroshima/index.js の kit（服の色）	推定	このサイト		何から決めたかの記録は残っていない。

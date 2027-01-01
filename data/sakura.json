@@ -1,0 +1,9528 @@
+{
+ "names": {
+  "official": "長居球技場",
+  "shown": "YANMAR HANASAKA STADIUM（長居球技場）"
+ },
+ "capacity": {
+  "total": 24665
+ },
+ "dims": {
+  "eye_height_seated": {
+   "value": 1.2
+  },
+  "eye_from_back": {
+   "value": 0.25
+  },
+  "chair_back_top": {
+   "value": 0.73
+  },
+  "chair_back_top_south": {
+   "value": 0.46
+  },
+  "front_wall_main": {
+   "value": 39.3
+  },
+  "front_wall_main_top": {
+   "value": 0.62
+  },
+  "front_wall_main_upper": {
+   "value": 54.75
+  },
+  "front_wall_main_upper_top": {
+   "value": 10.63
+  },
+  "back_wall_main_upper": {
+   "value": 70.15
+  },
+  "front_wall_back": {
+   "value": 44.6
+  },
+  "front_wall_back_top": {
+   "value": 2.53
+  },
+  "walk_back_floor": {
+   "value": 9.1
+  },
+  "front_wall_back_upper": {
+   "value": 60.1
+  },
+  "front_wall_back_upper_top": {
+   "value": 9.73
+  },
+  "front_wall_north": {
+   "value": 60
+  },
+  "front_wall_north_top": {
+   "value": 0.8
+  },
+  "front_wall_north_upper": {
+   "value": 75
+  },
+  "front_wall_north_upper_top": {
+   "value": 5.05
+  },
+  "front_wall_south": {
+   "value": 76.35
+  },
+  "front_wall_south_top": {
+   "value": -0.05
+  },
+  "walk_south_floor": {
+   "value": 2.4
+  },
+  "aisle_width_main": {
+   "value": 1.05
+  },
+  "aisle_width_back": {
+   "value": 1
+  },
+  "aisle_width_north": {
+   "value": 0.987
+  },
+  "aisle_width_south": {
+   "value": 1.14
+  }
+ },
+ "decks": {
+  "main": {
+   "facing": 90,
+   "way": 1,
+   "steps": [
+    [
+     1,
+     17,
+     40.414,
+     0.124,
+     0.794,
+     0.2762
+    ],
+    [
+     18,
+     19,
+     54.25,
+     5.44,
+     0.8,
+     0.62
+    ]
+   ]
+  },
+  "main_club": {
+   "facing": 90,
+   "way": 1,
+   "steps": [
+    [
+     1,
+     2,
+     56.35,
+     6.58,
+     1.15,
+     0.57
+    ],
+    [
+     3,
+     3,
+     58.95,
+     7.75,
+     0,
+     0
+    ]
+   ]
+  },
+  "main_upper": {
+   "facing": 90,
+   "way": 1,
+   "steps": [
+    [
+     21,
+     38,
+     56.455,
+     10.584,
+     0.783,
+     0.5464
+    ]
+   ]
+  },
+  "back": {
+   "facing": 270,
+   "way": -1,
+   "steps": [
+    [
+     1,
+     7,
+     45.318,
+     2,
+     0.76,
+     0.3177
+    ],
+    [
+     8,
+     13,
+     50.638,
+     4.239,
+     0.76,
+     0.3455
+    ],
+    [
+     14,
+     19,
+     55.198,
+     6.325,
+     0.76,
+     0.3712
+    ]
+   ]
+  },
+  "back_upper": {
+   "facing": 270,
+   "way": -1,
+   "steps": [
+    [
+     20,
+     27,
+     62.615,
+     9.418,
+     0.781,
+     0.4019
+    ],
+    [
+     28,
+     35,
+     68.863,
+     12.643,
+     0.781,
+     0.4218
+    ],
+    [
+     36,
+     43,
+     75.11,
+     16.027,
+     0.781,
+     0.4416
+    ]
+   ]
+  },
+  "north": {
+   "facing": 180,
+   "way": 1,
+   "steps": [
+    [
+     1,
+     13,
+     62.093,
+     0.095,
+     0.819,
+     0.2836
+    ]
+   ]
+  },
+  "north_upper": {
+   "facing": 180,
+   "way": 1,
+   "steps": [
+    [
+     14,
+     29,
+     75.845,
+     4.694,
+     0.77,
+     0.3212
+    ]
+   ]
+  },
+  "south": {
+   "facing": 0,
+   "way": -1,
+   "steps": [
+    [
+     1,
+     10,
+     76.814,
+     -0.087,
+     0.901,
+     0.287
+    ],
+    [
+     11,
+     19,
+     87.1,
+     2.51,
+     0.73,
+     0.317
+    ]
+   ]
+  }
+ },
+ "blocks": {
+  "items": [
+   {
+    "code": "下層1-7",
+    "name": "メイン下層 1〜7番",
+    "label": "1〜7番",
+    "slug": "main-lower-1",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層8-23",
+    "name": "メイン下層 8〜23番",
+    "label": "8〜23番",
+    "slug": "main-lower-8",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層24-39",
+    "name": "メイン下層 24〜39番",
+    "label": "24〜39番",
+    "slug": "main-lower-24",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層40-55",
+    "name": "メイン下層 40〜55番",
+    "label": "40〜55番",
+    "slug": "main-lower-40",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層56-71",
+    "name": "メイン下層 56〜71番",
+    "label": "56〜71番",
+    "slug": "main-lower-56",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層72-78",
+    "name": "メイン下層 72〜78番",
+    "label": "72〜78番",
+    "slug": "main-lower-72",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層79-83",
+    "name": "メイン下層 79〜83番",
+    "label": "79〜83番",
+    "slug": "main-lower-79",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層84-97",
+    "name": "メイン下層 84〜97番",
+    "label": "84〜97番",
+    "slug": "main-lower-84",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層98-109",
+    "name": "メイン下層 98〜109番",
+    "label": "98〜109番",
+    "slug": "main-lower-98",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層110-123",
+    "name": "メイン下層 110〜123番",
+    "label": "110〜123番",
+    "slug": "main-lower-110",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層124-128",
+    "name": "メイン下層 124〜128番",
+    "label": "124〜128番",
+    "slug": "main-lower-124",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層129-135",
+    "name": "メイン下層 129〜135番",
+    "label": "129〜135番",
+    "slug": "main-lower-129",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層136-151",
+    "name": "メイン下層 136〜151番",
+    "label": "136〜151番",
+    "slug": "main-lower-136",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層152-167",
+    "name": "メイン下層 152〜167番",
+    "label": "152〜167番",
+    "slug": "main-lower-152",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層168-183",
+    "name": "メイン下層 168〜183番",
+    "label": "168〜183番",
+    "slug": "main-lower-168",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層184-199",
+    "name": "メイン下層 184〜199番",
+    "label": "184〜199番",
+    "slug": "main-lower-184",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "下層200-206",
+    "name": "メイン下層 200〜206番",
+    "label": "200〜206番",
+    "slug": "main-lower-200",
+    "stand": "main",
+    "tier": 1,
+    "deck": "main"
+   },
+   {
+    "code": "プラチナ1-6",
+    "name": "メイン中層 プラチナシート 1〜6番",
+    "label": "プラチナシート 1〜6番",
+    "slug": "main-platinum-1",
+    "stand": "main",
+    "tier": 2,
+    "deck": "main_club"
+   },
+   {
+    "code": "プラチナ7-20",
+    "name": "メイン中層 プラチナシート 7〜20番",
+    "label": "プラチナシート 7〜20番",
+    "slug": "main-platinum-7",
+    "stand": "main",
+    "tier": 2,
+    "deck": "main_club"
+   },
+   {
+    "code": "プラチナ21-34",
+    "name": "メイン中層 プラチナシート 21〜34番",
+    "label": "プラチナシート 21〜34番",
+    "slug": "main-platinum-21",
+    "stand": "main",
+    "tier": 2,
+    "deck": "main_club"
+   },
+   {
+    "code": "プラチナ35-48",
+    "name": "メイン中層 プラチナシート 35〜48番",
+    "label": "プラチナシート 35〜48番",
+    "slug": "main-platinum-35",
+    "stand": "main",
+    "tier": 2,
+    "deck": "main_club"
+   },
+   {
+    "code": "プラチナ49-62",
+    "name": "メイン中層 プラチナシート 49〜62番",
+    "label": "プラチナシート 49〜62番",
+    "slug": "main-platinum-49",
+    "stand": "main",
+    "tier": 2,
+    "deck": "main_club"
+   },
+   {
+    "code": "プラチナ63-76",
+    "name": "メイン中層 プラチナシート 63〜76番",
+    "label": "プラチナシート 63〜76番",
+    "slug": "main-platinum-63",
+    "stand": "main",
+    "tier": 2,
+    "deck": "main_club"
+   },
+   {
+    "code": "CLUB136-151",
+    "name": "メイン中層 CLUB CEREZO 136〜151番",
+    "label": "CLUB CEREZO 136〜151番",
+    "slug": "main-club-136",
+    "stand": "main",
+    "tier": 2,
+    "deck": "main_club"
+   },
+   {
+    "code": "CLUB152-167",
+    "name": "メイン中層 CLUB CEREZO 152〜167番",
+    "label": "CLUB CEREZO 152〜167番",
+    "slug": "main-club-152",
+    "stand": "main",
+    "tier": 2,
+    "deck": "main_club"
+   },
+   {
+    "code": "CLUB168-183",
+    "name": "メイン中層 CLUB CEREZO 168〜183番",
+    "label": "CLUB CEREZO 168〜183番",
+    "slug": "main-club-168",
+    "stand": "main",
+    "tier": 2,
+    "deck": "main_club"
+   },
+   {
+    "code": "CLUB184-199",
+    "name": "メイン中層 CLUB CEREZO 184〜199番",
+    "label": "CLUB CEREZO 184〜199番",
+    "slug": "main-club-184",
+    "stand": "main",
+    "tier": 2,
+    "deck": "main_club"
+   },
+   {
+    "code": "CLUB200-206",
+    "name": "メイン中層 CLUB CEREZO 200〜206番",
+    "label": "CLUB CEREZO 200〜206番",
+    "slug": "main-club-200",
+    "stand": "main",
+    "tier": 2,
+    "deck": "main_club"
+   },
+   {
+    "code": "上層1-7",
+    "name": "メイン上層 1〜7番",
+    "label": "1〜7番",
+    "slug": "main-upper-1",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層8-24",
+    "name": "メイン上層 8〜24番",
+    "label": "8〜24番",
+    "slug": "main-upper-8",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層25-41",
+    "name": "メイン上層 25〜41番",
+    "label": "25〜41番",
+    "slug": "main-upper-25",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層42-58",
+    "name": "メイン上層 42〜58番",
+    "label": "42〜58番",
+    "slug": "main-upper-42",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層59-75",
+    "name": "メイン上層 59〜75番",
+    "label": "59〜75番",
+    "slug": "main-upper-59",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層76-97",
+    "name": "メイン上層 76〜97番",
+    "label": "76〜97番",
+    "slug": "main-upper-76",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層98-114",
+    "name": "メイン上層 98〜114番",
+    "label": "98〜114番",
+    "slug": "main-upper-98",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層115-131",
+    "name": "メイン上層 115〜131番",
+    "label": "115〜131番",
+    "slug": "main-upper-115",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層132-153",
+    "name": "メイン上層 132〜153番",
+    "label": "132〜153番",
+    "slug": "main-upper-132",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層154-170",
+    "name": "メイン上層 154〜170番",
+    "label": "154〜170番",
+    "slug": "main-upper-154",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層171-187",
+    "name": "メイン上層 171〜187番",
+    "label": "171〜187番",
+    "slug": "main-upper-171",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層188-204",
+    "name": "メイン上層 188〜204番",
+    "label": "188〜204番",
+    "slug": "main-upper-188",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層205-221",
+    "name": "メイン上層 205〜221番",
+    "label": "205〜221番",
+    "slug": "main-upper-205",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層222-238",
+    "name": "メイン上層 222〜238番",
+    "label": "222〜238番",
+    "slug": "main-upper-222",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "上層239-245",
+    "name": "メイン上層 239〜245番",
+    "label": "239〜245番",
+    "slug": "main-upper-239",
+    "stand": "main",
+    "tier": 3,
+    "deck": "main_upper"
+   },
+   {
+    "code": "A下段",
+    "name": "Aブロック下段",
+    "label": "Aブロック",
+    "slug": "back-lower-a",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "A"
+   },
+   {
+    "code": "B下段",
+    "name": "Bブロック下段",
+    "label": "Bブロック",
+    "slug": "back-lower-b",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "B"
+   },
+   {
+    "code": "C下段",
+    "name": "Cブロック下段",
+    "label": "Cブロック",
+    "slug": "back-lower-c",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "C"
+   },
+   {
+    "code": "D下段",
+    "name": "Dブロック下段",
+    "label": "Dブロック",
+    "slug": "back-lower-d",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "D"
+   },
+   {
+    "code": "E下段",
+    "name": "Eブロック下段",
+    "label": "Eブロック",
+    "slug": "back-lower-e",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "E"
+   },
+   {
+    "code": "F下段",
+    "name": "Fブロック下段",
+    "label": "Fブロック",
+    "slug": "back-lower-f",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "F"
+   },
+   {
+    "code": "G下段",
+    "name": "Gブロック下段",
+    "label": "Gブロック",
+    "slug": "back-lower-g",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "G"
+   },
+   {
+    "code": "H下段",
+    "name": "Hブロック下段",
+    "label": "Hブロック",
+    "slug": "back-lower-h",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "H"
+   },
+   {
+    "code": "I下段",
+    "name": "Iブロック下段",
+    "label": "Iブロック",
+    "slug": "back-lower-i",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "I"
+   },
+   {
+    "code": "J下段",
+    "name": "Jブロック下段",
+    "label": "Jブロック",
+    "slug": "back-lower-j",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "J"
+   },
+   {
+    "code": "K下段",
+    "name": "Kブロック下段",
+    "label": "Kブロック",
+    "slug": "back-lower-k",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "K"
+   },
+   {
+    "code": "L下段",
+    "name": "Lブロック下段",
+    "label": "Lブロック",
+    "slug": "back-lower-l",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "L"
+   },
+   {
+    "code": "M下段",
+    "name": "Mブロック下段",
+    "label": "Mブロック",
+    "slug": "back-lower-m",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "M"
+   },
+   {
+    "code": "N下段",
+    "name": "Nブロック下段",
+    "label": "Nブロック",
+    "slug": "back-lower-n",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "N"
+   },
+   {
+    "code": "O下段",
+    "name": "Oブロック下段",
+    "label": "Oブロック",
+    "slug": "back-lower-o",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "O"
+   },
+   {
+    "code": "P下段",
+    "name": "Pブロック下段",
+    "label": "Pブロック",
+    "slug": "back-lower-p",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "P"
+   },
+   {
+    "code": "Q下段",
+    "name": "Qブロック下段",
+    "label": "Qブロック",
+    "slug": "back-lower-q",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "Q"
+   },
+   {
+    "code": "R下段",
+    "name": "Rブロック下段",
+    "label": "Rブロック",
+    "slug": "back-lower-r",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "R"
+   },
+   {
+    "code": "S下段",
+    "name": "Sブロック下段",
+    "label": "Sブロック",
+    "slug": "back-lower-s",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "S"
+   },
+   {
+    "code": "T下段",
+    "name": "Tブロック下段",
+    "label": "Tブロック",
+    "slug": "back-lower-t",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "T"
+   },
+   {
+    "code": "U下段",
+    "name": "Uブロック下段",
+    "label": "Uブロック",
+    "slug": "back-lower-u",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "U"
+   },
+   {
+    "code": "V下段",
+    "name": "Vブロック下段",
+    "label": "Vブロック",
+    "slug": "back-lower-v",
+    "stand": "back",
+    "tier": 1,
+    "deck": "back",
+    "letter": "V"
+   },
+   {
+    "code": "A上段",
+    "name": "Aブロック上段",
+    "label": "Aブロック",
+    "slug": "back-upper-a",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "A"
+   },
+   {
+    "code": "B上段",
+    "name": "Bブロック上段",
+    "label": "Bブロック",
+    "slug": "back-upper-b",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "B"
+   },
+   {
+    "code": "C上段",
+    "name": "Cブロック上段",
+    "label": "Cブロック",
+    "slug": "back-upper-c",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "C"
+   },
+   {
+    "code": "D上段",
+    "name": "Dブロック上段",
+    "label": "Dブロック",
+    "slug": "back-upper-d",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "D"
+   },
+   {
+    "code": "E上段",
+    "name": "Eブロック上段",
+    "label": "Eブロック",
+    "slug": "back-upper-e",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "E"
+   },
+   {
+    "code": "F上段",
+    "name": "Fブロック上段",
+    "label": "Fブロック",
+    "slug": "back-upper-f",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "F"
+   },
+   {
+    "code": "G上段",
+    "name": "Gブロック上段",
+    "label": "Gブロック",
+    "slug": "back-upper-g",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "G"
+   },
+   {
+    "code": "H上段",
+    "name": "Hブロック上段",
+    "label": "Hブロック",
+    "slug": "back-upper-h",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "H"
+   },
+   {
+    "code": "I上段",
+    "name": "Iブロック上段",
+    "label": "Iブロック",
+    "slug": "back-upper-i",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "I"
+   },
+   {
+    "code": "J上段",
+    "name": "Jブロック上段",
+    "label": "Jブロック",
+    "slug": "back-upper-j",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "J"
+   },
+   {
+    "code": "K上段",
+    "name": "Kブロック上段",
+    "label": "Kブロック",
+    "slug": "back-upper-k",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "K"
+   },
+   {
+    "code": "L上段",
+    "name": "Lブロック上段",
+    "label": "Lブロック",
+    "slug": "back-upper-l",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "L"
+   },
+   {
+    "code": "M上段",
+    "name": "Mブロック上段",
+    "label": "Mブロック",
+    "slug": "back-upper-m",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "M"
+   },
+   {
+    "code": "N上段",
+    "name": "Nブロック上段",
+    "label": "Nブロック",
+    "slug": "back-upper-n",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "N"
+   },
+   {
+    "code": "O上段",
+    "name": "Oブロック上段",
+    "label": "Oブロック",
+    "slug": "back-upper-o",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "O"
+   },
+   {
+    "code": "P上段",
+    "name": "Pブロック上段",
+    "label": "Pブロック",
+    "slug": "back-upper-p",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "P"
+   },
+   {
+    "code": "Q上段",
+    "name": "Qブロック上段",
+    "label": "Qブロック",
+    "slug": "back-upper-q",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "Q"
+   },
+   {
+    "code": "R上段",
+    "name": "Rブロック上段",
+    "label": "Rブロック",
+    "slug": "back-upper-r",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "R"
+   },
+   {
+    "code": "S上段",
+    "name": "Sブロック上段",
+    "label": "Sブロック",
+    "slug": "back-upper-s",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "S"
+   },
+   {
+    "code": "T上段",
+    "name": "Tブロック上段",
+    "label": "Tブロック",
+    "slug": "back-upper-t",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "T"
+   },
+   {
+    "code": "U上段",
+    "name": "Uブロック上段",
+    "label": "Uブロック",
+    "slug": "back-upper-u",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "U"
+   },
+   {
+    "code": "V上段",
+    "name": "Vブロック上段",
+    "label": "Vブロック",
+    "slug": "back-upper-v",
+    "stand": "back",
+    "tier": 2,
+    "deck": "back_upper",
+    "letter": "V"
+   },
+   {
+    "code": "北前段1-5",
+    "name": "北サイド前段 1〜5番",
+    "label": "1〜5番",
+    "slug": "north-front-1",
+    "stand": "north",
+    "tier": 1,
+    "deck": "north"
+   },
+   {
+    "code": "北後段1-5",
+    "name": "北サイド後段 1〜5番",
+    "label": "1〜5番",
+    "slug": "north-rear-1",
+    "stand": "north",
+    "tier": 2,
+    "deck": "north_upper"
+   },
+   {
+    "code": "北前段6-22",
+    "name": "北サイド前段 6〜22番",
+    "label": "6〜22番",
+    "slug": "north-front-6",
+    "stand": "north",
+    "tier": 1,
+    "deck": "north"
+   },
+   {
+    "code": "北後段6-22",
+    "name": "北サイド後段 6〜22番",
+    "label": "6〜22番",
+    "slug": "north-rear-6",
+    "stand": "north",
+    "tier": 2,
+    "deck": "north_upper"
+   },
+   {
+    "code": "北前段23-39",
+    "name": "北サイド前段 23〜39番",
+    "label": "23〜39番",
+    "slug": "north-front-23",
+    "stand": "north",
+    "tier": 1,
+    "deck": "north"
+   },
+   {
+    "code": "北後段23-39",
+    "name": "北サイド後段 23〜39番",
+    "label": "23〜39番",
+    "slug": "north-rear-23",
+    "stand": "north",
+    "tier": 2,
+    "deck": "north_upper"
+   },
+   {
+    "code": "北前段40-55",
+    "name": "北サイド前段 40〜55番",
+    "label": "40〜55番",
+    "slug": "north-front-40",
+    "stand": "north",
+    "tier": 1,
+    "deck": "north"
+   },
+   {
+    "code": "北後段40-55",
+    "name": "北サイド後段 40〜55番",
+    "label": "40〜55番",
+    "slug": "north-rear-40",
+    "stand": "north",
+    "tier": 2,
+    "deck": "north_upper"
+   },
+   {
+    "code": "北前段56-71",
+    "name": "北サイド前段 56〜71番",
+    "label": "56〜71番",
+    "slug": "north-front-56",
+    "stand": "north",
+    "tier": 1,
+    "deck": "north"
+   },
+   {
+    "code": "北後段56-71",
+    "name": "北サイド後段 56〜71番",
+    "label": "56〜71番",
+    "slug": "north-rear-56",
+    "stand": "north",
+    "tier": 2,
+    "deck": "north_upper"
+   },
+   {
+    "code": "北前段72-87",
+    "name": "北サイド前段 72〜87番",
+    "label": "72〜87番",
+    "slug": "north-front-72",
+    "stand": "north",
+    "tier": 1,
+    "deck": "north"
+   },
+   {
+    "code": "北後段72-87",
+    "name": "北サイド後段 72〜87番",
+    "label": "72〜87番",
+    "slug": "north-rear-72",
+    "stand": "north",
+    "tier": 2,
+    "deck": "north_upper"
+   },
+   {
+    "code": "北前段88-103",
+    "name": "北サイド前段 88〜103番",
+    "label": "88〜103番",
+    "slug": "north-front-88",
+    "stand": "north",
+    "tier": 1,
+    "deck": "north"
+   },
+   {
+    "code": "北後段88-103",
+    "name": "北サイド後段 88〜103番",
+    "label": "88〜103番",
+    "slug": "north-rear-88",
+    "stand": "north",
+    "tier": 2,
+    "deck": "north_upper"
+   },
+   {
+    "code": "北前段104-120",
+    "name": "北サイド前段 104〜120番",
+    "label": "104〜120番",
+    "slug": "north-front-104",
+    "stand": "north",
+    "tier": 1,
+    "deck": "north"
+   },
+   {
+    "code": "北後段104-120",
+    "name": "北サイド後段 104〜120番",
+    "label": "104〜120番",
+    "slug": "north-rear-104",
+    "stand": "north",
+    "tier": 2,
+    "deck": "north_upper"
+   },
+   {
+    "code": "北前段121-137",
+    "name": "北サイド前段 121〜137番",
+    "label": "121〜137番",
+    "slug": "north-front-121",
+    "stand": "north",
+    "tier": 1,
+    "deck": "north"
+   },
+   {
+    "code": "北後段121-137",
+    "name": "北サイド後段 121〜137番",
+    "label": "121〜137番",
+    "slug": "north-rear-121",
+    "stand": "north",
+    "tier": 2,
+    "deck": "north_upper"
+   },
+   {
+    "code": "北前段138-142",
+    "name": "北サイド前段 138〜142番",
+    "label": "138〜142番",
+    "slug": "north-front-138",
+    "stand": "north",
+    "tier": 1,
+    "deck": "north"
+   },
+   {
+    "code": "北後段138-142",
+    "name": "北サイド後段 138〜142番",
+    "label": "138〜142番",
+    "slug": "north-rear-138",
+    "stand": "north",
+    "tier": 2,
+    "deck": "north_upper"
+   },
+   {
+    "code": "南1-14",
+    "name": "南サイド 1〜14番",
+    "label": "1〜14番",
+    "slug": "south-1",
+    "stand": "south",
+    "tier": 1,
+    "deck": "south"
+   },
+   {
+    "code": "南15-28",
+    "name": "南サイド 15〜28番",
+    "label": "15〜28番",
+    "slug": "south-15",
+    "stand": "south",
+    "tier": 1,
+    "deck": "south"
+   },
+   {
+    "code": "南29-42",
+    "name": "南サイド 29〜42番",
+    "label": "29〜42番",
+    "slug": "south-29",
+    "stand": "south",
+    "tier": 1,
+    "deck": "south"
+   },
+   {
+    "code": "南43-57",
+    "name": "南サイド 43〜57番",
+    "label": "43〜57番",
+    "slug": "south-43",
+    "stand": "south",
+    "tier": 1,
+    "deck": "south"
+   },
+   {
+    "code": "南58-71",
+    "name": "南サイド 58〜71番",
+    "label": "58〜71番",
+    "slug": "south-58",
+    "stand": "south",
+    "tier": 1,
+    "deck": "south"
+   },
+   {
+    "code": "南72-85",
+    "name": "南サイド 72〜85番",
+    "label": "72〜85番",
+    "slug": "south-72",
+    "stand": "south",
+    "tier": 1,
+    "deck": "south"
+   },
+   {
+    "code": "南86-99",
+    "name": "南サイド 86〜99番",
+    "label": "86〜99番",
+    "slug": "south-86",
+    "stand": "south",
+    "tier": 1,
+    "deck": "south"
+   },
+   {
+    "code": "南100-113",
+    "name": "南サイド 100〜113番",
+    "label": "100〜113番",
+    "slug": "south-100",
+    "stand": "south",
+    "tier": 1,
+    "deck": "south"
+   },
+   {
+    "code": "南114-128",
+    "name": "南サイド 114〜128番",
+    "label": "114〜128番",
+    "slug": "south-114",
+    "stand": "south",
+    "tier": 1,
+    "deck": "south"
+   },
+   {
+    "code": "南129-142",
+    "name": "南サイド 129〜142番",
+    "label": "129〜142番",
+    "slug": "south-129",
+    "stand": "south",
+    "tier": 1,
+    "deck": "south"
+   },
+   {
+    "code": "南143-156",
+    "name": "南サイド 143〜156番",
+    "label": "143〜156番",
+    "slug": "south-143",
+    "stand": "south",
+    "tier": 1,
+    "deck": "south"
+   }
+  ]
+ },
+ "seats": {
+  "下層1-7": [
+   [
+    5,
+    17,
+    [
+     [
+      1,
+      7,
+      59.208,
+      56.371
+     ]
+    ]
+   ]
+  ],
+  "下層8-23": [
+   [
+    1,
+    19,
+    [
+     [
+      8,
+      16,
+      54.848,
+      47.799
+     ]
+    ]
+   ]
+  ],
+  "下層24-39": [
+   [
+    1,
+    19,
+    [
+     [
+      24,
+      16,
+      46.276,
+      39.228
+     ]
+    ]
+   ]
+  ],
+  "下層40-55": [
+   [
+    1,
+    19,
+    [
+     [
+      40,
+      16,
+      37.705,
+      30.656
+     ]
+    ]
+   ]
+  ],
+  "下層56-71": [
+   [
+    1,
+    17,
+    [
+     [
+      56,
+      16,
+      29.134,
+      22.085
+     ]
+    ]
+   ],
+   [
+    18,
+    19,
+    [
+     [
+      56,
+      7,
+      29.134,
+      26.314
+     ]
+    ]
+   ]
+  ],
+  "下層72-78": [
+   [
+    1,
+    17,
+    [
+     [
+      72,
+      7,
+      20.562,
+      17.744
+     ]
+    ]
+   ]
+  ],
+  "下層79-83": [
+   [
+    1,
+    17,
+    [
+     [
+      79,
+      5,
+      16.416,
+      14.01
+     ]
+    ]
+   ]
+  ],
+  "下層84-97": [
+   [
+    5,
+    17,
+    [
+     [
+      84,
+      14,
+      12.478,
+      4.705
+     ]
+    ]
+   ],
+   [
+    18,
+    19,
+    [
+     [
+      85,
+      12,
+      11.88,
+      5.303
+     ]
+    ]
+   ]
+  ],
+  "下層98-109": [
+   [
+    7,
+    19,
+    [
+     [
+      98,
+      12,
+      3.148,
+      -3.358
+     ]
+    ]
+   ]
+  ],
+  "下層110-123": [
+   [
+    5,
+    17,
+    [
+     [
+      110,
+      14,
+      -4.915,
+      -12.688
+     ]
+    ]
+   ],
+   [
+    18,
+    19,
+    [
+     [
+      111,
+      12,
+      -5.513,
+      -12.09
+     ]
+    ]
+   ]
+  ],
+  "下層124-128": [
+   [
+    1,
+    17,
+    [
+     [
+      124,
+      5,
+      -14.22,
+      -16.626
+     ]
+    ]
+   ]
+  ],
+  "下層129-135": [
+   [
+    1,
+    17,
+    [
+     [
+      129,
+      7,
+      -17.954,
+      -20.772
+     ]
+    ]
+   ]
+  ],
+  "下層136-151": [
+   [
+    1,
+    17,
+    [
+     [
+      136,
+      16,
+      -22.295,
+      -29.344
+     ]
+    ]
+   ],
+   [
+    18,
+    19,
+    [
+     [
+      147,
+      5,
+      -27.464,
+      -29.344
+     ]
+    ]
+   ]
+  ],
+  "下層152-167": [
+   [
+    1,
+    17,
+    [
+     [
+      152,
+      16,
+      -30.866,
+      -37.915
+     ]
+    ]
+   ],
+   [
+    18,
+    19,
+    [
+     [
+      154,
+      14,
+      -31.806,
+      -37.915
+     ]
+    ]
+   ]
+  ],
+  "下層168-183": [
+   [
+    1,
+    17,
+    [
+     [
+      168,
+      16,
+      -39.438,
+      -46.486
+     ]
+    ]
+   ],
+   [
+    18,
+    19,
+    [
+     [
+      170,
+      14,
+      -40.378,
+      -46.486
+     ]
+    ]
+   ]
+  ],
+  "下層184-199": [
+   [
+    1,
+    17,
+    [
+     [
+      184,
+      16,
+      -48.009,
+      -55.058
+     ]
+    ]
+   ],
+   [
+    18,
+    19,
+    [
+     [
+      186,
+      14,
+      -48.949,
+      -55.058
+     ]
+    ]
+   ]
+  ],
+  "下層200-206": [
+   [
+    1,
+    17,
+    [
+     [
+      200,
+      7,
+      -56.581,
+      -59.418
+     ]
+    ]
+   ]
+  ],
+  "プラチナ1-6": [
+   [
+    1,
+    3,
+    [
+     [
+      1,
+      6,
+      59.076,
+      56.402
+     ]
+    ]
+   ]
+  ],
+  "プラチナ7-20": [
+   [
+    1,
+    2,
+    [
+     [
+      7,
+      14,
+      54.814,
+      47.833
+     ]
+    ]
+   ],
+   [
+    3,
+    3,
+    [
+     [
+      7,
+      6,
+      54.814,
+      52.129
+     ],
+     [
+      15,
+      6,
+      50.518,
+      47.833
+     ]
+    ]
+   ]
+  ],
+  "プラチナ21-34": [
+   [
+    1,
+    2,
+    [
+     [
+      21,
+      14,
+      46.243,
+      39.262
+     ]
+    ]
+   ],
+   [
+    3,
+    3,
+    [
+     [
+      21,
+      6,
+      46.243,
+      43.558
+     ],
+     [
+      29,
+      6,
+      41.947,
+      39.262
+     ]
+    ]
+   ]
+  ],
+  "プラチナ35-48": [
+   [
+    1,
+    2,
+    [
+     [
+      35,
+      14,
+      37.671,
+      30.69
+     ]
+    ]
+   ],
+   [
+    3,
+    3,
+    [
+     [
+      35,
+      6,
+      37.671,
+      34.986
+     ],
+     [
+      43,
+      6,
+      33.375,
+      30.69
+     ]
+    ]
+   ]
+  ],
+  "プラチナ49-62": [
+   [
+    1,
+    2,
+    [
+     [
+      49,
+      14,
+      29.1,
+      22.119
+     ]
+    ]
+   ],
+   [
+    3,
+    3,
+    [
+     [
+      49,
+      6,
+      29.1,
+      26.415
+     ],
+     [
+      57,
+      6,
+      24.804,
+      22.119
+     ]
+    ]
+   ]
+  ],
+  "プラチナ63-76": [
+   [
+    1,
+    2,
+    [
+     [
+      63,
+      14,
+      20.528,
+      13.547
+     ]
+    ]
+   ],
+   [
+    3,
+    3,
+    [
+     [
+      63,
+      6,
+      20.528,
+      17.843
+     ],
+     [
+      71,
+      6,
+      16.232,
+      13.547
+     ]
+    ]
+   ]
+  ],
+  "CLUB136-151": [
+   [
+    1,
+    2,
+    [
+     [
+      136,
+      5,
+      -22.585,
+      -25.025
+     ],
+     [
+      141,
+      5,
+      -26.605,
+      -29.045
+     ]
+    ]
+   ],
+   [
+    3,
+    3,
+    [
+     [
+      136,
+      4,
+      -22.585,
+      -24.415
+     ],
+     [
+      141,
+      5,
+      -26.605,
+      -29.045
+     ]
+    ]
+   ]
+  ],
+  "CLUB152-167": [
+   [
+    1,
+    2,
+    [
+     [
+      152,
+      5,
+      -31.155,
+      -33.595
+     ],
+     [
+      157,
+      5,
+      -35.175,
+      -37.615
+     ]
+    ]
+   ],
+   [
+    3,
+    3,
+    [
+     [
+      152,
+      4,
+      -31.155,
+      -32.985
+     ],
+     [
+      157,
+      5,
+      -35.175,
+      -37.615
+     ]
+    ]
+   ]
+  ],
+  "CLUB168-183": [
+   [
+    1,
+    2,
+    [
+     [
+      168,
+      5,
+      -39.725,
+      -42.165
+     ],
+     [
+      173,
+      5,
+      -43.745,
+      -46.185
+     ]
+    ]
+   ],
+   [
+    3,
+    3,
+    [
+     [
+      168,
+      4,
+      -39.725,
+      -41.555
+     ],
+     [
+      173,
+      5,
+      -43.745,
+      -46.185
+     ]
+    ]
+   ]
+  ],
+  "CLUB184-199": [
+   [
+    1,
+    2,
+    [
+     [
+      184,
+      5,
+      -48.295,
+      -50.735
+     ],
+     [
+      189,
+      5,
+      -52.315,
+      -54.755
+     ]
+    ]
+   ],
+   [
+    3,
+    3,
+    [
+     [
+      184,
+      4,
+      -48.295,
+      -50.125
+     ],
+     [
+      189,
+      5,
+      -52.315,
+      -54.755
+     ]
+    ]
+   ]
+  ],
+  "CLUB200-206": [
+   [
+    1,
+    3,
+    [
+     [
+      200,
+      5,
+      -56.86,
+      -59.26
+     ]
+    ]
+   ]
+  ],
+  "上層1-7": [
+   [
+    21,
+    21,
+    [
+     [
+      1,
+      7,
+      59.215,
+      56.465
+     ]
+    ]
+   ],
+   [
+    23,
+    26,
+    [
+     [
+      1,
+      5,
+      59.674,
+      57.91
+     ]
+    ]
+   ],
+   [
+    28,
+    37,
+    [
+     [
+      1,
+      7,
+      59.215,
+      56.465
+     ]
+    ]
+   ]
+  ],
+  "上層8-24": [
+   [
+    21,
+    21,
+    [
+     [
+      8,
+      17,
+      54.717,
+      47.829
+     ]
+    ]
+   ],
+   [
+    22,
+    22,
+    [
+     [
+      13,
+      7,
+      52.564,
+      49.982
+     ]
+    ]
+   ],
+   [
+    23,
+    27,
+    [
+     [
+      11,
+      11,
+      53.425,
+      49.121
+     ]
+    ]
+   ],
+   [
+    28,
+    35,
+    [
+     [
+      8,
+      17,
+      54.717,
+      47.829
+     ]
+    ]
+   ],
+   [
+    36,
+    36,
+    [
+     [
+      8,
+      3,
+      54.717,
+      53.856
+     ],
+     [
+      19,
+      6,
+      49.982,
+      47.829
+     ]
+    ]
+   ],
+   [
+    37,
+    38,
+    [
+     [
+      19,
+      6,
+      49.982,
+      47.829
+     ]
+    ]
+   ]
+  ],
+  "上層25-41": [
+   [
+    21,
+    21,
+    [
+     [
+      25,
+      17,
+      46.397,
+      39.508
+     ]
+    ]
+   ],
+   [
+    22,
+    22,
+    [
+     [
+      31,
+      6,
+      43.814,
+      41.661
+     ]
+    ]
+   ],
+   [
+    23,
+    27,
+    [
+     [
+      29,
+      10,
+      44.675,
+      40.8
+     ]
+    ]
+   ],
+   [
+    28,
+    35,
+    [
+     [
+      25,
+      17,
+      46.397,
+      39.508
+     ]
+    ]
+   ],
+   [
+    36,
+    36,
+    [
+     [
+      25,
+      6,
+      46.397,
+      44.244
+     ],
+     [
+      38,
+      4,
+      40.8,
+      39.508
+     ]
+    ]
+   ],
+   [
+    37,
+    37,
+    [
+     [
+      25,
+      2,
+      46.397,
+      45.966
+     ]
+    ]
+   ]
+  ],
+  "上層42-58": [
+   [
+    21,
+    21,
+    [
+     [
+      42,
+      17,
+      37.881,
+      31.182
+     ]
+    ]
+   ],
+   [
+    22,
+    22,
+    [
+     [
+      48,
+      6,
+      35.369,
+      33.276
+     ]
+    ]
+   ],
+   [
+    23,
+    27,
+    [
+     [
+      46,
+      11,
+      36.206,
+      32.02
+     ]
+    ]
+   ],
+   [
+    28,
+    34,
+    [
+     [
+      42,
+      17,
+      37.881,
+      31.182
+     ]
+    ]
+   ],
+   [
+    35,
+    35,
+    [
+     [
+      49,
+      10,
+      34.95,
+      31.182
+     ]
+    ]
+   ],
+   [
+    36,
+    38,
+    [
+     [
+      55,
+      4,
+      32.438,
+      31.182
+     ]
+    ]
+   ]
+  ],
+  "上層59-75": [
+   [
+    21,
+    21,
+    [
+     [
+      59,
+      17,
+      29.454,
+      22.566
+     ]
+    ]
+   ],
+   [
+    22,
+    22,
+    [
+     [
+      65,
+      6,
+      26.871,
+      24.719
+     ]
+    ]
+   ],
+   [
+    23,
+    27,
+    [
+     [
+      63,
+      10,
+      27.732,
+      23.858
+     ]
+    ]
+   ],
+   [
+    28,
+    35,
+    [
+     [
+      59,
+      17,
+      29.454,
+      22.566
+     ]
+    ]
+   ],
+   [
+    36,
+    36,
+    [
+     [
+      59,
+      6,
+      29.454,
+      27.301
+     ]
+    ]
+   ]
+  ],
+  "上層76-97": [
+   [
+    21,
+    21,
+    [
+     [
+      76,
+      17,
+      20.83,
+      13.847
+     ]
+    ]
+   ],
+   [
+    22,
+    22,
+    [
+     [
+      81,
+      7,
+      18.648,
+      16.029
+     ]
+    ]
+   ],
+   [
+    23,
+    27,
+    [
+     [
+      80,
+      10,
+      19.084,
+      15.156
+     ]
+    ]
+   ],
+   [
+    28,
+    29,
+    [
+     [
+      76,
+      14,
+      20.83,
+      15.156
+     ],
+     [
+      93,
+      5,
+      13.609,
+      11.845
+     ]
+    ]
+   ],
+   [
+    30,
+    32,
+    [
+     [
+      76,
+      14,
+      20.83,
+      15.156
+     ],
+     [
+      93,
+      2,
+      13.609,
+      13.168
+     ]
+    ]
+   ],
+   [
+    33,
+    33,
+    [
+     [
+      76,
+      14,
+      20.83,
+      15.156
+     ]
+    ]
+   ],
+   [
+    34,
+    34,
+    [
+     [
+      76,
+      4,
+      20.83,
+      19.521
+     ]
+    ]
+   ]
+  ],
+  "上層98-114": [
+   [
+    21,
+    22,
+    [
+     [
+      98,
+      17,
+      12.005,
+      4.928
+     ]
+    ]
+   ]
+  ],
+  "上層115-131": [
+   [
+    21,
+    23,
+    [
+     [
+      115,
+      17,
+      3.481,
+      -3.691
+     ]
+    ]
+   ]
+  ],
+  "上層132-153": [
+   [
+    21,
+    22,
+    [
+     [
+      132,
+      17,
+      -5.138,
+      -12.215
+     ]
+    ]
+   ],
+   [
+    28,
+    29,
+    [
+     [
+      149,
+      5,
+      -12.055,
+      -13.819
+     ]
+    ]
+   ],
+   [
+    30,
+    32,
+    [
+     [
+      152,
+      2,
+      -13.378,
+      -13.819
+     ]
+    ]
+   ]
+  ],
+  "上層154-170": [
+   [
+    21,
+    21,
+    [
+     [
+      154,
+      17,
+      -14.057,
+      -21.04
+     ]
+    ]
+   ],
+   [
+    22,
+    22,
+    [
+     [
+      159,
+      7,
+      -16.239,
+      -18.858
+     ]
+    ]
+   ],
+   [
+    23,
+    27,
+    [
+     [
+      157,
+      10,
+      -15.366,
+      -19.294
+     ]
+    ]
+   ],
+   [
+    28,
+    33,
+    [
+     [
+      157,
+      14,
+      -15.366,
+      -21.04
+     ]
+    ]
+   ],
+   [
+    34,
+    34,
+    [
+     [
+      167,
+      4,
+      -19.731,
+      -21.04
+     ]
+    ]
+   ]
+  ],
+  "上層171-187": [
+   [
+    21,
+    21,
+    [
+     [
+      171,
+      17,
+      -22.776,
+      -29.664
+     ]
+    ]
+   ],
+   [
+    22,
+    22,
+    [
+     [
+      176,
+      6,
+      -24.929,
+      -27.081
+     ]
+    ]
+   ],
+   [
+    23,
+    27,
+    [
+     [
+      174,
+      10,
+      -24.068,
+      -27.942
+     ]
+    ]
+   ],
+   [
+    28,
+    35,
+    [
+     [
+      171,
+      17,
+      -22.776,
+      -29.664
+     ]
+    ]
+   ],
+   [
+    36,
+    36,
+    [
+     [
+      182,
+      6,
+      -27.511,
+      -29.664
+     ]
+    ]
+   ]
+  ],
+  "上層188-204": [
+   [
+    21,
+    21,
+    [
+     [
+      188,
+      17,
+      -31.392,
+      -38.091
+     ]
+    ]
+   ],
+   [
+    22,
+    22,
+    [
+     [
+      193,
+      6,
+      -33.486,
+      -35.579
+     ]
+    ]
+   ],
+   [
+    23,
+    27,
+    [
+     [
+      190,
+      11,
+      -32.23,
+      -36.416
+     ]
+    ]
+   ],
+   [
+    28,
+    34,
+    [
+     [
+      188,
+      17,
+      -31.392,
+      -38.091
+     ]
+    ]
+   ],
+   [
+    35,
+    35,
+    [
+     [
+      188,
+      10,
+      -31.392,
+      -35.16
+     ]
+    ]
+   ],
+   [
+    36,
+    38,
+    [
+     [
+      188,
+      4,
+      -31.392,
+      -32.648
+     ]
+    ]
+   ]
+  ],
+  "上層205-221": [
+   [
+    21,
+    21,
+    [
+     [
+      205,
+      17,
+      -39.718,
+      -46.607
+     ]
+    ]
+   ],
+   [
+    22,
+    22,
+    [
+     [
+      210,
+      6,
+      -41.871,
+      -44.024
+     ]
+    ]
+   ],
+   [
+    23,
+    27,
+    [
+     [
+      208,
+      10,
+      -41.01,
+      -44.885
+     ]
+    ]
+   ],
+   [
+    28,
+    35,
+    [
+     [
+      205,
+      17,
+      -39.718,
+      -46.607
+     ]
+    ]
+   ],
+   [
+    36,
+    36,
+    [
+     [
+      205,
+      4,
+      -39.718,
+      -41.01
+     ],
+     [
+      216,
+      6,
+      -44.454,
+      -46.607
+     ]
+    ]
+   ]
+  ],
+  "上層222-238": [
+   [
+    21,
+    21,
+    [
+     [
+      222,
+      17,
+      -48.039,
+      -54.927
+     ]
+    ]
+   ],
+   [
+    22,
+    22,
+    [
+     [
+      227,
+      7,
+      -50.192,
+      -52.774
+     ]
+    ]
+   ],
+   [
+    23,
+    27,
+    [
+     [
+      225,
+      11,
+      -49.331,
+      -53.635
+     ]
+    ]
+   ],
+   [
+    28,
+    35,
+    [
+     [
+      222,
+      17,
+      -48.039,
+      -54.927
+     ]
+    ]
+   ],
+   [
+    36,
+    36,
+    [
+     [
+      222,
+      5,
+      -48.039,
+      -49.761
+     ],
+     [
+      236,
+      3,
+      -54.066,
+      -54.927
+     ]
+    ]
+   ],
+   [
+    37,
+    38,
+    [
+     [
+      222,
+      6,
+      -48.039,
+      -50.192
+     ]
+    ]
+   ]
+  ],
+  "上層239-245": [
+   [
+    21,
+    21,
+    [
+     [
+      239,
+      7,
+      -56.675,
+      -59.425
+     ]
+    ]
+   ],
+   [
+    23,
+    26,
+    [
+     [
+      241,
+      5,
+      -58.12,
+      -59.884
+     ]
+    ]
+   ],
+   [
+    28,
+    37,
+    [
+     [
+      239,
+      7,
+      -56.675,
+      -59.425
+     ]
+    ]
+   ]
+  ],
+  "A下段": [
+   [
+    1,
+    19,
+    [
+     [
+      14,
+      14,
+      -67.004,
+      -72.576
+     ]
+    ]
+   ]
+  ],
+  "B下段": [
+   [
+    1,
+    19,
+    [
+     [
+      14,
+      14,
+      -60.004,
+      -65.576
+     ]
+    ]
+   ]
+  ],
+  "C下段": [
+   [
+    1,
+    19,
+    [
+     [
+      14,
+      14,
+      -53.004,
+      -58.576
+     ]
+    ]
+   ]
+  ],
+  "D下段": [
+   [
+    1,
+    19,
+    [
+     [
+      14,
+      14,
+      -46.004,
+      -51.576
+     ]
+    ]
+   ]
+  ],
+  "E下段": [
+   [
+    1,
+    19,
+    [
+     [
+      14,
+      14,
+      -39.004,
+      -44.576
+     ]
+    ]
+   ]
+  ],
+  "F下段": [
+   [
+    1,
+    19,
+    [
+     [
+      14,
+      14,
+      -32.004,
+      -37.576
+     ]
+    ]
+   ]
+  ],
+  "G下段": [
+   [
+    1,
+    19,
+    [
+     [
+      9,
+      9,
+      -26.776,
+      -30.554
+     ]
+    ]
+   ]
+  ],
+  "H下段": [
+   [
+    1,
+    19,
+    [
+     [
+      9,
+      9,
+      -21.526,
+      -25.304
+     ]
+    ]
+   ]
+  ],
+  "I下段": [
+   [
+    1,
+    19,
+    [
+     [
+      10,
+      10,
+      -14.59,
+      -19.99
+     ]
+    ]
+   ]
+  ],
+  "J下段": [
+   [
+    1,
+    6,
+    [
+     [
+      10,
+      10,
+      -7.59,
+      -12.99
+     ]
+    ]
+   ],
+   [
+    7,
+    19,
+    [
+     [
+      5,
+      5,
+      -10.59,
+      -12.99
+     ]
+    ]
+   ]
+  ],
+  "K下段": [
+   [
+    1,
+    6,
+    [
+     [
+      10,
+      10,
+      -0.59,
+      -5.99
+     ]
+    ]
+   ]
+  ],
+  "L下段": [
+   [
+    1,
+    6,
+    [
+     [
+      10,
+      10,
+      6.41,
+      1.01
+     ]
+    ]
+   ]
+  ],
+  "M下段": [
+   [
+    1,
+    6,
+    [
+     [
+      10,
+      10,
+      13.41,
+      8.01
+     ]
+    ]
+   ],
+   [
+    7,
+    19,
+    [
+     [
+      10,
+      5,
+      13.41,
+      11.01
+     ]
+    ]
+   ]
+  ],
+  "N下段": [
+   [
+    1,
+    19,
+    [
+     [
+      10,
+      10,
+      20.41,
+      15.01
+     ]
+    ]
+   ]
+  ],
+  "O下段": [
+   [
+    1,
+    19,
+    [
+     [
+      9,
+      9,
+      25.724,
+      21.946
+     ]
+    ]
+   ]
+  ],
+  "P下段": [
+   [
+    1,
+    19,
+    [
+     [
+      9,
+      9,
+      30.974,
+      27.196
+     ]
+    ]
+   ]
+  ],
+  "Q下段": [
+   [
+    1,
+    19,
+    [
+     [
+      14,
+      14,
+      37.996,
+      32.424
+     ]
+    ]
+   ]
+  ],
+  "R下段": [
+   [
+    1,
+    19,
+    [
+     [
+      14,
+      14,
+      44.996,
+      39.424
+     ]
+    ]
+   ]
+  ],
+  "S下段": [
+   [
+    1,
+    19,
+    [
+     [
+      14,
+      14,
+      51.996,
+      46.424
+     ]
+    ]
+   ]
+  ],
+  "T下段": [
+   [
+    1,
+    19,
+    [
+     [
+      14,
+      14,
+      58.996,
+      53.424
+     ]
+    ]
+   ]
+  ],
+  "U下段": [
+   [
+    1,
+    19,
+    [
+     [
+      14,
+      14,
+      65.996,
+      60.424
+     ]
+    ]
+   ]
+  ],
+  "V下段": [
+   [
+    1,
+    19,
+    [
+     [
+      14,
+      14,
+      72.996,
+      67.424
+     ]
+    ]
+   ]
+  ],
+  "A上段": [
+   [
+    20,
+    23,
+    [
+     [
+      14,
+      4,
+      -67.004,
+      -68.29
+     ]
+    ]
+   ],
+   [
+    24,
+    42,
+    [
+     [
+      14,
+      14,
+      -67.004,
+      -72.576
+     ]
+    ]
+   ],
+   [
+    43,
+    43,
+    [
+     [
+      14,
+      8,
+      -67.004,
+      -70.004
+     ],
+     [
+      4,
+      4,
+      -71.29,
+      -72.576
+     ]
+    ]
+   ]
+  ],
+  "B上段": [
+   [
+    20,
+    43,
+    [
+     [
+      14,
+      14,
+      -60.004,
+      -65.576
+     ]
+    ]
+   ]
+  ],
+  "C上段": [
+   [
+    20,
+    42,
+    [
+     [
+      14,
+      14,
+      -53.004,
+      -58.576
+     ]
+    ]
+   ],
+   [
+    43,
+    43,
+    [
+     [
+      14,
+      7,
+      -53.004,
+      -55.576
+     ],
+     [
+      4,
+      4,
+      -57.29,
+      -58.576
+     ]
+    ]
+   ]
+  ],
+  "D上段": [
+   [
+    20,
+    23,
+    [
+     [
+      14,
+      7,
+      -46.004,
+      -48.576
+     ]
+    ]
+   ],
+   [
+    24,
+    43,
+    [
+     [
+      14,
+      14,
+      -46.004,
+      -51.576
+     ]
+    ]
+   ]
+  ],
+  "E上段": [
+   [
+    20,
+    42,
+    [
+     [
+      14,
+      14,
+      -39.004,
+      -44.576
+     ]
+    ]
+   ],
+   [
+    43,
+    43,
+    [
+     [
+      14,
+      7,
+      -39.004,
+      -41.576
+     ],
+     [
+      5,
+      5,
+      -42.861,
+      -44.576
+     ]
+    ]
+   ]
+  ],
+  "F上段": [
+   [
+    20,
+    43,
+    [
+     [
+      14,
+      14,
+      -32.004,
+      -37.576
+     ]
+    ]
+   ]
+  ],
+  "G上段": [
+   [
+    20,
+    23,
+    [
+     [
+      9,
+      3,
+      -26.776,
+      -27.721
+     ]
+    ]
+   ],
+   [
+    24,
+    42,
+    [
+     [
+      9,
+      9,
+      -26.776,
+      -30.554
+     ]
+    ]
+   ],
+   [
+    43,
+    43,
+    [
+     [
+      9,
+      2,
+      -26.776,
+      -27.248
+     ],
+     [
+      4,
+      4,
+      -29.137,
+      -30.554
+     ]
+    ]
+   ]
+  ],
+  "H上段": [
+   [
+    20,
+    42,
+    [
+     [
+      9,
+      9,
+      -21.526,
+      -25.304
+     ]
+    ]
+   ],
+   [
+    43,
+    43,
+    [
+     [
+      9,
+      6,
+      -21.526,
+      -23.887
+     ],
+     [
+      1,
+      1,
+      -25.304,
+      -25.304
+     ]
+    ]
+   ]
+  ],
+  "I上段": [
+   [
+    20,
+    43,
+    [
+     [
+      10,
+      10,
+      -14.59,
+      -19.99
+     ]
+    ]
+   ]
+  ],
+  "J上段": [
+   [
+    20,
+    23,
+    [
+     [
+      5,
+      5,
+      -10.59,
+      -12.99
+     ]
+    ]
+   ],
+   [
+    24,
+    43,
+    [
+     [
+      10,
+      10,
+      -7.59,
+      -12.99
+     ]
+    ]
+   ]
+  ],
+  "K上段": [
+   [
+    20,
+    43,
+    [
+     [
+      10,
+      10,
+      -0.59,
+      -5.99
+     ]
+    ]
+   ]
+  ],
+  "L上段": [
+   [
+    20,
+    43,
+    [
+     [
+      10,
+      10,
+      6.41,
+      1.01
+     ]
+    ]
+   ]
+  ],
+  "M上段": [
+   [
+    20,
+    23,
+    [
+     [
+      10,
+      5,
+      13.41,
+      11.01
+     ]
+    ]
+   ],
+   [
+    24,
+    43,
+    [
+     [
+      10,
+      10,
+      13.41,
+      8.01
+     ]
+    ]
+   ]
+  ],
+  "N上段": [
+   [
+    20,
+    43,
+    [
+     [
+      10,
+      10,
+      20.41,
+      15.01
+     ]
+    ]
+   ]
+  ],
+  "O上段": [
+   [
+    20,
+    42,
+    [
+     [
+      9,
+      9,
+      25.724,
+      21.946
+     ]
+    ]
+   ],
+   [
+    43,
+    43,
+    [
+     [
+      9,
+      2,
+      25.724,
+      25.252
+     ],
+     [
+      5,
+      5,
+      23.835,
+      21.946
+     ]
+    ]
+   ]
+  ],
+  "P上段": [
+   [
+    20,
+    23,
+    [
+     [
+      3,
+      3,
+      28.141,
+      27.196
+     ]
+    ]
+   ],
+   [
+    24,
+    42,
+    [
+     [
+      9,
+      9,
+      30.974,
+      27.196
+     ]
+    ]
+   ],
+   [
+    43,
+    43,
+    [
+     [
+      9,
+      5,
+      30.974,
+      29.085
+     ],
+     [
+      2,
+      2,
+      27.668,
+      27.196
+     ]
+    ]
+   ]
+  ],
+  "Q上段": [
+   [
+    20,
+    43,
+    [
+     [
+      14,
+      14,
+      37.996,
+      32.424
+     ]
+    ]
+   ]
+  ],
+  "R上段": [
+   [
+    20,
+    42,
+    [
+     [
+      14,
+      14,
+      44.996,
+      39.424
+     ]
+    ]
+   ],
+   [
+    43,
+    43,
+    [
+     [
+      14,
+      6,
+      44.996,
+      42.853
+     ],
+     [
+      6,
+      6,
+      41.567,
+      39.424
+     ]
+    ]
+   ]
+  ],
+  "S上段": [
+   [
+    20,
+    23,
+    [
+     [
+      7,
+      7,
+      48.996,
+      46.424
+     ]
+    ]
+   ],
+   [
+    24,
+    43,
+    [
+     [
+      14,
+      14,
+      51.996,
+      46.424
+     ]
+    ]
+   ]
+  ],
+  "T上段": [
+   [
+    20,
+    42,
+    [
+     [
+      14,
+      14,
+      58.996,
+      53.424
+     ]
+    ]
+   ],
+   [
+    43,
+    43,
+    [
+     [
+      14,
+      5,
+      58.996,
+      57.281
+     ],
+     [
+      6,
+      6,
+      55.567,
+      53.424
+     ]
+    ]
+   ]
+  ],
+  "U上段": [
+   [
+    20,
+    43,
+    [
+     [
+      14,
+      14,
+      65.996,
+      60.424
+     ]
+    ]
+   ]
+  ],
+  "V上段": [
+   [
+    20,
+    23,
+    [
+     [
+      5,
+      5,
+      69.139,
+      67.424
+     ]
+    ]
+   ],
+   [
+    24,
+    42,
+    [
+     [
+      14,
+      14,
+      72.996,
+      67.424
+     ]
+    ]
+   ],
+   [
+    43,
+    43,
+    [
+     [
+      14,
+      5,
+      72.996,
+      71.281
+     ],
+     [
+      7,
+      7,
+      69.996,
+      67.424
+     ]
+    ]
+   ]
+  ],
+  "北前段1-5": [
+   [
+    1,
+    13,
+    [
+     [
+      1,
+      5,
+      33.229,
+      31.429
+     ]
+    ]
+   ]
+  ],
+  "北後段1-5": [
+   [
+    14,
+    14,
+    [
+     [
+      1,
+      5,
+      33.229,
+      31.429
+     ]
+    ]
+   ],
+   [
+    15,
+    29,
+    [
+     [
+      2,
+      4,
+      32.779,
+      31.429
+     ]
+    ]
+   ]
+  ],
+  "北前段6-22": [
+   [
+    1,
+    13,
+    [
+     [
+      6,
+      17,
+      29.992,
+      22.808
+     ]
+    ]
+   ]
+  ],
+  "北後段6-22": [
+   [
+    14,
+    27,
+    [
+     [
+      6,
+      17,
+      29.992,
+      22.808
+     ]
+    ]
+   ],
+   [
+    28,
+    29,
+    [
+     [
+      9,
+      14,
+      28.645,
+      22.808
+     ]
+    ]
+   ]
+  ],
+  "北前段23-39": [
+   [
+    1,
+    13,
+    [
+     [
+      23,
+      17,
+      21.372,
+      14.198
+     ]
+    ]
+   ]
+  ],
+  "北後段23-39": [
+   [
+    14,
+    17,
+    [
+     [
+      23,
+      4,
+      21.372,
+      20.027
+     ],
+     [
+      36,
+      4,
+      15.543,
+      14.198
+     ]
+    ]
+   ],
+   [
+    18,
+    27,
+    [
+     [
+      23,
+      17,
+      21.372,
+      14.198
+     ]
+    ]
+   ],
+   [
+    28,
+    29,
+    [
+     [
+      26,
+      14,
+      20.027,
+      14.198
+     ]
+    ]
+   ]
+  ],
+  "北前段40-55": [
+   [
+    1,
+    13,
+    [
+     [
+      40,
+      16,
+      12.76,
+      5.97
+     ]
+    ]
+   ]
+  ],
+  "北後段40-55": [
+   [
+    14,
+    27,
+    [
+     [
+      40,
+      16,
+      12.76,
+      5.97
+     ]
+    ]
+   ],
+   [
+    28,
+    29,
+    [
+     [
+      42,
+      14,
+      11.855,
+      5.97
+     ]
+    ]
+   ]
+  ],
+  "北前段56-71": [
+   [
+    1,
+    13,
+    [
+     [
+      56,
+      16,
+      4.53,
+      -2.26
+     ]
+    ]
+   ]
+  ],
+  "北後段56-71": [
+   [
+    14,
+    27,
+    [
+     [
+      56,
+      16,
+      4.53,
+      -2.26
+     ]
+    ]
+   ],
+   [
+    28,
+    29,
+    [
+     [
+      58,
+      14,
+      3.625,
+      -2.26
+     ]
+    ]
+   ]
+  ],
+  "北前段72-87": [
+   [
+    1,
+    13,
+    [
+     [
+      72,
+      16,
+      -3.7,
+      -10.49
+     ]
+    ]
+   ]
+  ],
+  "北後段72-87": [
+   [
+    14,
+    27,
+    [
+     [
+      72,
+      16,
+      -3.7,
+      -10.49
+     ]
+    ]
+   ],
+   [
+    28,
+    29,
+    [
+     [
+      72,
+      14,
+      -3.7,
+      -9.585
+     ]
+    ]
+   ]
+  ],
+  "北前段88-103": [
+   [
+    1,
+    13,
+    [
+     [
+      88,
+      16,
+      -11.93,
+      -18.72
+     ]
+    ]
+   ]
+  ],
+  "北後段88-103": [
+   [
+    14,
+    27,
+    [
+     [
+      88,
+      16,
+      -11.93,
+      -18.72
+     ]
+    ]
+   ],
+   [
+    28,
+    29,
+    [
+     [
+      88,
+      14,
+      -11.93,
+      -17.815
+     ]
+    ]
+   ]
+  ],
+  "北前段104-120": [
+   [
+    1,
+    13,
+    [
+     [
+      104,
+      17,
+      -20.158,
+      -27.332
+     ]
+    ]
+   ]
+  ],
+  "北後段104-120": [
+   [
+    14,
+    17,
+    [
+     [
+      104,
+      4,
+      -20.158,
+      -21.503
+     ],
+     [
+      117,
+      4,
+      -25.987,
+      -27.332
+     ]
+    ]
+   ],
+   [
+    18,
+    27,
+    [
+     [
+      104,
+      17,
+      -20.158,
+      -27.332
+     ]
+    ]
+   ],
+   [
+    28,
+    29,
+    [
+     [
+      104,
+      14,
+      -20.158,
+      -25.987
+     ]
+    ]
+   ]
+  ],
+  "北前段121-137": [
+   [
+    1,
+    13,
+    [
+     [
+      121,
+      17,
+      -28.768,
+      -35.952
+     ]
+    ]
+   ]
+  ],
+  "北後段121-137": [
+   [
+    14,
+    27,
+    [
+     [
+      121,
+      17,
+      -28.768,
+      -35.952
+     ]
+    ]
+   ],
+   [
+    28,
+    29,
+    [
+     [
+      121,
+      13,
+      -28.768,
+      -34.156
+     ]
+    ]
+   ]
+  ],
+  "北前段138-142": [
+   [
+    1,
+    13,
+    [
+     [
+      138,
+      5,
+      -37.388,
+      -39.188
+     ]
+    ]
+   ]
+  ],
+  "北後段138-142": [
+   [
+    14,
+    14,
+    [
+     [
+      138,
+      5,
+      -37.388,
+      -39.188
+     ]
+    ]
+   ],
+   [
+    15,
+    29,
+    [
+     [
+      138,
+      4,
+      -37.388,
+      -38.738
+     ]
+    ]
+   ]
+  ],
+  "南1-14": [
+   [
+    1,
+    19,
+    [
+     [
+      14,
+      14,
+      -32.129,
+      -37.301
+     ]
+    ]
+   ]
+  ],
+  "南15-28": [
+   [
+    1,
+    19,
+    [
+     [
+      28,
+      14,
+      -25.139,
+      -30.581
+     ]
+    ]
+   ]
+  ],
+  "南29-42": [
+   [
+    1,
+    19,
+    [
+     [
+      42,
+      14,
+      -18.043,
+      -23.577
+     ]
+    ]
+   ]
+  ],
+  "南43-57": [
+   [
+    1,
+    19,
+    [
+     [
+      57,
+      15,
+      -11.122,
+      -16.498
+     ]
+    ]
+   ]
+  ],
+  "南58-71": [
+   [
+    1,
+    19,
+    [
+     [
+      71,
+      14,
+      -4.139,
+      -9.581
+     ]
+    ]
+   ]
+  ],
+  "南72-85": [
+   [
+    1,
+    19,
+    [
+     [
+      85,
+      14,
+      2.861,
+      -2.581
+     ]
+    ]
+   ]
+  ],
+  "南86-99": [
+   [
+    1,
+    19,
+    [
+     [
+      99,
+      14,
+      9.957,
+      4.423
+     ]
+    ]
+   ]
+  ],
+  "南100-113": [
+   [
+    1,
+    19,
+    [
+     [
+      113,
+      14,
+      16.961,
+      11.519
+     ]
+    ]
+   ]
+  ],
+  "南114-128": [
+   [
+    1,
+    19,
+    [
+     [
+      128,
+      15,
+      23.975,
+      18.505
+     ]
+    ]
+   ]
+  ],
+  "南129-142": [
+   [
+    1,
+    19,
+    [
+     [
+      142,
+      14,
+      30.961,
+      25.519
+     ]
+    ]
+   ]
+  ],
+  "南143-156": [
+   [
+    1,
+    19,
+    [
+     [
+      156,
+      14,
+      37.7,
+      32.51
+     ]
+    ]
+   ]
+  ]
+ },
+ "ticket_areas": {
+  "items": [
+   {
+    "name": "エキサイティングシート（ホーム）",
+    "blocks": [
+     "下層79-83",
+     "下層84-97",
+     "下層98-109",
+     "下層110-123",
+     "下層124-128"
+    ]
+   },
+   {
+    "name": "ホームメイン北SS指定席",
+    "blocks": [
+     "下層40-55",
+     "下層56-71",
+     "下層72-78"
+    ]
+   },
+   {
+    "name": "ホームメイン南SS指定席",
+    "blocks": [
+     "下層129-135",
+     "下層136-151",
+     "下層152-167"
+    ]
+   },
+   {
+    "name": "ホームメイン北S指定席",
+    "blocks": [
+     "下層1-7",
+     "下層8-23",
+     "下層24-39"
+    ]
+   },
+   {
+    "name": "ミックスメイン南S指定席",
+    "blocks": [
+     "下層168-183",
+     "下層184-199",
+     "下層200-206"
+    ]
+   },
+   {
+    "name": "プラチナシート",
+    "blocks": [
+     "プラチナ1-6",
+     "プラチナ7-20",
+     "プラチナ21-34",
+     "プラチナ35-48",
+     "プラチナ49-62",
+     "プラチナ63-76"
+    ]
+   },
+   {
+    "name": "CLUB CEREZO",
+    "blocks": [
+     "CLUB136-151",
+     "CLUB152-167",
+     "CLUB168-183",
+     "CLUB184-199",
+     "CLUB200-206"
+    ]
+   },
+   {
+    "name": "ホームメインセンターA指定席",
+    "blocks": [
+     "上層76-97",
+     "上層98-114",
+     "上層115-131",
+     "上層132-153",
+     "上層154-170"
+    ]
+   },
+   {
+    "name": "ホームメイン北A指定席",
+    "blocks": [
+     "上層1-7",
+     "上層8-24",
+     "上層25-41",
+     "上層42-58",
+     "上層59-75"
+    ]
+   },
+   {
+    "name": "ホームメイン南A指定席",
+    "blocks": [
+     "上層171-187",
+     "上層188-204",
+     "上層205-221",
+     "上層222-238",
+     "上層239-245"
+    ]
+   },
+   {
+    "name": "バックセンターシート下段",
+    "blocks": [
+     "K下段",
+     "L下段"
+    ]
+   },
+   {
+    "name": "バックセンターシート上段",
+    "blocks": [
+     "K上段",
+     "L上段"
+    ]
+   },
+   {
+    "name": "ホームバック北A指定席下段",
+    "blocks": [
+     "G下段",
+     "H下段",
+     "I下段",
+     "J下段"
+    ]
+   },
+   {
+    "name": "ホームバック北A指定席上段",
+    "blocks": [
+     "G上段",
+     "H上段",
+     "I上段",
+     "J上段"
+    ]
+   },
+   {
+    "name": "ホームバック南A指定席下段",
+    "blocks": [
+     "M下段",
+     "N下段",
+     "O下段",
+     "P下段"
+    ]
+   },
+   {
+    "name": "ホームバック南A指定席上段",
+    "blocks": [
+     "M上段",
+     "N上段",
+     "O上段",
+     "P上段"
+    ]
+   },
+   {
+    "name": "ホームバック北B指定席下段",
+    "blocks": [
+     "A下段",
+     "B下段",
+     "C下段",
+     "D下段",
+     "E下段",
+     "F下段"
+    ]
+   },
+   {
+    "name": "ホームバック北B指定席上段",
+    "blocks": [
+     "A上段",
+     "B上段",
+     "C上段",
+     "D上段",
+     "E上段",
+     "F上段"
+    ]
+   },
+   {
+    "name": "ホームバック南B指定席下段",
+    "blocks": [
+     "Q下段",
+     "R下段",
+     "S下段",
+     "T下段",
+     "U下段",
+     "V下段"
+    ]
+   },
+   {
+    "name": "ホームバック南B指定席上段",
+    "blocks": [
+     "Q上段",
+     "R上段",
+     "S上段",
+     "T上段",
+     "U上段",
+     "V上段"
+    ]
+   },
+   {
+    "name": "ホームサポーター指定席（前段）",
+    "blocks": [
+     "北前段1-5",
+     "北前段6-22",
+     "北前段23-39",
+     "北前段40-55",
+     "北前段56-71",
+     "北前段72-87",
+     "北前段88-103",
+     "北前段104-120",
+     "北前段121-137",
+     "北前段138-142"
+    ]
+   },
+   {
+    "name": "ホームサポーター自由席（後段）",
+    "blocks": [
+     "北後段1-5",
+     "北後段6-22",
+     "北後段23-39",
+     "北後段40-55",
+     "北後段56-71",
+     "北後段72-87",
+     "北後段88-103",
+     "北後段104-120",
+     "北後段121-137",
+     "北後段138-142"
+    ]
+   },
+   {
+    "name": "ビジターサポーター指定席",
+    "blocks": [
+     "南1-14",
+     "南15-28",
+     "南29-42",
+     "南43-57",
+     "南58-71",
+     "南72-85",
+     "南86-99",
+     "南100-113",
+     "南114-128",
+     "南129-142",
+     "南143-156"
+    ]
+   },
+   {
+    "name": "ホーム南スタンド自由席",
+    "blocks": [
+     "南1-14",
+     "南15-28",
+     "南29-42",
+     "南43-57",
+     "南58-71"
+    ]
+   }
+  ]
+ },
+ "shell": {
+  "chairs": {
+   "riser_behind": 0.3,
+   "decks": {
+    "main": "seat_main_lower",
+    "main_club": "seat_platinum",
+    "main_upper": "seat_main_upper",
+    "back": "seat_back",
+    "back_upper": "seat_back",
+    "north": "seat_north",
+    "north_upper": "seat_north",
+    "south": "seat_south"
+   },
+   "special": [
+    {
+     "kind": "seat_exciting",
+     "blocks": [
+      "下層98-109"
+     ],
+     "rows": [
+      1,
+      16
+     ]
+    },
+    {
+     "kind": "seat_back_center",
+     "blocks": [
+      "K下段",
+      "L下段"
+     ]
+    },
+    {
+     "kind": "seat_back_center",
+     "blocks": [
+      "K上段",
+      "L上段"
+     ],
+     "rows": [
+      24,
+      43
+     ]
+    }
+   ],
+   "paint": {
+    "main_upper": {
+     "own": "seat_main_upper",
+     "marks": {
+      "P": "seat_main_upper_pink"
+     },
+     "rows": {
+      "21": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNPPPPPPPNNNNNNNNNNNNNNNNNNNNNNNNNNNNNPPPPP-----PPPPPPNNNNNNNNNNNNNNNNNNPPPPPPPPPPPPPPPPPNNNNNNNNNN-----NNNNNNNNNPPPPPPPNNNNNNNNNNNNNNNNNNNPPPPPPPPPPPPPPPPPPPNNNNNNNNNNPPPNPPPPPPPPPPPPPPPPPNPPPPPP",
+      "22": "------------NNNNNNN-----------NNNNNN-----------NNNPPP-----------NNNNNN----------NNNNNPP----------PPPPPPPPPPPNNNNNNNNNNNPPPPPPPPPPPPPPPPPPNNNNNNNNNNN----------NNPPPPN----------NNNNNN-----------PPPPPP-----------NNNNNN-----------PPPPPPP------------",
+      "23": "NNNNN-----NNNNNNNNNNN-------NNNNNNNNNN-------NNNNNPPPPPP------NNNNNNNNPP-------NNNNNPPPPP-------------------------NPPPPPPPPPPPPPPPP-------------------------NPPPPPPPPP-------NNNNNNNNNN------NPPPPPPPPPP-------NNNNNNNPPP-------PPPPPPPPPPN-----NNPPP",
+      "24": "NNNNN-----NNNNNNNNNNN-------PPPNNNNNNN-------NNNNPPPPPPN------NNNNNNNPPP-------NNNNPPPPPP-------------------------------------------------------------------NNNNNNPPPP-------NNNNNNNNNN------NNNNPPPPPPP-------NNNNNNPPPP-------PPPPPPPPPPN-----NNPPP",
+      "25": "NNNNN-----NNNNNNNNNNN-------PPPPPNNNNN-------NNNPPPPPPPN------NNNNNNNNNN-------NNPPPPPPPP-------------------------------------------------------------------NNNNNPPPPP-------NNNNNNNNNN------NNNNPPPPPPP-------NNNNNPPPPP-------PPPPPPPPPPN-----NNPPP",
+      "26": "NNNNN-----NNNNNNNNNNN-------NPPPPPNNNN-------NNPPPPPPPPN------NNNNNNNNNN-------NNNNNPPPPP-------------------------------------------------------------------NNNNNNNNNN-------NNNNNNNNNN------NNNPPPPPPPP-------NNNNPPPPPP-------PPPPPPPPPPN-----NNPNN",
+      "27": "----------NNNNNNNNNNN-------PPPPPPPNNN-------NNPPPPNNNNN------NNNNNNNNNN-------NNNNNNNNNN-------------------------------------------------------------------NNNNNNNNNN-------NNNNNNNNNN------NNNNNNNNNNN-------NNNPPPPPPP-------PPPPPPPPPPP----------",
+      "28": "NNNNNNNNPPPPNNNNNNNNNNNNNNNNNNPPPPPPNNNNNNNNNNNPPNNNNNNNNNNNNNNNNNNNNNNNNPNNNNNNNNNNNNNNN---NNNNN---------------------------------------------------NNNNN---NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPNNN",
+      "29": "NNNNNNNNPPPPPPPNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNPPPPPNNNNNNNPNNNNNNN---NNNNN---------------------------------------------------NNNNN---NNNNNNNNNNNNNNNPPPPPPPPPPPPPPPPPNNNNNNNNNNNNNNNNNNNNNPPPPPPPPPPPNPPPPPPPPPPPPPPPPPPPPNNNN",
+      "30": "NNNPPPNNPPPPPPPPPNNNNNNNNNNNNNNNNNNNNNNNPNNNNNNNNNNNNNPPPPNNNNPPPPPPPPPPPPNNNNNNPPPNNNNNN---NN---------------------------------------------------------NN---PPPPPNNNNNNPPPPPPPPPPPPPPPPPPPPPPPPNNNNNNNNNNNNNNNNNPPPPPPPPPPPPNPPPPPPPPPPPPPPPPPNNNNNNN",
+      "31": "NNNNNNNNNPPPPPPPPPNNNNNNNNNNNNNNNNNNNNNPPNNNNNNNNNNPPPPPPNNPPPPPPPPPPPPPPNNNNNPPPPPNNNNNN---NN---------------------------------------------------------PP---PPPPPNNNNNNNPPPPPPPPPPPPPPPPPPPPPPPPPNNNNNNNNNNNNNNPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPNNNNNNN",
+      "32": "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNPPNPPPNNNNNNNNPPPPPNNNNPPPPPPPPPPPPPPPNNNPPPPPPPNNNNNN---NN---------------------------------------------------------PP---PPPPNNNNNNNNNNPPPPPPPPPPPPPPPPPPPPPPPPPNNNNNNNNNNNPPPPPNNNNNNNNNNPPPPPPPPPPPPPPPPPNNNNNNN",
+      "33": "NNNNNNPNNNNNNNNNNNNNPPPPPPPPNNNNNNNNPPPPPNPNNNNNNNNNNNNNNNPPPPPPPPPPPPPPNNNPPPPPPPNNNNNNN-------------------------------------------------------------------PPNNNNNNNNNNNNPPPPPPPPPPPPPPPPPPPPPPPPPPPNNNNNNNNNNNNNNNNNNNNNNNNPPPPPPPPPPPPPNNNNNNNNNNN",
+      "34": "NNNNPPPNNNNNNPPNNNPPPPPPPPNNNNNNNNNNNNNPPPPPNNNNNNNNNNNNNNPPPPPPPPPPPPPNNNNNNPP---------------------------------------------------------------------------------------NNNNPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPNNNNNNNNNNNNNNNNNNNNNPPPPPPPPPPPPPNNNNNNNNNNN",
+      "35": "NNNPPPPNNNNPPPPNNNNNPPPPPPPNNNNNNNNNNNNNN-------NNNNNNNNNNNPPPPPPPPPPPNNNNN-----------------------------------------------------------------------------------------------PPPPPPPPPPPPPPPPPPPNNNNNNNN-------NNNNNNNNNNNNNNNNNPPPPPPPPPPPNNNNNNNNNNNNN",
+      "36": "NPPPPPPNNN--------NNNNNNNNNNNN-------NNNN-------------NNNNNPPPPP---------------------------------------------------------------------------------------------------------------------PPPPPPPPNN-------------NNNN-------NNNNNNPPPPP---------NNNNNNNNNN",
+      "37": "NPPPNNN-----------NNNNNNNN----------------------------NNNN---------------------------------------------------------------------------------------------------------------------------------PPPP------------------------------PPNNNN-----------NNNNNNN",
+      "38": "------------------NNNNNN------------------------------NNNN---------------------------------------------------------------------------------------------------------------------------------NNNN------------------------------NNNNNN------------------"
+     }
+    },
+    "north": {
+     "own": "seat_north",
+     "marks": {
+      "N": "seat_north_navy"
+     },
+     "rows": {
+      "1": "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+      "2": "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+      "3": "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+      "4": "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+      "5": "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+      "6": "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+      "7": "PPPPPNNNNNNNNPPPPPPPPPNNNNNNPPPPPPPNNNNNPPPPPPPPNNNNNNNPPPPPNNNNNNNNPPPPPPPPNNNNNNNNPPPPPPPPNNNNNNNNNNNNNPPPPPPPPPPPPPPPNNNNNNNNNNNNNPPPPPPPPP",
+      "8": "PPPPPPNNNNNNNNPPPPPPPPNNNNNNPPPPPPPNNNNNNPPPPPPPNNNNNNNPPPPPPNNNNNNNNPPPPPPNNNNNNNNPPPPPPNNNNNNNNNNNNNNNNNNNPPPPPPPPPPNNNNNNNNNNNNNNNNNNPPPPPP",
+      "9": "PPPPPPNNNNNNNNPPPPPPPPNNNNNNPPPPPPPPNNNNNNPPPPPPNNNNNNNPPPPPPNNNNNNNNPNPPPPNNNNNNNNPPPPPPNNNNNNNNNNNNNNNNNNNNPPPPPPPPNNNNNNNNNNNNNNNNNNNNPPPPP",
+      "10": "PPPPPPPNNNNNNNNNNNNNNNNNNNNPPPPPPPPPPNNNNNNPPPPPNNNNNNNPPPPPPPNNNNNNNNNNNNNNNNNNNNPPPPPPPNNNNNNNNPPPPPNNNNNNNPPPPPPPPNNNNNNPPPPPPNNNNNNNNPPPPP",
+      "11": "PPPPPPPNNNNNNNNNNNNNNNNNNNNPPPPPPPPPPPNNNNNNPPPPNNNNNNNPPPPPPPNNNNNNNNNNNNNNNNNNNNPPPPPPPNNNNNNNPPPPPPPNNNNNNPPPPPPPPNNNNNPPPPPPPPNNNNNNNPPPPP",
+      "12": "PPPPPPPPNNNNNNNNNNNNNNNNNNPPPPPPPPPPPPPNNNNNNPPPNNNNNNNPPPPPPPPNNNNNNNNNNNNNNNNNNPPPPPPPPNNNNNNNPPPPPPPPPPPPPPPPPPPPPNNNNNPPPPPPPPNNNNNNNPPPPP",
+      "13": "PPPPPPPPNNNNNNNPPPPPPPNNNNPPPPPPPPPPPPPNNNNNNNPPNNNNNNNPPPPPPPPNNNNNNPNPPPPNNNNNNPPPPPPPPNNNNNNNPPPPPPPPPPPPPPPPPPPPPNNNNNPPPPPPPPNNNNNNNPPPPP"
+     }
+    },
+    "north_upper": {
+     "own": "seat_north",
+     "marks": {
+      "N": "seat_north_navy"
+     },
+     "rows": {
+      "14": "PPPPPPPPPPNNNNNPPPPPNNNNPP---------NPPPPNNNNNNNNNNNNNNNPPPPPPPPPPNNNNNNPPNNNNNNPPPPPPPPPPPPPPPPPPPNNNNNNNNN---------NPNNNNPPPPPPPPPNNNNNNPPPPP",
+      "15": "-PPPPPPPPPNNNNNPPPPPNNNNPP---------NPPPPNNNNNNNNNNNNNNNPPPPPPPPPPNNNNNNPPNNNNNNPPPPPPPPPPPPPPPPPPPNNNNNNNNN---------NPNNNNPPPPPPPPPNNNNNNPPPP-",
+      "16": "-PPPPPPPPPNNNNNPPPPPNNNNPP---------NPPPNNNNNNNPPNNNNNNNPPPPPPPPPPNNNNNNPPNNNNNNPPPPPPPPPPPPPPPPPPPPPPPPNNNN---------NPNNNNPPPPPPPPPNNNNNNPPPP-",
+      "17": "-PPPPPPPPPNNNNNPPPPNNNNNPP---------PPPPNNNNNNPPPNNNNNNNPPPPPPPPPPNNNNNNPPNNNNNNPPPPPPPPPPPPPPPPPPPPPPPPNNNN---------PPNNNNPPPPPPPPPNNNNNNPPPP-",
+      "18": "-PPPPPPPPPPNNNNNPPPNNNNPPPPPPPPPPPPPPPPNNNNNPPPPNNNNNNNPPPPPPPPPPPNNNNNPNNNNNNPPPPPPPPPPPPPPPPPPPPPPPPPNNNNNNPPPPPPPPPNNNNPPPPPPPPPNNNNNNPPPP-",
+      "19": "-PPPPPPPPPPNNNNNPPPNNNPPPPPPPPPPPPPPPPNNNNNPPPPPNNNNNNNPPPPPPPPPPPNNNNNPNNNNNNPPPPPPPPPPPNNNNNNNPPPPPPPNNNNNNPPPPPPPPPNNNNPPPPPPPPNNNNNNNPPPP-",
+      "20": "-PPPPPPPPPPPNNNNNNNNNNPPPPPPPPPPPPPPPNNNNNPPPPPPNNNNNNNPPPPPPPPPPPPNNNNNNNNNNPPPPPPPPPPPPNNNNNNNNPPPPPPNNNNNNPPPPPPPPPNNNNNPPPPPPNNNNNNNNPPPP-",
+      "21": "-PPPPPPPPPPPNNNNNNNNNNPPPPPPPPPPPPPPNNNNNPPPPPPPNNNNNNNPPPPPPPPPPPPNNNNNNNNNNPPPPPPPPPPPPNNNNNNNNNNNNNNNNNNNNPPPPPPPPPNNNNNNNNNNNNNNNNNNNPPPP-",
+      "22": "-PPPPPPPPPPPNNNNNNNNNNPPPPPPPPPPPPPNNNNNPPPPPPPPNNNNNNNPPPPPPPPPPPPNNNNNNNNNNPPPPPPPPPPPPPNNNNNNNNNNNNNNNNNNPPPPPPPPPPPNNNNNNNNNNNNNNPPPPPPPP-",
+      "23": "-PPPPPPPPPPPPNNNNNNNNNPPPPPPPPPPPPNNNNNPPPPPPPPPPPNNNNNPPPPPPPPPPPPPNNNNNNNNPPPPPPPPPPPPPPPPPNNNNNNNNNNNNPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP-",
+      "24": "-PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP-",
+      "25": "-PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP-",
+      "26": "-PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP-",
+      "27": "-PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP-",
+      "28": "-PPPP---PPPPPPPPPPPPPP---PPPPPPPPPPPPPP--PPPPPPPPPPPPPP--PPPPPPPPPPPPPPPPPPPPPPPPPPPP--PPPPPPPPPPPPPP--PPPPPPPPPPPPPP---PPPPPPPPPPPPP----PPPP-",
+      "29": "-PPPP---PPPPPPPPPPPPPP---PPPPPPPPPPPPPP--PPPPPPPPPPPPPP--PPPPPPPPPPPPPPPPPPPPPPPPPPPP--PPPPPPPPPPPPPP--PPPPPPPPPPPPPP---PPPPPPPPPPPPP----PPPP-"
+     }
+    }
+   },
+   "kinds": {
+    "seat_main_lower": {
+     "form": "arms",
+     "seat": 0.4,
+     "top": "chair_back_top",
+     "second": "#24262b",
+     "colour": "#526591",
+     "light": 1.9
+    },
+    "seat_exciting": {
+     "form": "arms_wide",
+     "seat": 0.4,
+     "top": "chair_back_top",
+     "second": "#24262b",
+     "colour": "#526591",
+     "light": 1.9
+    },
+    "seat_platinum": {
+     "form": "club",
+     "seat": 0.43,
+     "top": 0.95,
+     "colour": "#2b2c30",
+     "light": 0.9,
+     "second": "#2b2c30"
+    },
+    "seat_main_upper": {
+     "form": "rail",
+     "seat": 0.4,
+     "top": "chair_back_top",
+     "second": "#a9aeb2",
+     "colour": "#2f3f6e",
+     "light": 0.9
+    },
+    "seat_main_upper_pink": {
+     "form": "rail",
+     "seat": 0.4,
+     "top": "chair_back_top",
+     "second": "#a9aeb2",
+     "colour": "#e13278",
+     "light": 0.9
+    },
+    "seat_back": {
+     "form": "shell",
+     "seat": 0.4,
+     "top": "chair_back_top",
+     "colour": "#806a62",
+     "light": 1.9,
+     "second": "#d2d3d1"
+    },
+    "seat_back_center": {
+     "form": "centre",
+     "seat": 0.43,
+     "top": 0.95,
+     "colour": "#26272b",
+     "light": 0.9,
+     "second": "#b9bcbf"
+    },
+    "seat_group": {
+     "form": "group",
+     "seat": 0.42,
+     "top": 0.95,
+     "colour": "#6b5a52",
+     "light": 0.9,
+     "second": "#7a4438"
+    },
+    "seat_pair": {
+     "form": "centre",
+     "seat": 0.43,
+     "top": 0.95,
+     "colour": "#26272b",
+     "light": 0.9,
+     "second": "#b9bcbf"
+    },
+    "seat_north": {
+     "form": "rail",
+     "seat": 0.4,
+     "top": "chair_back_top",
+     "second": "#a9aeb2",
+     "colour": "#e13278",
+     "light": 0.9
+    },
+    "seat_north_navy": {
+     "form": "rail",
+     "seat": 0.4,
+     "top": "chair_back_top",
+     "second": "#a9aeb2",
+     "colour": "#2f3f6e",
+     "light": 0.9
+    },
+    "seat_south": {
+     "form": "low",
+     "seat": 0.34,
+     "top": "chair_back_top_south",
+     "colour": "#008761",
+     "light": 1.9,
+     "second": "#3a2f2b"
+    }
+   },
+   "extra": [
+    {
+     "kind": "seat_group",
+     "over": [
+      "Q上段",
+      "R上段",
+      "S上段",
+      "T上段",
+      "U上段",
+      "V上段"
+     ],
+     "behind": 1.5,
+     "up": 0.63,
+     "sets": 2,
+     "step": 2.8,
+     "count": 4,
+     "pitch": 0.66
+    },
+    {
+     "kind": "seat_pair",
+     "over": [
+      "K上段",
+      "L上段"
+     ],
+     "behind": 1.5,
+     "up": 0.63,
+     "sets": 2,
+     "step": 2.4,
+     "count": 2,
+     "pitch": 0.607
+    }
+   ]
+  },
+  "turf": {
+   "lawn": [
+    [
+     -58.5,
+     -37.6
+    ],
+    [
+     58.5,
+     37.2
+    ]
+   ],
+   "surround": "#7f9a45",
+   "light": 1.2,
+   "zones": [
+    {
+     "name": "side_main_paving",
+     "from": [
+      -62,
+      -39.6
+     ],
+     "to": [
+      62,
+      -37.6
+     ],
+     "colour": "#c9c8c2"
+    },
+    {
+     "name": "side_teal_strip",
+     "from": [
+      -58.5,
+      37.2
+     ],
+     "to": [
+      60,
+      37.7
+     ],
+     "colour": "#08855c"
+    },
+    {
+     "name": "side_back_red_paving",
+     "from": [
+      -60,
+      37.7
+     ],
+     "to": [
+      60,
+      45.4
+     ],
+     "colour": "#6b5952"
+    }
+   ]
+  },
+  "roof": {
+   "main": {
+    "half": 61.4,
+    "front": [
+     -39.55,
+     31.28
+    ],
+    "back": [
+     -74.73,
+     26.43
+    ],
+    "sheet": 0.1,
+    "edge": 0.4,
+    "rib": 0.48,
+    "fascia": {
+     "cap": 0.33,
+     "out": 0.06,
+     "deep": 0.33,
+     "drop": 0.2,
+     "joints": [
+      -33.4,
+      -10,
+      33
+     ]
+    },
+    "rear_beam": {
+     "y": -74.6,
+     "z": 26.16,
+     "size": 0.22
+    },
+    "truss": {
+     "step": 8.56,
+     "shift": -0.1,
+     "each": 7,
+     "gauge": 1.15,
+     "chord": [
+      0.23,
+      0.3
+     ],
+     "from": -40.07,
+     "nodes": [
+      -44,
+      -47.4,
+      -51,
+      -54.5,
+      -58.1,
+      -61.7,
+      -65.2,
+      -69,
+      -72.7
+     ],
+     "web": 0.12
+    },
+    "strut": {
+     "tip": [
+      -43.73,
+      28.5
+     ],
+     "fork": [
+      -58.1,
+      25.4
+     ],
+     "foot": [
+      -69.1,
+      21.2
+     ],
+     "rear": [
+      -74.2,
+      25.2
+     ],
+     "size": [
+      0.25,
+      0.34,
+      0.2
+     ],
+     "end_size": 0.2,
+     "cap": 0.33
+    },
+    "legs": {
+     "gauge": 0.22,
+     "size": 0.22
+    },
+    "posts": {
+     "y": -74.5,
+     "size": 0.22,
+     "bottom": 20.5
+    },
+    "bases": {
+     "y": [
+      -70.1,
+      -68.7
+     ],
+     "wide": 1.15,
+     "top": 21.15,
+     "clear": 11.6
+    },
+    "base_rails": {
+     "high": 0.9,
+     "reach": 0.5,
+     "size": 0.05
+    },
+    "opening": {
+     "reach": 5,
+     "drop": 3.4,
+     "size": 0.16,
+     "bottom": 20.5,
+     "braces": [
+      [
+       -7,
+       1
+      ],
+      [
+       -5,
+       -1
+      ],
+      [
+       -5,
+       1
+      ],
+      [
+       -3,
+       -1
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       5,
+       -1
+      ],
+      [
+       5,
+       1
+      ],
+      [
+       7,
+       -1
+      ]
+     ],
+     "posts": [
+      -10.7,
+      4.5
+     ],
+     "post_size": 0.15
+    },
+    "purlins": {
+     "y": [
+      -42.1,
+      -45.7,
+      -49.3,
+      -52.8,
+      -56.4,
+      -60,
+      -63.6,
+      -67.2,
+      -70.7,
+      -74.3
+     ],
+     "size": [
+      0.12,
+      0.2
+     ]
+    },
+    "rafter": 0.09,
+    "cross": 0.06,
+    "walk": {
+     "front": {
+      "x": [
+       -43.9,
+       43.9
+      ],
+      "y": [
+       -47.6,
+       -45.9
+      ],
+      "z": 28.32
+     },
+     "rear": {
+      "x": [
+       -52.5,
+       52.5
+      ],
+      "y": [
+       -56,
+       -54.5
+      ],
+      "z": 26.34
+     },
+     "across": {
+      "x": [
+       -4.8,
+       -3.8
+      ],
+      "line": [
+       [
+        -47.6,
+        28.32
+       ],
+       [
+        -54.5,
+        26.42
+       ],
+       [
+        -72,
+        24.9
+       ]
+      ]
+     },
+     "thick": 0.08,
+     "rail": 1.1,
+     "low": 0.36,
+     "bar": 0.05,
+     "hang": 0.06,
+     "beam": [
+      0.12,
+      0.2
+     ],
+     "grating": [
+      0.3,
+      0.85,
+      0.28
+     ]
+    },
+    "stair": {
+     "x": [
+      -5.5,
+      -3.8
+     ],
+     "y": [
+      -73.2,
+      -72
+     ],
+     "z": [
+      21.8,
+      24.9
+     ],
+     "size": 0.1
+    },
+    "lamps": {
+     "front": {
+      "y": -45.6,
+      "z": [
+       29.25,
+       30.1
+      ],
+      "bays": 5,
+      "columns": [
+       -2.4,
+       -0.85,
+       0.85,
+       2.4
+      ],
+      "single": 0,
+      "size": [
+       0.6,
+       0.6,
+       0.3
+      ]
+     },
+     "gear": {
+      "y": -46.05,
+      "z": 28.9,
+      "aside": 0.5,
+      "size": [
+       0.5,
+       0.25,
+       0.08
+      ]
+     },
+     "rear": {
+      "y": -54.2,
+      "z": [
+       27.3,
+       28.3
+      ],
+      "size": [
+       0.55,
+       0.55,
+       0.3
+      ],
+      "low": [
+       -38.4,
+       -36.9,
+       -32.7,
+       -31,
+       -29.6,
+       -28.1,
+       -24,
+       -22.5,
+       -20.8,
+       -19.5,
+       -15.4,
+       -13.9,
+       -11.9,
+       -10.4,
+       -6.9,
+       -5.8,
+       -3,
+       -1.9,
+       1.7,
+       3.3,
+       5.2,
+       6.6,
+       10.1,
+       11.8,
+       13.7,
+       15.2,
+       18.9,
+       20.4,
+       22.3,
+       23.8,
+       27.8,
+       29.3,
+       30.8,
+       32.2,
+       36.4,
+       38
+      ],
+      "high": [
+       -22.5,
+       -20.7,
+       -13.9,
+       -12,
+       -10.8,
+       -6.7,
+       -5.8,
+       3.7,
+       5.3,
+       10.6,
+       11.9,
+       13.7,
+       20.4,
+       22.2
+      ]
+     },
+     "down": {
+      "x": [
+       -38.4,
+       -21,
+       -4.1,
+       13,
+       38
+      ],
+      "y": -48,
+      "z": 28.2,
+      "size": 0.45
+     }
+    },
+    "boxes": {
+     "x": [
+      -29.8,
+      4.4,
+      30.1
+     ],
+     "y": -54.5,
+     "z": 26.4,
+     "size": 0.4
+    },
+    "masts": {
+     "a": {
+      "at": [
+       -21.55,
+       -70.3
+      ],
+      "z": [
+       21.2,
+       24.4
+      ]
+     },
+     "b": {
+      "at": [
+       10.1,
+       -65.4
+      ],
+      "z": [
+       21.6,
+       24.5
+      ]
+     },
+     "c": {
+      "at": [
+       22.3,
+       -69.6
+      ],
+      "z": [
+       21.1,
+       24
+      ]
+     }
+    }
+   },
+   "back": {
+    "x": [
+     -74.6,
+     74.5
+    ],
+    "front": [
+     -13.477,
+     29.62
+    ],
+    "rear": [
+     9.123,
+     26.2
+    ],
+    "under": [
+     [
+      -13.477,
+      28.04
+     ],
+     [
+      -10.377,
+      27.3
+     ],
+     [
+      -7.377,
+      26.65
+     ],
+     [
+      -4.877,
+      26.15
+     ],
+     [
+      -2.377,
+      25.72
+     ],
+     [
+      0.023,
+      25.46
+     ],
+     [
+      3.923,
+      25.33
+     ],
+     [
+      9.123,
+      25.3
+     ]
+    ],
+    "border": 0.9,
+    "fascia": {
+     "cap": 0.55,
+     "out": 0.4,
+     "rib": 0.23,
+     "end": 0.9,
+     "recess": 0.5
+    },
+    "pole": {
+     "x": [
+      -0.8,
+      2.6
+     ],
+     "z": [
+      28,
+      29.4
+     ],
+     "size": 0.05
+    },
+    "rear_beam": {
+     "y": 7.123,
+     "z": 24.5,
+     "size": 0.6
+    },
+    "front_posts": {
+     "x": [
+      70.7,
+      56.46,
+      42.2,
+      28.24,
+      24.72,
+      -24.66,
+      -28.22,
+      -42.31,
+      -56.47,
+      -70.55
+     ],
+     "y": -0.477,
+     "size": 0.65,
+     "flange": 0.2,
+     "groove": 0.18
+    },
+    "rear_posts": {
+     "x": [
+      24.5,
+      28.1,
+      35.1,
+      42.1,
+      49.1,
+      56.1,
+      63.1,
+      70.1
+     ],
+     "y": 6.123,
+     "size": [
+      0.9,
+      1
+     ],
+     "z": [
+      22.1,
+      24.5
+     ],
+     "lean": 0.8,
+     "bottom": 19.5
+    },
+    "down": {
+     "x": [
+      68,
+      56.9,
+      45.4,
+      33,
+      19.4,
+      5.5,
+      -6.5,
+      -19.8,
+      -33.2,
+      -45.5,
+      -56.6,
+      -67.6
+     ],
+     "y": -5.477,
+     "size": [
+      0.4,
+      0.4,
+      0.15
+     ]
+    },
+    "long_boxes": {
+     "x": [
+      61.2,
+      49.4,
+      36.3,
+      22.2,
+      7.6,
+      -8.7,
+      -23,
+      -37.3,
+      -49.3,
+      -61.9
+     ],
+     "y": -8.277,
+     "size": [
+      1,
+      0.25,
+      0.2
+     ]
+    },
+    "dots": {
+     "x": [
+      67.9,
+      53.1,
+      45.5,
+      38.2,
+      31.1,
+      25.5,
+      20.8,
+      13.3,
+      5.7,
+      0.3,
+      -6.7,
+      -13.9,
+      -21,
+      -26.2,
+      -31.9,
+      -38.6,
+      -45.8,
+      -53,
+      -60.2,
+      -67.5,
+      -73.8
+     ],
+     "y": -8.977,
+     "size": 0.17
+    },
+    "frame": {
+     "bays": 24,
+     "y": [
+      -13.577,
+      -12.577
+     ],
+     "z": [
+      29.9,
+      33.1
+     ],
+     "post": 2.845,
+     "pipes": 5,
+     "size": 0.07,
+     "brace": 4,
+     "needle": [
+      0.4,
+      0.6
+     ],
+     "clamp": 0.95
+    },
+    "red": {
+     "x": [
+      28,
+      50
+     ],
+     "high": 0.2
+    },
+    "lamps": {
+     "z": [
+      31,
+      32.3
+     ],
+     "size": 0.7,
+     "pair": 0.6,
+     "high": 27,
+     "low": 26
+    },
+    "centre": {
+     "x": [
+      -1.95,
+      2.1
+     ],
+     "z": [
+      30.4,
+      33.1
+     ],
+     "size": 0.12
+    },
+    "gear": {
+     "x": [
+      50,
+      -3,
+      -48.5
+     ],
+     "size": [
+      2.7,
+      1.5,
+      2
+     ],
+     "y": -10.877
+    },
+    "heads": {
+     "x": [
+      59.3,
+      39,
+      13.3,
+      -13.3,
+      -39,
+      -59.3
+     ],
+     "z": 33.6,
+     "size": 0.4
+    },
+    "black_dots": {
+     "step": 8.7,
+     "count": 14,
+     "size": 0.15
+    },
+    "rod": {
+     "x": 4.65,
+     "y": -12.177,
+     "z": [
+      29.5,
+      40
+     ]
+    },
+    "tv": {
+     "x": 7.5,
+     "y": -12.177,
+     "z": [
+      29.5,
+      37.7
+     ]
+    }
+   },
+   "north": {
+    "y": [
+     -39.95,
+     33.85
+    ],
+    "line": [
+     [
+      60.82,
+      17.75
+     ],
+     [
+      75.4,
+      15
+     ]
+    ],
+    "rear": [
+     0.3,
+     13.8
+    ],
+    "sheet": 0.1,
+    "edge": 0.3,
+    "rib": 0.3,
+    "fascia": 0.55,
+    "truss": {
+     "from": -35.08,
+     "step": 8.045,
+     "count": 9,
+     "lower": [
+      [
+       61,
+       17.1
+      ],
+      [
+       64.2,
+       15.5
+      ],
+      [
+       76.2,
+       13.35
+      ]
+     ],
+     "size": [
+      0.24,
+      0.15
+     ],
+     "uprights": 3,
+     "web": 0.1
+    },
+    "cross": {
+     "x": 76.2,
+     "z": 13.35,
+     "joint": 15.5,
+     "size": 0.22,
+     "web": 0.18
+    },
+    "pipe": {
+     "x": 75.9,
+     "z": 19.3,
+     "size": 0.45,
+     "feet": 0.22
+    },
+    "purlins": {
+     "x": [
+      62.6,
+      66.2,
+      69.8,
+      73.4,
+      77,
+      80.6,
+      84.2
+     ],
+     "size": 0.12
+    },
+    "brace": 0.08,
+    "slits": {
+     "rows": 4,
+     "long": 0.9,
+     "size": 0.08
+    },
+    "posts": {
+     "x": 76.45,
+     "y": [
+      -39.62,
+      33.75
+     ],
+     "z": [
+      5.4,
+      15.1
+     ],
+     "size": 0.62
+    },
+    "outrigger": {
+     "foot": [
+      76.3,
+      -41.1,
+      35.1,
+      5.7
+     ],
+     "knee": [
+      75.9,
+      -43,
+      37.4,
+      15.5
+     ],
+     "top": [
+      75.9,
+      -39.7,
+      34,
+      19.3
+     ],
+     "size": 0.45,
+     "tie": 13.4,
+     "thin": 0.18
+    },
+    "side_wall": {
+     "x": 76.3,
+     "bottom": 5,
+     "joints": 4
+    },
+    "back_wall": {
+     "pier": [
+      0.5,
+      0.25
+     ],
+     "rail": 11.3,
+     "size": 0.12
+    }
+   },
+   "screen": {
+    "back_of_row": 5.8,
+    "depth": 4.6,
+    "y": [
+     -14.37,
+     10.68
+    ],
+    "z": [
+     7.02,
+     19.41
+    ],
+    "display": {
+     "y": [
+      -11.3,
+      4.34
+     ],
+     "z": [
+      7.86,
+      17.9
+     ]
+    },
+    "clock": {
+     "at": [
+      7.61,
+      16.74
+     ],
+     "size": 1.8
+    },
+    "timer": {
+     "at": [
+      7.61,
+      12.83
+     ],
+     "size": 1.8
+    },
+    "name_board": {
+     "y": [
+      6.03,
+      9.41
+     ],
+     "z": [
+      9.98,
+      11.14
+     ]
+    },
+    "digits": {
+     "y": [
+      6.13,
+      9.3
+     ],
+     "z": [
+      8.18,
+      9.24
+     ]
+    },
+    "boards": {
+     "y": [
+      [
+       0.74,
+       4.97
+      ],
+      [
+       -5.65,
+       -1.37
+      ],
+      [
+       -12.15,
+       -7.82
+      ]
+     ],
+     "z": [
+      17.95,
+      18.96
+     ]
+    },
+    "flagpoles": {
+     "behind": 4.4,
+     "y": [
+      0.96,
+      -2.21,
+      -5.6
+     ],
+     "top": [
+      23.92,
+      24.88,
+      24.14
+     ],
+     "size": 0.1
+    },
+    "top_lamps": {
+     "behind": 3.4,
+     "y": [
+      3.39,
+      -5.49,
+      -6.97
+     ],
+     "high": 1.1,
+     "size": 0.4
+    },
+    "feet": {
+     "y": [
+      [
+       4.02,
+       7.08
+      ],
+      [
+       -10.67,
+       -7.6
+      ]
+     ],
+     "wide": 2.4,
+     "inset": 0.3,
+     "bottom": 2
+    },
+    "brackets": {
+     "y": [
+      [
+       6.19,
+       7.08
+      ],
+      [
+       4.02,
+       4.86
+      ],
+      [
+       -8.34,
+       -7.6
+      ],
+      [
+       -10.67,
+       -9.82
+      ]
+     ],
+     "high": 1
+    }
+   },
+   "masts": {
+    "southeast": [
+     [
+      -97,
+      57,
+      -0.5,
+      13.5
+     ],
+     [
+      -101.4,
+      37.4,
+      -0.5,
+      12.6
+     ]
+    ],
+    "size": 0.25,
+    "courts": {
+     "at": [
+      [
+       -125,
+       -41,
+       15.4
+      ],
+      [
+       -125,
+       -55,
+       12.7
+      ],
+      [
+       -125,
+       -60,
+       14.8
+      ]
+     ],
+     "size": 0.35,
+     "basket": 1
+    },
+    "dark": [
+     -125,
+     -77,
+     0,
+     8.6
+    ]
+   }
+  },
+  "rooms": {
+   "club": {
+    "x": 59.7,
+    "edge_top": 0.59,
+    "beam_low": 6.3,
+    "gates": [
+     [
+      -24.5,
+      -14
+     ],
+     [
+      14,
+      24.5
+     ]
+    ],
+    "column_step": 8.57,
+    "columns": 6,
+    "column_wide": 1,
+    "column": 0.75,
+    "glass": 1.1,
+    "rear": 1.75,
+    "ceiling": -0.85,
+    "door_wide": 1.7,
+    "door_high": 1.95,
+    "centre": [
+     -22.18,
+     13.35
+    ],
+    "counter": [
+     0.08,
+     0.42,
+     0.95
+    ],
+    "desk": [
+     0.04,
+     0.09,
+     0.88
+    ],
+    "lamp_at": [
+     55.2,
+     57.6
+    ],
+    "lamp_step": 2.1425,
+    "floor_colour": "#8d857b",
+    "column_colour": "#8c8c86",
+    "desk_colour": "#a9c3cf",
+    "warm_from": 13,
+    "end_front": 58.9,
+    "shift": -0.1
+   },
+   "press": {
+    "x": 11.6,
+    "out": 5.67,
+    "z": [
+     -1.87,
+     1.73
+    ],
+    "window_z": [
+     -0.57,
+     0.93
+    ],
+    "windows": [
+     [
+      -10.73,
+      -8.98
+     ],
+     [
+      -8.54,
+      -6.8
+     ],
+     [
+      -6.36,
+      -4.61
+     ],
+     [
+      5.88,
+      8.06
+     ],
+     [
+      8.5,
+      10.47
+     ]
+    ],
+    "shutters": [
+     [
+      -4.17,
+      -0.24
+     ],
+     [
+      0.2,
+      2.38
+     ],
+     [
+      3.04,
+      5.22
+     ]
+    ],
+    "sill": 0.3,
+    "board_z": [
+     -1.67,
+     -0.87
+    ],
+    "boards": [
+     [
+      -10.07,
+      -5.92,
+      "#e9eae8"
+     ],
+     [
+      -4.83,
+      -0.46,
+      "#e9eae8"
+     ],
+     [
+      0.42,
+      4.57,
+      "#1c5fb4"
+     ],
+     [
+      5.66,
+      10.03,
+      "#e9eae8"
+     ]
+    ],
+    "ledge": [
+     -2.42,
+     -2.07
+    ],
+    "posts": [
+     -8.5,
+     0,
+     8.5
+    ],
+    "under": 2.4,
+    "camera": [
+     0,
+     1.4,
+     0.7
+    ],
+    "desks": {
+     "first": 0.05,
+     "depth": 1.03,
+     "rise": 0.7,
+     "sides": 5,
+     "middle": 3,
+     "x": [
+      [
+       -10.5,
+       -6.8
+      ],
+      [
+       -4.8,
+       4.8
+      ],
+      [
+       6.3,
+       10.2
+      ]
+     ],
+     "high": 0.75,
+     "thick": 0.42,
+     "seat_step": 0.62,
+     "colour": "#eceeee"
+    },
+    "deck": 3.5,
+    "aisles": [
+     [
+      -6.8,
+      -4.8
+     ],
+     [
+      4.8,
+      6.3
+     ]
+    ],
+    "hut": {
+     "x": [
+      -7.7,
+      -1.2
+     ],
+     "y": [
+      -75.5,
+      -72
+     ],
+     "z": [
+      21.2,
+      24.6
+     ],
+     "colour": "#8f8577"
+    },
+    "recess": {
+     "x": [
+      11.8,
+      15.2
+     ],
+     "back": 0.1,
+     "z": [
+      -1.1,
+      1.15
+     ],
+     "colour": "#5f5b54"
+    },
+    "box": {
+     "x": [
+      15.2,
+      19.4
+     ],
+     "back": -2.2,
+     "z": [
+      -1.9,
+      0.85
+     ],
+     "colour": "#8b8a84"
+    },
+    "colour": "#b9bab5",
+    "gear": {
+     "at": [
+      [
+       -4,
+       -70
+      ],
+      [
+       11,
+       -68
+      ]
+     ],
+     "high": 2
+    }
+   },
+   "players": {
+    "half": 3.5,
+    "wall": 0.18,
+    "front": [
+     41.6,
+     1.35
+    ],
+    "rear": [
+     44.5,
+     2.25
+    ],
+    "lintel": 1.45,
+    "deep": 53,
+    "colour": "#b9606a"
+   },
+   "bench": {
+    "x": [
+     [
+      -11.4,
+      -3.7
+     ],
+     [
+      3.7,
+      11.8
+     ]
+    ],
+    "wall": 42.8,
+    "wall_top": 1.5,
+    "end": [
+     [
+      42.8,
+      1.75
+     ],
+     [
+      40.3,
+      0.66
+     ]
+    ],
+    "end_thick": 0.16,
+    "roof": [
+     [
+      43,
+      1.88
+     ],
+     [
+      40.8,
+      1.74
+     ]
+    ],
+    "panels": 8,
+    "back_panels": 7,
+    "seats": 11,
+    "seat_y": 41.9,
+    "red": "#c42a4c",
+    "white": "#e8e6e6",
+    "stair": [
+     -12.4,
+     -11.4
+    ]
+   },
+   "foot_box": {
+    "x": [
+     -55.8,
+     -47.2,
+     -38.7,
+     -30.1,
+     -21.5,
+     -17.3,
+     -13.4,
+     13.2,
+     17.1,
+     21.3,
+     29.9,
+     38.5,
+     47,
+     55.6
+    ],
+    "long": 1,
+    "deep": 0.36,
+    "high": 0.32
+   },
+   "back_ground": {
+    "x": [
+     3.2,
+     41
+    ],
+    "z": [
+     -0.05,
+     1.2
+    ],
+    "posts": 16,
+    "post": -0.55,
+    "glass": -0.15,
+    "deep": 2.6,
+    "centre_z": 1.3,
+    "centre_deep": 6,
+    "side": [
+     41,
+     44.4
+    ],
+    "side_z": 1,
+    "board": {
+     "x": [
+      42.5,
+      47.1
+     ],
+     "z": [
+      1,
+      1.9
+     ],
+     "out": -0.42
+    },
+    "fence": {
+     "x": [
+      -72,
+      -56.4
+     ],
+     "out": -3.9,
+     "high": 1.1,
+     "colour": "#8f9aa3"
+    }
+   },
+   "gate_board": {
+    "wide": 2.25,
+    "high": 1.04,
+    "behind": 2.8,
+    "at": [
+     [
+      8.67,
+      1.13
+     ],
+     [
+      29.6,
+      0.78
+     ],
+     [
+      50.6,
+      0.78
+     ]
+    ]
+   },
+   "family": {
+    "x": [
+     -10.62,
+     10.22
+    ],
+    "terrace": 1.55,
+    "floor": 4.72,
+    "curb": [
+     4.35,
+     4.8
+    ],
+    "front": 56.6,
+    "band": [
+     7.8,
+     8.75
+    ],
+    "wall": 57.3,
+    "rear": 59.4,
+    "rear_top": 9.1,
+    "canopy": {
+     "x": 3.8,
+     "tip": [
+      54.4,
+      7.85
+     ],
+     "panels": 6
+    },
+    "windows": [
+     [
+      6.6,
+      10.08,
+      4.93
+     ],
+     [
+      -3.86,
+      3.86,
+      5.5
+     ],
+     [
+      -10.45,
+      -6.8,
+      4.93
+     ]
+    ],
+    "openings": [
+     [
+      4.1,
+      6
+     ],
+     [
+      -6.4,
+      -4.26
+     ]
+    ],
+    "lamps": [
+     9.1,
+     7.1
+    ],
+    "blue": "#143fbf",
+    "floor_colour": "#7fae5a"
+   },
+   "back_top": {
+    "x": 17.65,
+    "out": 0.8,
+    "low": 3.23,
+    "top": 25.15,
+    "sill": 4.43,
+    "glass": [
+     -3.28,
+     17.4
+    ],
+    "windows": [
+     [
+      -6.55,
+      -4.15
+     ],
+     [
+      -9.8,
+      -7.6
+     ],
+     [
+      -13.3,
+      -11.1
+     ],
+     [
+      -16.8,
+      -14.6
+     ]
+    ],
+    "window_sill": 4.65,
+    "lintel": 0.15,
+    "deep": 4,
+    "boards": {
+     "wide": 4.58,
+     "step": 5.02,
+     "first": 14.93,
+     "count": 7,
+     "navy": 1,
+     "thick": 0.1
+    },
+    "columns": [
+     -17.5,
+     -10.5,
+     -3.5,
+     3.5,
+     10.5,
+     17.5
+    ],
+    "column": 0.55,
+    "recess": 3.3,
+    "floor": 0.62
+   },
+   "ground": {
+    "light": 1.9,
+    "lawn": [
+     [
+      -58.5,
+      -36.85
+     ],
+     [
+      58.5,
+      37.2
+     ]
+    ],
+    "turf": "#738a3b",
+    "paving": "#c9c8c2",
+    "teal": "#08855c",
+    "red": "#6b5952",
+    "pale": "#b9b5aa",
+    "corner": "#1f5a50",
+    "mat": "#1f5c49",
+    "mat_light": "#2c7a60",
+    "bench": "#1d5b4b",
+    "main_paving": [
+     [
+      -62,
+      -40.2
+     ],
+     [
+      62,
+      -38.25
+     ]
+    ],
+    "teal_strip": [
+     [
+      -78,
+      37.2
+     ],
+     [
+      60,
+      37.7
+     ]
+    ],
+    "back_pale": [
+     [
+      -78,
+      37.7
+     ],
+     [
+      60,
+      46
+     ]
+    ],
+    "back_red": [
+     [
+      -47,
+      38
+     ],
+     [
+      52,
+      46
+     ]
+    ],
+    "ne_corner": [
+     [
+      60,
+      33.7
+     ],
+     [
+      71,
+      46
+     ]
+    ],
+    "nw_corner": [
+     [
+      55,
+      -46
+     ],
+     [
+      61.5,
+      -39.3
+     ]
+    ],
+    "sw_corner": [
+     [
+      -78.2,
+      -46
+     ],
+     [
+      -60,
+      -38.5
+     ]
+    ],
+    "lines": {
+     "y": [
+      37.95,
+      41
+     ],
+     "wide": 0.14,
+     "x": [
+      [
+       -44,
+       -3.4
+      ],
+      [
+       3.4,
+       44
+      ]
+     ]
+    },
+    "south_turf": [
+     -78.2,
+     -58.5
+    ],
+    "north_turf": [
+     58.5,
+     60
+    ],
+    "mat_x": [
+     3.2,
+     2.2
+    ],
+    "mat_y": [
+     -44.5,
+     -39.3
+    ],
+    "mat_edge": 0.3,
+    "mat_stripe": 0.55,
+    "strip_y": [
+     -39.3,
+     -38.5
+    ],
+    "main_turf": [
+     [
+      -62,
+      -38.25
+     ],
+     [
+      62,
+      -36.85
+     ]
+    ],
+    "main_turf_colour": "#5d8452"
+   },
+   "net": {
+    "y": 38.1,
+    "step": 3.5,
+    "count": 11,
+    "high": 1.6,
+    "foot": 0.8
+   },
+   "boards": {
+    "north": [
+     59.1,
+     -39,
+     33.8
+    ],
+    "south": [
+     -60.5,
+     -39,
+     30
+    ],
+    "high": 0.9,
+    "thick": 0.14,
+    "colour": "#191d1b",
+    "brace_step": 1.6,
+    "pole": {
+     "x": 58.5,
+     "y": 7,
+     "high": 2.5
+    },
+    "drapes": 10,
+    "back": {
+     "y": 37,
+     "x": -51.5,
+     "bays": 10,
+     "supports": 4,
+     "wide": 5.8,
+     "high": 0.9,
+     "thick": 0.08,
+     "colours": [
+      "#1b9c86",
+      "#d02032",
+      "#eceef0",
+      "#a3188c",
+      "#1b9c86",
+      "#eceef0",
+      "#17191d",
+      "#1b9c86",
+      "#d02032",
+      "#1b9c86",
+      "#d02032",
+      "#eceef0",
+      "#17191d",
+      "#a3188c",
+      "#eceef0",
+      "#1b9c86",
+      "#d02032",
+      "#1b9c86"
+     ]
+    }
+   },
+   "corners": {
+    "nw_gate": {
+     "x": 60.4,
+     "y": [
+      -43,
+      -40
+     ],
+     "z": [
+      -0.1,
+      1.4
+     ],
+     "colour": "#8e2438"
+    },
+    "nw_wall": {
+     "x": 64,
+     "y": [
+      -52,
+      -40.2
+     ],
+     "top": 3,
+     "colour": "#5f8296"
+    },
+    "nw_canopy": {
+     "x": [
+      62,
+      66
+     ],
+     "y": [
+      -49.5,
+      -40.5
+     ],
+     "z": [
+      3.35,
+      3.55
+     ],
+     "colour": "#4f86c6"
+    },
+    "nw_huts": [
+     [
+      [
+       72,
+       80
+      ],
+      [
+       -66,
+       -57.5
+      ],
+      4
+     ],
+     [
+      [
+       74,
+       84
+      ],
+      [
+       -56,
+       -49.5
+      ],
+      4.6
+     ],
+     [
+      [
+       76,
+       88
+      ],
+      [
+       -48.5,
+       -42
+      ],
+      5.4
+     ]
+    ],
+    "ne_gate": {
+     "x": 70,
+     "y": [
+      33.9,
+      39.3
+     ],
+     "top": 1.88,
+     "colour": "#456b80"
+    },
+    "ne_wall": {
+     "x": 88,
+     "y": [
+      33,
+      47
+     ],
+     "top": 5.25,
+     "colour": "#4b5152"
+    },
+    "ne_fence": {
+     "line": [
+      [
+       108,
+       84
+      ],
+      [
+       96,
+       62
+      ],
+      [
+       112,
+       56
+      ]
+     ],
+     "post": 3.6,
+     "net": 2.6,
+     "step": 3
+    },
+    "se_hedge": {
+     "line": [
+      [
+       -100,
+       128
+      ],
+      [
+       -100,
+       34
+      ]
+     ],
+     "wide": 1.6,
+     "top": 4.2
+    },
+    "se_lamp": [
+     -100,
+     59,
+     14.2
+    ],
+    "sw_shed": {
+     "x": [
+      -93,
+      -84
+     ],
+     "y": [
+      -67,
+      -56
+     ],
+     "top": 4.2,
+     "colour": "#8d9aa2"
+    }
+   },
+   "around": {
+    "ground": -0.5,
+    "ground_colour": "#8f8f88",
+    "styles": [
+     [
+      "#e9eaec",
+      "blank"
+     ],
+     [
+      "#e4e2de",
+      "windows"
+     ],
+     [
+      "#e8e6e2",
+      "bands"
+     ],
+     [
+      "#7d6a60",
+      "bays"
+     ],
+     [
+      "#d9cbb6",
+      "windows"
+     ],
+     [
+      "#d9b98a",
+      "bands"
+     ],
+     [
+      "#c96f58",
+      "shop"
+     ],
+     [
+      "#a9bfc9",
+      "bands"
+     ],
+     [
+      "#54565c",
+      "bays"
+     ],
+     [
+      "#b5a27f",
+      "slits"
+     ],
+     [
+      "#8a6a48",
+      "windows"
+     ],
+     [
+      "#b9bfc6",
+      "windows"
+     ],
+     [
+      "#c9c9cb",
+      "bays"
+     ],
+     [
+      "#d8c3ae",
+      "bays"
+     ],
+     [
+      "#e6d9a8",
+      "bands"
+     ],
+     [
+      "#5c4038",
+      "blank"
+     ],
+     [
+      "#cfd2d4",
+      "slits"
+     ],
+     [
+      "#c3b4a6",
+      "windows"
+     ]
+    ],
+    "blocks": [
+     [
+      "far_block_w_brown",
+      [
+       [
+        128.5,
+        -175
+       ],
+       [
+        137,
+        -137
+       ],
+       [
+        147.3,
+        -141.4
+       ],
+       [
+        139,
+        -179
+       ]
+      ],
+      43,
+      [
+       3,
+       13,
+       3
+      ]
+     ],
+     [
+      "far_block_w_white",
+      [
+       [
+        103,
+        -140
+       ],
+       [
+        103,
+        -122
+       ],
+       [
+        110.5,
+        -122
+       ]
+      ],
+      26,
+      [
+       16,
+       1
+      ]
+     ],
+     [
+      "far_block_w_white",
+      [
+       [
+        110.5,
+        -140
+       ],
+       [
+        110.5,
+        -122
+       ],
+       [
+        118.5,
+        -121.5
+       ],
+       [
+        132,
+        -122
+       ]
+      ],
+      29.3,
+      [
+       16,
+       16,
+       2
+      ]
+     ],
+     [
+      "far_block_w_orange",
+      [
+       [
+        88.6,
+        -132
+       ],
+       [
+        88.6,
+        -118
+       ],
+       [
+        98,
+        -118
+       ]
+      ],
+      15.6,
+      [
+       6,
+       6
+      ]
+     ],
+     [
+      "far_block_w_orange",
+      [
+       [
+        98,
+        -118
+       ],
+       [
+        108,
+        -118
+       ],
+       [
+        108,
+        -132
+       ]
+      ],
+      18.6,
+      [
+       6,
+       6
+      ]
+     ],
+     [
+      "far_block_nw_tall",
+      [
+       [
+        163.3,
+        -144.8
+       ],
+       [
+        165.1,
+        -132.6
+       ],
+       [
+        172,
+        -131
+       ]
+      ],
+      28.9,
+      [
+       16,
+       7
+      ]
+     ],
+     [
+      "far_block_nw_tall",
+      [
+       [
+        166,
+        -155
+       ],
+       [
+        170,
+        -144
+       ]
+      ],
+      28.2,
+      [
+       8
+      ]
+     ],
+     [
+      "far_block_nw_yellow",
+      [
+       [
+        170,
+        -131.7
+       ],
+       [
+        170,
+        -119
+       ]
+      ],
+      17.7,
+      [
+       14
+      ]
+     ],
+     [
+      "far_block_nw_yellow",
+      [
+       [
+        171,
+        -119
+       ],
+       [
+        171,
+        -110
+       ],
+       [
+        180,
+        -108
+       ]
+      ],
+      23.6,
+      [
+       14,
+       11
+      ]
+     ],
+     [
+      "far_block_nw_station",
+      [
+       [
+        205,
+        -123
+       ],
+       [
+        205,
+        -112
+       ]
+      ],
+      27.5,
+      [
+       2
+      ]
+     ],
+     [
+      "far_block_nw_station",
+      [
+       [
+        206,
+        -112
+       ],
+       [
+        206,
+        -104
+       ]
+      ],
+      25,
+      [
+       4
+      ]
+     ],
+     [
+      "far_block_nw_station",
+      [
+       [
+        205,
+        -104
+       ],
+       [
+        205,
+        -97
+       ],
+       [
+        215,
+        -95
+       ]
+      ],
+      23,
+      [
+       11,
+       11
+      ]
+     ],
+     [
+      "far_apartment_n_beige",
+      [
+       [
+        125,
+        -15.7
+       ],
+       [
+        125,
+        -13
+       ],
+       [
+        126.5,
+        -11
+       ],
+       [
+        131,
+        -1
+       ]
+      ],
+      33.4,
+      [
+       8,
+       13,
+       9
+      ]
+     ],
+     [
+      "far_apartment_e",
+      [
+       [
+        150,
+        73.6
+       ],
+       [
+        150,
+        80.5
+       ],
+       [
+        151,
+        89
+       ],
+       [
+        160,
+        90
+       ]
+      ],
+      18.2,
+      [
+       2,
+       15,
+       15
+      ]
+     ],
+     [
+      "far_apartment_e",
+      [
+       [
+        150,
+        82.4
+       ],
+       [
+        150,
+        86.3
+       ],
+       [
+        155,
+        87
+       ]
+      ],
+      22.1,
+      [
+       10,
+       1
+      ]
+     ],
+     [
+      "far_apartment_e",
+      [
+       [
+        146,
+        66.8
+       ],
+       [
+        146,
+        73.6
+       ],
+       [
+        154,
+        74
+       ]
+      ],
+      14.6,
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "far_apartment_e",
+      [
+       [
+        150,
+        89
+       ],
+       [
+        150,
+        95
+       ]
+      ],
+      16.8,
+      [
+       1
+      ]
+     ],
+     [
+      "far_blocks_nne",
+      [
+       [
+        152,
+        100
+       ],
+       [
+        155,
+        110.3
+       ],
+       [
+        162,
+        112
+       ]
+      ],
+      16.3,
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "far_blocks_nne",
+      [
+       [
+        158,
+        112
+       ],
+       [
+        158,
+        119.5
+       ]
+      ],
+      15.8,
+      [
+       17
+      ]
+     ],
+     [
+      "far_blocks_nne",
+      [
+       [
+        155,
+        117.3
+       ],
+       [
+        155,
+        125
+       ],
+       [
+        160,
+        127
+       ]
+      ],
+      12.9,
+      [
+       11,
+       11
+      ]
+     ],
+     [
+      "far_blocks_nne",
+      [
+       [
+        156,
+        125
+       ],
+       [
+        156,
+        136
+       ]
+      ],
+      13.2,
+      [
+       1
+      ]
+     ],
+     [
+      "far_blocks_nne",
+      [
+       [
+        140,
+        98
+       ],
+       [
+        140,
+        106
+       ]
+      ],
+      10.6,
+      [
+       11
+      ]
+     ],
+     [
+      "far_blocks_nne",
+      [
+       [
+        141,
+        107
+       ],
+       [
+        141,
+        116
+       ]
+      ],
+      9.4,
+      [
+       4
+      ]
+     ],
+     [
+      "far_blocks_nne",
+      [
+       [
+        136,
+        88
+       ],
+       [
+        136,
+        98
+       ]
+      ],
+      10.2,
+      [
+       1
+      ]
+     ],
+     [
+      "far_block_sw_grey",
+      [
+       [
+        -133,
+        -172
+       ],
+       [
+        -128,
+        -167.5
+       ],
+       [
+        -113,
+        -168.5
+       ],
+       [
+        -107,
+        -174
+       ]
+      ],
+      35.6,
+      [
+       2,
+       12,
+       2
+      ]
+     ],
+     [
+      "far_block_sw_white",
+      [
+       [
+        -98,
+        -176
+       ],
+       [
+        -77,
+        -170
+       ],
+       [
+        -73,
+        -184
+       ]
+      ],
+      41,
+      [
+       2,
+       13
+      ]
+     ],
+     [
+      "far_block_w_beige",
+      [
+       [
+        60,
+        -190
+       ],
+       [
+        66,
+        -188.5
+       ],
+       [
+        84,
+        -187
+       ],
+       [
+        86,
+        -206
+       ]
+      ],
+      42,
+      [
+       13,
+       5,
+       13
+      ]
+     ],
+     [
+      "far_blocks_s",
+      [
+       [
+        -151,
+        -165
+       ],
+       [
+        -233.5,
+        -132.2
+       ]
+      ],
+      28.5,
+      [
+       2
+      ]
+     ],
+     [
+      "far_blocks_s",
+      [
+       [
+        -151,
+        -165
+       ],
+       [
+        -145,
+        -171
+       ]
+      ],
+      28.5,
+      [
+       2
+      ]
+     ],
+     [
+      "far_blocks_s",
+      [
+       [
+        -181.1,
+        -152.5
+       ],
+       [
+        -188.4,
+        -149.4
+       ]
+      ],
+      38.1,
+      [
+       0
+      ]
+     ],
+     [
+      "far_blocks_s",
+      [
+       [
+        -390.2,
+        -72.9
+       ],
+       [
+        -390,
+        -56.7
+       ],
+       [
+        -399.4,
+        -57.6
+       ]
+      ],
+      40.9,
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "far_blocks_s",
+      [
+       [
+        -300.2,
+        -2.2
+       ],
+       [
+        -299.8,
+        11.1
+       ]
+      ],
+      24.9,
+      [
+       17
+      ]
+     ],
+     [
+      "far_blocks_s",
+      [
+       [
+        -234.4,
+        22.9
+       ],
+       [
+        -233.7,
+        37.2
+       ]
+      ],
+      18.9,
+      [
+       11
+      ]
+     ],
+     [
+      "far_blocks_s",
+      [
+       [
+        -229.5,
+        40.9
+       ],
+       [
+        -228.8,
+        53.8
+       ]
+      ],
+      22.4,
+      [
+       17
+      ]
+     ],
+     [
+      "far_blocks_s",
+      [
+       [
+        -289.8,
+        -123
+       ],
+       [
+        -290,
+        -112.5
+       ]
+      ],
+      34.6,
+      [
+       11
+      ]
+     ],
+     [
+      "far_blocks_s",
+      [
+       [
+        -304.6,
+        -168.7
+       ],
+       [
+        -305.4,
+        -136
+       ]
+      ],
+      19.5,
+      [
+       1
+      ]
+     ],
+     [
+      "far_blocks_s",
+      [
+       [
+        -330.1,
+        -41.4
+       ],
+       [
+        -330,
+        -33.9
+       ]
+      ],
+      26.4,
+      [
+       11
+      ]
+     ]
+    ],
+    "apartment_nw": {
+     "x": [
+      111,
+      130
+     ],
+     "y": [
+      -65.4,
+      -43.2
+     ],
+     "top": 32.3,
+     "bays": 4,
+     "floors": 11,
+     "pier": 0.95,
+     "hut": [
+      [
+       121.5,
+       128
+      ],
+      [
+       -61.8,
+       -57.7
+      ],
+      39.7
+     ],
+     "wall": "#f1f1f0",
+     "recess": "#6d574b",
+     "parapet": "#e9e9ea",
+     "side_windows": [
+      116.5,
+      121.5
+     ]
+    },
+    "tower_n": {
+     "x": [
+      134.5,
+      140
+     ],
+     "y": [
+      2.7,
+      6.9
+     ],
+     "eaves": 27,
+     "ridge": 28.8,
+     "colour": "#80684c"
+    },
+    "viaduct": {
+     "x": [
+      -260,
+      230
+     ],
+     "front": [
+      [
+       -260,
+       -89
+      ],
+      [
+       -110,
+       -91
+      ],
+      [
+       60,
+       -91
+      ],
+      [
+       120,
+       -87
+      ],
+      [
+       185,
+       -85
+      ],
+      [
+       230,
+       -84
+      ]
+     ],
+     "wide": 13,
+     "beam": [
+      5.6,
+      8.6
+     ],
+     "fence": 9.8,
+     "pier_step": 12.4,
+     "pier": 1.7,
+     "under": -96,
+     "gantries": [
+      -240,
+      -188.5,
+      -149,
+      -99,
+      -50,
+      -10,
+      30,
+      71.5,
+      108.5,
+      144,
+      182
+     ],
+     "gantry_top": 14.6,
+     "colour": "#d5d2ca",
+     "fence_colour": "#a9b0b2"
+    },
+    "athletic": {
+     "line": [
+      [
+       -129,
+       160,
+       6.2
+      ],
+      [
+       -124,
+       155.5,
+       3.8
+      ],
+      [
+       -118,
+       150.5,
+       2
+      ],
+      [
+       -110,
+       144,
+       0.7
+      ],
+      [
+       -100,
+       137
+      ],
+      [
+       -90,
+       131
+      ],
+      [
+       -80,
+       126
+      ],
+      [
+       -70,
+       122
+      ],
+      [
+       -60,
+       119
+      ],
+      [
+       -50,
+       118
+      ],
+      [
+       -36,
+       118
+      ],
+      [
+       -22,
+       119
+      ],
+      [
+       -8,
+       121.5
+      ],
+      [
+       6,
+       125
+      ],
+      [
+       20,
+       130
+      ],
+      [
+       34,
+       136
+      ]
+     ],
+     "soffit": 20.5,
+     "soffit_back": 9,
+     "white": "#eceded",
+     "beige": "#c9bfae",
+     "fin_step": 3.7,
+     "panel": [
+      [
+       -101.2,
+       143.8
+      ],
+      [
+       -95.3,
+       139.8
+      ],
+      [
+       -92,
+       145
+      ]
+     ],
+     "panel_top": 23.2,
+     "wall": "#8d8881",
+     "low": [
+      27.4,
+      29.05
+     ],
+     "port": [
+      30,
+      31.5
+     ],
+     "port_back": 3,
+     "lip": [
+      33.8,
+      34.7
+     ],
+     "dome": [
+      [
+       6.4,
+       37
+      ],
+      [
+       16,
+       39.2
+      ]
+     ]
+    },
+    "trees": {
+     "far_trees_ne": [
+      [
+       95,
+       30,
+       5.9,
+       14.4,
+       0
+      ],
+      [
+       95,
+       38,
+       5.9,
+       15.2,
+       0
+      ],
+      [
+       95,
+       45,
+       5.2,
+       14.9,
+       0
+      ],
+      [
+       96,
+       51.5,
+       4.3,
+       12,
+       1
+      ],
+      [
+       97,
+       22,
+       5.4,
+       14,
+       0
+      ],
+      [
+       97,
+       12,
+       5.9,
+       13.5,
+       0
+      ],
+      [
+       97,
+       0,
+       5.9,
+       13.8,
+       0
+      ],
+      [
+       97,
+       -12,
+       5.9,
+       13,
+       0
+      ],
+      [
+       97,
+       -24,
+       5.4,
+       13.2,
+       0
+      ],
+      [
+       97,
+       -36,
+       5.4,
+       12.5,
+       0
+      ],
+      [
+       104,
+       58,
+       3.9,
+       8,
+       2
+      ],
+      [
+       103,
+       64,
+       3.9,
+       7.3,
+       2
+      ],
+      [
+       104,
+       70,
+       4.1,
+       8.4,
+       2
+      ],
+      [
+       106,
+       76,
+       4.3,
+       9.6,
+       1
+      ],
+      [
+       101,
+       82,
+       5,
+       12.4,
+       2
+      ],
+      [
+       104,
+       88,
+       6.5,
+       16.4,
+       0
+      ],
+      [
+       103,
+       96,
+       7,
+       17.6,
+       0
+      ],
+      [
+       102,
+       106,
+       7,
+       18,
+       0
+      ],
+      [
+       130,
+       61,
+       4.5,
+       12.2,
+       0
+      ],
+      [
+       130,
+       67,
+       4.3,
+       11,
+       0
+      ],
+      [
+       132,
+       72,
+       3.7,
+       12.6,
+       2
+      ],
+      [
+       131,
+       77.5,
+       4.5,
+       15.4,
+       2
+      ]
+     ],
+     "far_trees_se": [
+      [
+       -73,
+       101,
+       4.9,
+       15.6,
+       0
+      ],
+      [
+       -80,
+       103,
+       4.4,
+       13.4,
+       1
+      ],
+      [
+       -96,
+       103,
+       4.4,
+       12,
+       1
+      ]
+     ],
+     "far_trees_s": [
+      [
+       -108,
+       95,
+       7.1,
+       20.4,
+       0
+      ],
+      [
+       -111,
+       86.5,
+       6.6,
+       21.6,
+       1
+      ],
+      [
+       -110,
+       78.5,
+       4.4,
+       17.2,
+       0
+      ],
+      [
+       -110,
+       70,
+       6.6,
+       19.4,
+       1
+      ],
+      [
+       -110,
+       62,
+       5.1,
+       18.2,
+       1
+      ],
+      [
+       -110,
+       54,
+       5.9,
+       16,
+       0
+      ],
+      [
+       -110,
+       47,
+       4.1,
+       13,
+       1
+      ],
+      [
+       -110,
+       41,
+       3.4,
+       14.2,
+       0
+      ],
+      [
+       -110,
+       31,
+       4.1,
+       14.3,
+       1
+      ],
+      [
+       -110,
+       20,
+       4.9,
+       11.6,
+       0
+      ],
+      [
+       -111,
+       9,
+       5.6,
+       11.2,
+       0
+      ],
+      [
+       -111,
+       -1,
+       4.4,
+       10,
+       0
+      ],
+      [
+       -112,
+       -13,
+       4.9,
+       10.2,
+       0
+      ],
+      [
+       -112,
+       -26,
+       4.9,
+       9.6,
+       0
+      ],
+      [
+       -113,
+       -40,
+       5.1,
+       10.4,
+       0
+      ],
+      [
+       -114,
+       -52,
+       4.9,
+       10,
+       0
+      ]
+     ]
+    },
+    "mountains": {
+     "far": 610,
+     "line": [
+      [
+       14,
+       1
+      ],
+      [
+       22,
+       1.25
+      ],
+      [
+       30,
+       1.2
+      ],
+      [
+       38,
+       1.45
+      ],
+      [
+       44,
+       1.55
+      ],
+      [
+       47,
+       1.35
+      ],
+      [
+       51,
+       1.6
+      ],
+      [
+       57,
+       1.75
+      ],
+      [
+       66,
+       2
+      ],
+      [
+       76,
+       1.8
+      ],
+      [
+       88,
+       1.6
+      ],
+      [
+       100,
+       1.35
+      ],
+      [
+       112,
+       1
+      ]
+     ],
+     "from": 13.8,
+     "colour": "#8fa6bd"
+    },
+    "town": {
+     "far": 330,
+     "low": 9,
+     "high": 15
+    },
+    "racks": [
+     [
+      -196,
+      218,
+      12,
+      32.8,
+      36.8
+     ],
+     [
+      -215,
+      271,
+      11,
+      25.8,
+      28.4
+     ]
+    ]
+   }
+  },
+  "stands": {
+   "main": {
+    "end": [
+     60.35,
+     60.7
+    ],
+    "front": [
+     [
+      39.3,
+      -0.25
+     ],
+     [
+      39.3,
+      0.1
+     ],
+     [
+      39.92,
+      0.124
+     ]
+    ],
+    "holes": [
+     {
+      "rows": [
+       1,
+       4
+      ],
+      "u": [
+       -12.99,
+       12.78
+      ],
+      "under": 0
+     },
+     {
+      "rows": [
+       5,
+       6
+      ],
+      "u": [
+       -3.6,
+       3.6
+      ],
+      "under": 1.45
+     },
+     {
+      "rows": [
+       1,
+       4
+      ],
+      "u": [
+       56.13,
+       61
+      ],
+      "under": -0.1
+     }
+    ],
+    "raised": {
+     "spans": [
+      [
+       -56.34,
+       -24.6
+      ],
+      [
+       -13.92,
+       13.71
+      ],
+      [
+       24.6,
+       56.13
+      ]
+     ],
+     "lanes": [
+      [
+       -26,
+       -24.6
+      ],
+      [
+       24.6,
+       26
+      ]
+     ],
+     "back": 55.37
+    },
+    "end_line": {
+     "north": [
+      [
+       43.2,
+       1.9
+      ],
+      [
+       55.1,
+       8
+      ],
+      [
+       57.2,
+       9.73
+      ],
+      [
+       70.35,
+       9.73
+      ]
+     ],
+     "south": [
+      [
+       39.3,
+       0.75
+      ],
+      [
+       43.2,
+       2.1
+      ],
+      [
+       55.1,
+       8
+      ],
+      [
+       57.2,
+       9.73
+      ],
+      [
+       70.35,
+       9.73
+      ]
+     ]
+    },
+    "step_end": {
+     "u": [
+      56.13,
+      60.35
+     ],
+     "s": 43.1,
+     "top": 1.75,
+     "low": [
+      [
+       39.3,
+       0.35
+      ],
+      [
+       43.1,
+       1.75
+      ]
+     ],
+     "thick": 0.2,
+     "door": [
+      57.5,
+      58.5,
+      1.2
+     ]
+    },
+    "south_outer": {
+     "door": [
+      57,
+      58.8,
+      2.1
+     ],
+     "louvre": [
+      61.6,
+      63.8,
+      2.5,
+      3.5
+     ],
+     "box": [
+      59.6,
+      60.6,
+      0.9,
+      1.9
+     ],
+     "pipes": [
+      56.4,
+      64.6
+     ],
+     "kerb": [
+      43.5,
+      55.6,
+      0.45
+     ]
+    }
+   },
+   "main_gates": {
+    "wide": [
+     [
+      -24.45,
+      -14.1
+     ],
+     [
+      14.1,
+      24.45
+     ]
+    ],
+    "wall": 0.15,
+    "cheek": [
+     [
+      53.45,
+      5.4
+     ],
+     [
+      55.37,
+      7.15
+     ]
+    ],
+    "red": 57,
+    "back": 60,
+    "ceiling": 6.3,
+    "pillar": [
+     17.2,
+     57.4,
+     0.65
+    ],
+    "ends": [
+     [
+      -60.35,
+      -56.49
+     ],
+     [
+      56.28,
+      60.35
+     ]
+    ],
+    "plate": {
+     "s": [
+      52,
+      55
+     ],
+     "z": [
+      4.9,
+      6.9
+     ]
+    }
+   },
+   "main_upper": {
+    "end": [
+     60.5,
+     60.9
+    ],
+    "front": [
+     [
+      54.9,
+      9.73
+     ],
+     [
+      54.75,
+      9.77
+     ],
+     [
+      54.75,
+      10.63
+     ],
+     [
+      54.9,
+      10.63
+     ],
+     [
+      54.9,
+      10.45
+     ],
+     [
+      55.05,
+      10.45
+     ],
+     [
+      55.05,
+      10.1
+     ]
+    ],
+    "walk": 10.1,
+    "press": 11.6,
+    "press_middle": 4.8,
+    "mouths": {
+     "at": [
+      12.78,
+      21.52,
+      30.12,
+      38.77,
+      47.22,
+      55.82
+     ],
+     "shift": 0,
+     "half": 0.77,
+     "wall": 0.2,
+     "rows": [
+      23,
+      27
+     ],
+     "landing": 11.65,
+     "face": [
+      60.35,
+      13.77
+     ],
+     "deep": 64,
+     "cheek": [
+      [
+       58.35,
+       12.88
+      ],
+      [
+       60.35,
+       14.41
+      ]
+     ],
+     "pink": [
+      0.4,
+      0.42
+     ],
+     "stage": 11.68,
+     "curb": {
+      "wide": 0.2,
+      "line": [
+       [
+        58.7,
+        12.65
+       ],
+       [
+        61.45,
+        14.6
+       ]
+      ]
+     },
+     "yellow": 0.05,
+     "inner": 1.2,
+     "stage_front": 56.755,
+     "lane": 1.12
+    },
+    "rear": {
+     "s": [
+      70.15,
+      70.45
+     ],
+     "top": 21.83,
+     "pipes": [
+      20.6,
+      21.3
+     ]
+    },
+    "pedestal": {
+     "step": 8.57,
+     "shift": -0.1,
+     "wide": 1.1,
+     "front": 68.7,
+     "top": 21.2,
+     "from": 2,
+     "to": 7
+    },
+    "end_line": [
+     [
+      54.74,
+      9.77
+     ],
+     [
+      54.75,
+      10.75
+     ],
+     [
+      55.1,
+      10.8
+     ],
+     [
+      68.5,
+      20.4
+     ],
+     [
+      70.45,
+      21.83
+     ]
+    ]
+   },
+   "club": {
+    "u": 59.7,
+    "base": 6.3
+   },
+   "back": {
+    "end": [
+     73.5,
+     74
+    ],
+    "front": [
+     44.6,
+     44.8
+    ],
+    "front_z": [
+     1.4,
+     2.53
+    ],
+    "black": 42.1,
+    "beam": {
+     "s": [
+      44,
+      44.6
+     ],
+     "u": [
+      3.2,
+      42.1
+     ],
+     "z": [
+      1.2,
+      1.4
+     ],
+     "centre": 1.3
+    },
+    "holes": [
+     {
+      "rows": [
+       7,
+       19
+      ],
+      "u": [
+       -10.22,
+       10.62
+      ],
+      "under": 9.1
+     }
+    ],
+    "family_rear": 59.4,
+    "kerb": {
+     "s": [
+      59.3,
+      59.5
+     ],
+     "top": 9.14
+    },
+    "walk": 9.1,
+    "foot": {
+     "s": [
+      61.97,
+      62.13
+     ],
+     "top": 9.75
+    },
+    "mouths": {
+     "rows": [
+      20,
+      23
+     ],
+     "outer": [
+      [
+       -72.2,
+       -69.85
+      ],
+      [
+       70.2,
+       72.6
+      ]
+     ],
+     "wall": 0.28,
+     "front": 61.2,
+     "top": [
+      [
+       61.2,
+       9.95
+      ],
+      [
+       65.2,
+       11.65
+      ]
+     ],
+     "beam": [
+      64.95,
+      65.24
+     ],
+     "beam_z": [
+      10.35,
+      11.65
+     ],
+     "deep": 71,
+     "slab": 0.12
+    },
+    "rear": {
+     "floor": 19.75,
+     "s": 82.9,
+     "wall": 83.15,
+     "top": 20.75,
+     "room": [
+      17.65,
+      81.68
+     ]
+    },
+    "end_line": [
+     [
+      43.8,
+      2.3
+     ],
+     [
+      47,
+      3.8
+     ],
+     [
+      52,
+      6.5
+     ],
+     [
+      59.3,
+      10
+     ],
+     [
+      60.5,
+      9.95
+     ],
+     [
+      65.3,
+      12.6
+     ],
+     [
+      83.2,
+      22.5
+     ]
+    ],
+    "end_kerb": [
+     0.25,
+     0.3
+    ]
+   },
+   "back_front": {
+    "ne": [
+     [
+      44.4,
+      44.3,
+      1.9
+     ],
+     [
+      58.8,
+      40.9,
+      0.9
+     ]
+    ],
+    "se": [
+     [
+      -44.4,
+      44.3,
+      1.9
+     ],
+     [
+      -58.9,
+      40.9,
+      0.85
+     ]
+    ],
+    "thick": 0.25,
+    "steps": {
+     "y": [
+      40.9,
+      44.6
+     ],
+     "z": [
+      0.6,
+      2
+     ],
+     "count": 5,
+     "far": 73.5
+    },
+    "ramp": {
+     "x": [
+      49.5,
+      59.4
+     ],
+     "stairs": [
+      55.6,
+      58.4
+     ]
+    },
+    "panel": {
+     "x": [
+      58.8,
+      71.5
+     ],
+     "y": 40.9,
+     "top": 0.85,
+     "roof": [
+      [
+       41.1,
+       1.55
+      ],
+      [
+       43.4,
+       2.35
+      ]
+     ],
+     "x_roof": [
+      59.4,
+      70.5
+     ]
+    }
+   },
+   "north": {
+    "end": {
+     "east": [
+      33.6,
+      33.85
+     ],
+     "west": [
+      -39.55,
+      -39.95
+     ]
+    },
+    "front": [
+     60,
+     60.25
+    ],
+    "front_z": [
+     -0.2,
+     0.8
+    ],
+    "walk": 3.9,
+    "mid": [
+     75,
+     75.2,
+     5.05
+    ],
+    "landing": {
+     "front": 74.35,
+     "side": 0.2,
+     "tread": 0.28
+    },
+    "mouths": {
+     "rows": [
+      14,
+      17
+     ],
+     "wall": 0.25,
+     "face": [
+      77.2,
+      77.5
+     ],
+     "beam_z": [
+      5.36,
+      6.08
+     ],
+     "deep": 84
+    },
+    "rear": 87.99,
+    "end_line": {
+     "east": [
+      [
+       60,
+       2.25
+      ],
+      [
+       68.3,
+       5.3
+      ],
+      [
+       75.8,
+       5.4
+      ],
+      [
+       87.99,
+       5.4
+      ]
+     ],
+     "west": [
+      [
+       60,
+       1.94
+      ],
+      [
+       71.5,
+       5.6
+      ],
+      [
+       75.8,
+       5.6
+      ],
+      [
+       87.99,
+       5.6
+      ]
+     ]
+    }
+   },
+   "south": {
+    "side": {
+     "east": [
+      -37.65,
+      -37.95
+     ],
+     "west": [
+      38.05,
+      38.35
+     ]
+    },
+    "front": [
+     76.2,
+     76.45
+    ],
+    "front_z": [
+     -0.3,
+     -0.05
+    ],
+    "mid": [
+     85.3,
+     85.85,
+     2.83
+    ],
+    "walk": 2.4,
+    "rear": [
+     93.3,
+     93.6,
+     6.76
+    ],
+    "rear_u": [
+     -38.4,
+     42
+    ],
+    "side_line": [
+     [
+      85.3,
+      3.3
+     ],
+     [
+      93.3,
+      6.76
+     ]
+    ],
+    "low_line": [
+     [
+      76.2,
+      0.15
+     ],
+     [
+      85.3,
+      2.95
+     ]
+    ],
+    "yellow": [
+     0.9,
+     0.05
+    ],
+    "base": [
+     0.2,
+     0.15
+    ]
+   },
+   "seams": {
+    "form": 1.8,
+    "lift": 0.9,
+    "hole": 0.6,
+    "floor": 3.2,
+    "band": 2.6,
+    "south": 1.9,
+    "white": 6.93,
+    "old": 3.43,
+    "strip": [
+     0.42,
+     0.92
+    ],
+    "block": [
+     1.43,
+     0.6
+    ]
+   }
+  },
+  "rails": {
+   "colours": {
+    "plate": [
+     "#a9b3ba",
+     1.9
+    ],
+    "post": [
+     "#98a2a8",
+     1.9
+    ],
+    "pipe": [
+     "#a4acaf",
+     1.9
+    ],
+    "white": [
+     "#c9d2d4",
+     1.4
+    ],
+    "back_pipe": [
+     "#8f99a6",
+     1.9
+    ],
+    "back_low": [
+     "#5d6d82",
+     1.9
+    ],
+    "back_navy": [
+     "#3a4478",
+     1.4
+    ],
+    "back_blue": [
+     "#2b4fcf",
+     1.4
+    ],
+    "navy": [
+     "#262b52",
+     1.4
+    ],
+    "magenta": [
+     "#b5215e",
+     1.4
+    ],
+    "pink": [
+     "#e2447f",
+     0.9
+    ],
+    "sky": [
+     "#a9c3da",
+     1.9
+    ],
+    "pale": [
+     "#c4d3e4",
+     1.9
+    ],
+    "black": [
+     "#17181b",
+     1.4
+    ],
+    "panel": [
+     "#c9d0dc",
+     1.4
+    ],
+    "panel_edge": [
+     "#3b3f46",
+     1.4
+    ],
+    "frame": [
+     "#5c6569",
+     0.9
+    ],
+    "glass": [
+     "#b9dcda",
+     0.9
+    ],
+    "board": [
+     "#e6e9ec",
+     1.4
+    ],
+    "exit": [
+     "#0f9a56",
+     0.9
+    ],
+    "block": [
+     "#d6d5d0",
+     1.9
+    ]
+   },
+   "main_front": {
+    "s": 39.6,
+    "top": 1.07,
+    "mid": 0.6,
+    "gap": 0.95,
+    "plate": [
+     0.08,
+     0.025
+    ],
+    "bar": 0.035,
+    "post": [
+     0.07,
+     0.016
+    ],
+    "gate": {
+     "low": 0.22,
+     "slit": 0.03,
+     "latch": [
+      0.1,
+      0.06,
+      0.06
+     ],
+     "half": 0.35,
+     "side": 1.05,
+     "end": 0.37
+    },
+    "cup": {
+     "aside": 0.06,
+     "in": 0.075,
+     "size": 0.085,
+     "high": 0.1
+    },
+    "panel": {
+     "before": 0.03,
+     "top": 0.78,
+     "edge": 0.02
+    }
+   },
+   "main_aisle": {
+    "narrow": 0.85,
+    "high": 1.04,
+    "mid": 0.6,
+    "wide": 0.045,
+    "post": 0.035,
+    "out": 0.25
+   },
+   "bench_end": {
+    "up": 0.48,
+    "wide": 0.045,
+    "gap": 1.05
+   },
+   "main_walk": {
+    "low": {
+     "behind": 0.08,
+     "top": 5.93,
+     "bars": [
+      1.18,
+      0.6
+     ],
+     "gap": 0.95
+    },
+    "high": {
+     "behind": 0.07,
+     "high": 1.1,
+     "bars": [
+      0.55
+     ],
+     "gap": 0.95,
+     "out": 0.15
+    },
+    "gate_top": 5.72,
+    "wide": 0.045,
+    "post": 0.04,
+    "sign": {
+     "wide": 0.5,
+     "high": 0.45,
+     "under": 0.03,
+     "before": 0.045
+    },
+    "stair": {
+     "high": 0.9
+    }
+   },
+   "platinum": {
+    "glass": [
+     [
+      -56.5,
+      -24.6
+     ],
+     [
+      -13.9,
+      13.2
+     ]
+    ],
+    "before": 0.03,
+    "low": 0,
+    "panel": 0.62,
+    "top": 0.84,
+    "wide": 0.05,
+    "post": 0.045,
+    "frame": 0.022,
+    "aisle": {
+     "high": 0.9,
+     "wide": 0.04
+    }
+   },
+   "exciting": {
+    "high": 0.3,
+    "gap": 1.2,
+    "wide": 0.045,
+    "behind": 0.09
+   },
+   "main_upper": {
+    "s": 54.97,
+    "top": 10.9,
+    "gap": 1.1,
+    "plate": [
+     0.055,
+     0.02
+    ],
+    "post": [
+     0.05,
+     0.016
+    ],
+    "cup": {
+     "aside": 0.07,
+     "in": 0.07,
+     "size": 0.09,
+     "high": 0.11
+    },
+    "tall": {
+     "top": 11.22,
+     "wide": 1.07,
+     "size": 0.04
+    },
+    "sign": {
+     "wide": 0.64,
+     "high": 0.14,
+     "z": 10.38
+    },
+    "board": {
+     "x": [
+      [
+       -47.24,
+       -43.09
+      ],
+      [
+       -43.09,
+       -38.89
+      ],
+      [
+       -38.89,
+       -34.65
+      ],
+      [
+       -34.65,
+       -30.32
+      ],
+      [
+       -30.32,
+       -26.19
+      ],
+      [
+       -17.7,
+       -13.5
+      ],
+      [
+       -13.5,
+       -9.2
+      ],
+      [
+       7.1,
+       11.4
+      ]
+     ],
+     "from": 0.05,
+     "to": 0.87,
+     "out": 0.03,
+     "slit": 0.06
+    }
+   },
+   "main_mouth": {
+    "plate": [
+     0.07,
+     0.025
+    ],
+    "post": [
+     0.07,
+     0.016
+    ],
+    "front": {
+     "high": 0.955,
+     "mid": 0.42,
+     "in": 0.135,
+     "aside": 0.105,
+     "near": 0.515,
+     "far": 0.175,
+     "drop": 0.18,
+     "inset": [
+      0.11,
+      0.522
+     ]
+    },
+    "next": {
+     "high": 0.955,
+     "mid": 0.68,
+     "gap": 0.36,
+     "long": 2.6,
+     "in": 0.03,
+     "from": 0
+    },
+    "guard": {
+     "high": 1,
+     "in": 0.06,
+     "gap": 0.11,
+     "bar": 0.014,
+     "open": 0.78
+    },
+    "cheek": {
+     "high": 0.45,
+     "gap": 0.72,
+     "from": 0.3
+    },
+    "over": {
+     "high": 1,
+     "mid": 0.5
+    },
+    "sign": {
+     "wide": 0.42,
+     "high": 0.2,
+     "up": 0.18
+    }
+   },
+   "main_upper_aisle": {
+    "high": 0.85,
+    "long": 0.33,
+    "size": 0.042,
+    "aside": 0.1,
+    "from": 0.12,
+    "mouth": {
+     "aside": 0.08,
+     "back": 0.018,
+     "high": 0.895,
+     "long": 0.252,
+     "drop": 0.189,
+     "size": 0.032,
+     "bend": 0.035
+    }
+   },
+   "main_low_sign": {
+    "wide": 0.4,
+    "high": 0.2
+   },
+   "marks": {
+    "main": {
+     "rows": [
+      2,
+      8,
+      14
+     ],
+     "size": [
+      0.7,
+      0.15
+     ]
+    },
+    "back": {
+     "rows": [
+      3,
+      8,
+      13
+     ],
+     "size": [
+      0.3,
+      0.14
+     ]
+    }
+   },
+   "back_front": {
+    "behind": 0.1,
+    "high": 0.95,
+    "gap": 1.05,
+    "wide": 0.055,
+    "post": 0.045,
+    "apart": 0.27
+   },
+   "back_walk": {
+    "s": 59.4,
+    "top": 9.95,
+    "gap": 1.06,
+    "wide": 0.065,
+    "post": 0.05,
+    "bar": 0.03,
+    "mids": [
+     0.753,
+     0.506
+    ],
+    "centre": 13.4,
+    "bend": 0.12,
+    "sign": {
+     "high": 0.27,
+     "long": 1.02,
+     "at": {
+      "K": -4.54
+     }
+    },
+    "centre_gap": 1.135
+   },
+   "back_mouth": {
+    "up": [
+     0.35,
+     0.68
+    ],
+    "wide": 0.04,
+    "gap": 1
+   },
+   "back_end": {
+    "up": 0.16,
+    "wide": 0.07,
+    "in": 0.25,
+    "rail": {
+     "rows": [
+      1,
+      19
+     ],
+     "high": 0.95,
+     "mid": 0.5,
+     "gap": 1,
+     "wide": 0.045,
+     "in": 0.12
+    }
+   },
+   "north_walk": {
+    "behind": 0.18,
+    "top": 4.38,
+    "wide": 0.05,
+    "post": 0.04,
+    "gap": 1.9
+   },
+   "north_tag": {
+    "size": 0.3,
+    "z": 4.85,
+    "aside": 1.78,
+    "sides": [
+     1,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     -1
+    ]
+   },
+   "south_front": {
+    "s": 76.35,
+    "top": 0.78,
+    "mid": 0.36,
+    "gap": 0.84,
+    "aisle": 0.34,
+    "wide": 0.045,
+    "post": 0.035
+   },
+   "south_end": {
+    "high": 0.75,
+    "mid": 0.4,
+    "gap": 1.8,
+    "wide": 0.045,
+    "in": 0.15
+   },
+   "screen_top": {
+    "y": [
+     -6.44,
+     1.17
+    ],
+    "high": 1.05,
+    "inset": [
+     1.6,
+     4
+    ],
+    "gap": 0.16,
+    "wide": 0.04,
+    "bar": 0.018
+   },
+   "lamps": {
+    "main_low": [
+     [
+      -57.4,
+      -55.3,
+      6.6
+     ],
+     [
+      -21.6,
+      -55.3,
+      6.6
+     ],
+     [
+      -16.9,
+      -55.3,
+      6.6
+     ],
+     [
+      16.9,
+      -55.3,
+      6.6
+     ],
+     [
+      21.6,
+      -55.3,
+      6.6
+     ],
+     [
+      57.4,
+      -55.3,
+      6.6
+     ]
+    ],
+    "main_upper": [
+     [
+      -55.82,
+      -60.32,
+      13.95
+     ],
+     [
+      -47.22,
+      -60.32,
+      13.95
+     ],
+     [
+      -38.77,
+      -60.32,
+      13.95
+     ],
+     [
+      -30.12,
+      -60.32,
+      13.95
+     ],
+     [
+      -21.52,
+      -60.32,
+      13.95
+     ],
+     [
+      -12.78,
+      -60.32,
+      13.95
+     ],
+     [
+      12.78,
+      -60.32,
+      13.95
+     ],
+     [
+      21.52,
+      -60.32,
+      13.95
+     ],
+     [
+      30.12,
+      -60.32,
+      13.95
+     ],
+     [
+      38.77,
+      -60.32,
+      13.95
+     ],
+     [
+      47.22,
+      -60.32,
+      13.95
+     ],
+     [
+      55.82,
+      -60.32,
+      13.95
+     ]
+    ],
+    "face": [
+     0,
+     1
+    ]
+   },
+   "back_cover": {
+    "blocks": [
+     "B上段",
+     "C上段",
+     "D上段",
+     "E上段",
+     "F上段"
+    ],
+    "steps": 3,
+    "deep": 1.98,
+    "gap": 0.02,
+    "top": 21.1,
+    "first": 0.45,
+    "colour": "#6e2f28"
+   },
+   "north_landing": {
+    "wide": 0.07,
+    "corner": 0.25,
+    "drop": 0.3
+   }
+  }
+ }
+}

@@ -1,0 +1,1 @@
+export const KINDS = Object.fromEntries(['aisle', 'wall', 'roofBand', 'roofPlate', 'roofBox', 'roofScreen', 'girder', 'roofTop', 'membrane', 'hood', 'roofSteel', 'tower', 'lamp', 'ribbon', 'soffit', 'gateBand', 'gateSide', 'mouth', 'window', 'frosted', 'land', 'far', 'woods', 'lit', 'desk', 'print', 'pennant', 'boardRear', 'hung'].map((name, i) => [name, 50 + i]))

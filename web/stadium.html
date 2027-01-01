@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b0f16">
+  <title>座席の見え方</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-layout="b">
+  <div id="flight" aria-hidden="true"></div>
+  <script>
+    // 前の版のリンクは、列・席の位置・試合の日時を ? の後に持つ。# の後に移して、このあとの通信やアクセス解析に載らないようにする。
+    {
+      const url = new URL(location), q = url.searchParams, moved = new URLSearchParams([...q].filter(([key]) => key !== 'stadium' && key !== 'block'))
+      if (moved.size) { for (const key of new Set(moved.keys())) q.delete(key); url.hash = moved; history.replaceState(null, '', url) }
+    }
+    // プログラムを読めなかったときと、動かなかったとき。iPhone では、ほかのページへ移り始めただけで、読みかけの物が打ち切られて失敗になる。だから少し待って、まだこのページにいれば知らせる。
+    let left = false
+    function broken(error) {
+      setTimeout(() => {
+        if (left) return
+        delete document.documentElement.dataset.from
+        Object.assign(document.querySelector('#loading'), { hidden: false, className: 'failed', textContent: '表示できませんでした。読み込み直すか、ブラウザを新しくしてから開いてください。' })
+        if (error) console.error(error)
+      }, 2000)
+    }
+    // 読み上げ用。プログラムを動かさない相手に、ずっと読み込み中だと思わせないように、ここで書く。
+    addEventListener('DOMContentLoaded', () => {
+      const loading = document.querySelector('#loading')
+      if (loading) loading.textContent ||= '読み込み中'
+    })
+    addEventListener('pagehide', () => { left = true })
+    // 3Dを読んでいる途中で移って、戻るボタンで帰ってきたら、開き直す。
+    addEventListener('pageshow', e => { left = false; if (e.persisted && !document.body.dataset.scene && !document.body.classList.contains('no3d')) location.reload() })
+    // アクセス解析の部品（/_vercel/）は数えない。広告を止める機能などで読めなくても、席は見られる。
+    addEventListener('error', e => {
+      const file = e.target.localName === 'script' ? e.target.src : document.body?.dataset.ready ? '' : e.filename ?? ''
+      if (file.startsWith(location.origin) && file.endsWith('.js') && !file.startsWith(location.origin + '/_vercel/')) broken()
+    }, true)
+    let flightSkipped
+    const flightLimit = 1800
+    function flightWait() { return Math.max(300, flightLimit - performance.now()) }
+    function canFly() {
+      const line = navigator.connection
+      return !matchMedia('(prefers-reduced-motion: reduce)').matches && !line?.saveData && (!line?.effectiveType || line.effectiveType === '4g')
+    }
+    // トップページか、ほかのスタジアムから来たときは、移動の映像（src/flight.js）で始める。映像の最初の絵だけ、画面が出る前に置いておく。前のページで映像を飛ばしていたら（#direct）、流さない。
+    {
+      const root = document.documentElement, at = url => (url.pathname + url.search).match(/(?:^\/|stadium=)(saitama|todoroki|kashiwa|toyota|sanga|suita|sakura|kobe|hiroshima)\b/)?.[1], from = document.referrer && new URL(document.referrer), direct = location.hash === '#direct'
+      if (direct) history.replaceState(null, '', location.pathname + location.search)
+      const id = !direct && from && from.origin === location.origin && performance.getEntriesByType('navigation')[0]?.type === 'navigate' && canFly() && (at(from) ?? (/^\/(web\/)?(index\.html)?$/.test(from.pathname) && 'top'))
+      const box = document.querySelector('#flight')
+      box.addEventListener('touchstart', event => event.preventDefault(), { passive: false })
+      if (id && id !== at(location)) {
+        root.dataset.from = id
+        const art = name => new URL(`fly/${name}.webp`, new URL(root.dataset.home ?? '.', location.href))
+        const put = (className, name) => box.append(Object.assign(new Image(), { className, decoding: 'sync', fetchPriority: 'high', src: art(name) }))
+        if (id === 'top') { put('japan', 'japan'); box.append(Object.assign(document.createElement('i'), { className: 'pin' })) } else { box.append(Object.assign(document.createElement('i'), { className: 'white' })); put('cloud', 'cloud') }
+        // タッチ端末では、一覧で指を置いてから移るまでが短い。移った先でも、席を組み立てる前に地図を読み始める。
+        const to = at(location)
+        if (to) for (const name of [to, to + '-pitch']) new Image().src = art(name)
+        flightSkipped = new Promise(skipped => {
+          const plain = event => {
+            if (event?.pointerType === 'touch' || !root.dataset.from || root.dataset.from === 'here' || box.querySelector('.layer')) return
+            event?.preventDefault()
+            delete root.dataset.from
+            box.replaceChildren()
+            skipped()
+          }
+          box.addEventListener('touchstart', plain, { once: true })
+          for (const type of ['pointerdown', 'keydown']) addEventListener(type, plain, { once: true })
+          setTimeout(plain, flightWait())
+        })
+      }
+    }
+  </script>
+  <main>
+    <article>
+      <header>
+        <h1><label id="stadiumPick"><span></span><select aria-label="スタジアム"></select></label> <small>非公式</small> <span></span></h1>
+        <nav aria-label="並べ方"><button data-variant="a">眺め</button><button data-variant="b">座席図</button><button data-variant="c">2席</button></nav>
+        <button id="share" aria-haspopup="dialog" aria-controls="shareBox"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7.5 7 12 2.5 16.5 7M5 11.5V20h14v-8.5"/></svg>シェア</button>
+      </header>
+      <div class="mapBox">
+        <button id="mapClose" aria-label="座席図をしまう"></button>
+        <div class="tools">
+          <label id="areaPick">席種<select id="area"></select></label>
+          <div id="sunPick"><label>日ざし<input id="day" type="date" min="2020-01-01" max="2099-12-31" aria-label="日ざしを見る試合の日"><span aria-hidden="true">試合の日</span></label><select id="kickoff" aria-label="試合が始まる時刻" hidden></select><button id="noDay" aria-label="日ざしを消す" hidden></button></div>
+        </div>
+        <p id="sunNote" hidden></p>
+        <div class="map"></div>
+        <p id="areaNote" hidden>範囲は試合で変わります。</p>
+        <button id="mapOpen" aria-label="座席図を開く" aria-expanded="false"></button>
+      </div>
+      <footer>眺めは3Dの再現です。実際とは違うことがあります。</footer>
+    </article>
+    <div class="views"><div id="opening"><img alt="" decoding="sync"><svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48"/><path d="M50 2a48 48 0 0 1 48 48"/></svg></div></div>
+  </main>
+  <dialog id="shareBox" aria-labelledby="shareTitle">
+    <div class="shareHead">
+      <h2 id="shareTitle">この眺めをシェア</h2>
+      <button class="close" aria-label="閉じる" autofocus></button>
+    </div>
+    <div class="shareBody">
+      <div class="preview" role="status"></div>
+      <div class="shareOptions">
+        <p class="place"><span></span><b></b></p>
+        <label>
+          <input type="checkbox" autocomplete="off" aria-labelledby="shareSeat" aria-describedby="shareHint">
+          <span><b id="shareSeat">選んだ席の詳細も共有する</b><small id="shareHint" aria-live="polite"></small></span>
+        </label>
+        <div class="actions">
+          <a class="post" target="_blank" rel="noopener noreferrer">Xで投稿</a>
+          <a class="line" target="_blank" rel="noopener noreferrer">LINEで送る</a>
+          <button class="copy" aria-live="polite">リンクをコピー</button>
+          <a class="save" aria-disabled="true">画像を保存</a>
+          <button class="native" hidden>画像を送る</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <p id="loading" role="status"></p>
+  <p id="said" aria-live="polite"></p>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,418 @@
+/* 赤は「自分の席」だけに使う。座席図の印、席の点、選んだブロック。 */
+/* 席のページは黒い地。眺めの上に置く物は、半透明の面（--glass）にそろえる。白い空の上でも、字が読める濃さにしてある */
+:root{color-scheme:dark;--back:#0b0f16;--panel:#141a24;--glass:#10151ed9;--ink:#f3f6fb;--mute:#b4bfd0;--line:#ffffff24;--fill:#ffffff17;--fill2:#ffffff2b;--pick:#f3f6fb;--onpick:#141a24;--deep:#10294f;--red:#d5152b;--dot:#ff3b4e;--tier1:#a9c8ec;--tier2:#3f74ba;--tier3:#5a6cb4;--tier4:#7b62ad;--sunny:#ffd257;--shady:#9aa9c0;
+  --gap:20px;--bar:88px;--key:84px;--head:69px;--rest:180px;
+  --space:radial-gradient(circle at 62% 46%,#12386f,#071a42 58%,#040f2a);--h:1vh;--japan:min(calc(200*var(--h)),133vw);--japan-x:calc(50vw + var(--japan)*.055);--japan-y:calc(50*var(--h) + var(--japan)*.083);
+  --sign:"DIN Condensed","Bahnschrift SemiCondensed","Bahnschrift","Roboto Condensed",sans-serif-condensed,"Hiragino Sans",sans-serif;--plain:system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic Medium",sans-serif}
+@supports(height:1svh){:root{--h:1svh}}
+@media(max-aspect-ratio:999/1000){:root{--japan:min(225vw,calc(200*var(--h)))}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+/* 広げた座席図の下の端。帯の高さ（--bar）は並べ方で変わるので、:root でなく body で計算する */
+body{--low:calc(var(--bar) + 12px);margin:0;color:var(--ink);background:var(--back);font:14px/1.6 var(--plain);font-feature-settings:"palt";-webkit-text-size-adjust:100%}
+h1,p{margin:0}
+button,select,input{font:inherit;color:inherit;margin:0;padding:0;border:0;background:none;border-radius:0;cursor:pointer;touch-action:manipulation}
+button{-webkit-user-select:none;user-select:none}
+svg{display:block}
+button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+:is(button,select,input,a,canvas,.me):focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+canvas:focus-visible{outline-offset:-3px}
+a{color:inherit;text-underline-offset:3px}
+:is(#loading,#said){position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+#loading.failed{position:fixed;z-index:10;inset:0;display:grid;place-items:center;clip-path:none;width:auto;height:auto;padding:24px;white-space:normal;background:var(--back)}
+body:not([data-ready]) #share,body:not([data-ready]) .mapBox{visibility:hidden}
+
+/* 眺めを画面いっぱいに。下に、席を動かす帯。座席図は、左下に小さく置き、押すと広がる */
+main{position:relative;height:calc(100*var(--h));min-height:300px;overflow:hidden}
+.views{position:absolute;inset:0;display:grid}
+.view{position:relative;min-width:0;min-height:0;background:var(--panel)}
+.view[data-view="1"]{display:none}
+.frame{position:absolute;inset:0 0 var(--bar);container-type:size;overflow:hidden;background:#b9cfe0}
+.bar{position:absolute;z-index:1;inset:auto 0 0;height:var(--bar);display:flex;align-items:center;justify-content:center;gap:16px;padding:0 var(--gap) 0 calc(var(--gap) + 196px)}
+.bar .move{margin:0 auto}
+header{position:absolute;z-index:3;inset:var(--gap) var(--gap) auto;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;pointer-events:none}
+header>*{pointer-events:auto}
+h1,#share,.ahead,.sky,footer,.mapBox{background:var(--glass)}
+/* ぼかしは、眺めを描き直すたびに掛かる。スマホの電池と熱を増やさないように、マウスの端末だけにする */
+@media(hover:hover) and (pointer:fine){:is(h1,#share,.ahead,.sky,.mapBox){-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3)}}
+h1{position:relative;min-width:0;display:grid;grid-template-columns:minmax(0,auto) auto;align-items:baseline;column-gap:10px;padding:9px 18px 10px;border-radius:22px;font-size:17px;line-height:1.35;font-weight:700}
+h1>span:last-child{grid-column:1/-1;font-size:13px;font-weight:500;color:var(--mute)}
+h1 small{font-size:11px;font-weight:500;color:var(--mute);white-space:nowrap}
+/* スタジアムの名前は、押すとほかのスタジアムを選べる。括弧の中の正式の名前は小さくし、入らなければ次の行へ送る */
+#stadiumPick{min-width:0;display:flex;align-items:baseline}
+#stadiumPick>span{min-width:0}
+#stadiumPick i{display:inline-block;font-size:12px;font-style:normal;font-weight:500;color:var(--mute)}
+/* 押せる所は、見出しの全体 */
+#stadiumPick select{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px}
+#stadiumPick:hover{color:#fff}
+/* 押すと選べる物には、同じ下向きの印を付ける */
+:is(#stadiumPick,.seat label,#areaPick):after{content:"";flex:none;align-self:center;width:7px;height:7px;margin:-4px 2px 0 7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);opacity:.65}
+:is(#stadiumPick,.seat label,#areaPick):focus-within{outline:3px solid #ffb300;outline-offset:2px;border-radius:12px}
+nav{display:none;padding:3px;border-radius:25px;background:var(--glass)}
+[data-nav="1"] nav{display:flex}
+nav button{height:44px;padding:0 14px;font-size:13px;font-weight:600;white-space:nowrap;border-radius:22px}
+nav button[aria-pressed=true]{background:var(--pick);color:var(--onpick)}
+#share{position:relative;flex:none;display:flex;align-items:center;gap:6px;height:46px;padding:0 20px 0 17px;font-weight:600;white-space:nowrap;border-radius:23px}
+#share:hover{background:var(--panel)}
+footer{position:absolute;z-index:2;right:var(--gap);bottom:calc(var(--bar) + 10px);padding:2px 10px;border-radius:12px;font-size:11px;line-height:1.7;color:var(--ink)}
+
+/* 座席図。閉じているときは、全体が1つのボタンになる */
+.mapBox{position:absolute;z-index:4;left:var(--gap);bottom:12px;padding:10px;border-radius:20px;box-shadow:0 0 0 1px var(--line)}
+.map{position:relative;container-type:inline-size;margin:0 auto;width:min(160px,calc(128px*var(--ratio)))}
+.map canvas{display:none;position:absolute;inset:0;pointer-events:none}
+/* 縦に長い会場（埼玉）でも、しまった図を押せる幅を残す */
+body:not([data-map]) .mapBox{min-width:92px}
+#mapOpen{position:absolute;inset:0;z-index:3;border-radius:20px}
+#mapOpen:hover{background:var(--fill)}
+/* 印の絵は、各ブロックのページに繰り返さないように、ここに置く */
+#mapOpen:after{content:"";position:absolute;right:9px;top:9px;width:15px;height:15px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3f6fb' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7'/%3E%3C/svg%3E")}
+button:where(#mapClose,#noDay,#shareBox .close){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3f6fb' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 6l12 12M18 6 6 18'/%3E%3C/svg%3E");background-position:center;background-size:20px;background-repeat:no-repeat}
+/* 図が画面に入りきらず、中を送るときも、しまうボタンは残る */
+#mapClose{float:right;position:sticky;top:0;z-index:4;margin:0 0 6px 6px;width:44px;height:44px;border-radius:50%;background-color:#2a313c}
+#mapClose:hover{background-color:#3d444f}
+body:not([data-map]) :is(#mapClose,.tools,#sunNote,#areaNote,.map a.code,#map text){display:none!important}
+body:not([data-map]) .me{pointer-events:none;transform:scale(.8)}
+[data-map] #mapOpen{display:none}
+/* 図は、画面の残りの高さに合わせて縮む。残りは、欄と注の高さを app.js が測って --rest に書く。それでも入らなければ、中を送る */
+[data-map] .mapBox{bottom:var(--low);width:clamp(400px,38vw,560px);max-height:calc(100dvh - var(--low) - 10px);overflow:hidden auto;overscroll-behavior:contain;padding:12px 14px 22px;border-radius:26px;box-shadow:0 0 0 1px var(--line),0 24px 80px #000a}
+[data-map] .map{margin-top:12px;width:min(100%,max(220px,calc((100dvh - var(--rest))*var(--ratio))))}
+@media(prefers-reduced-motion:no-preference){[data-map] .mapBox{animation:open .18s ease-out}}
+@keyframes open{0%{opacity:.4;transform:translateY(14px)}}
+.tools{margin-bottom:-6px}
+.tools>div,.tools>label{margin:0 6px 6px 0;vertical-align:top}
+.tools>div{margin-right:0}
+/* 席種と日ざし。押す所の高さは 44px にそろえる */
+#areaPick,#sunPick label{position:relative;display:inline-flex;align-items:center;gap:8px;height:44px;min-width:0;padding:0 14px;border-radius:22px;background:var(--fill);font-size:13px;color:var(--mute);white-space:nowrap}
+:is(#areaPick,#sunPick label):hover{background:var(--fill2)}
+#areaPick:after{margin-left:-2px;color:var(--ink);pointer-events:none}
+/* 札のどこを押しても選べるように、欄を札いっぱいに広げて、名前の上に重ねる。46px と、下の 54px は、札の左の余白＋名前の幅＋すき間 */
+#areaPick select{-webkit-appearance:none;appearance:none;field-sizing:content;height:44px;min-width:0;max-width:16em;margin:0 -29px 0 -46px;padding:0 29px 0 46px;border-radius:22px;font-size:14px;font-weight:600;color:var(--ink);text-overflow:ellipsis}
+/* 日ざし。日を選ぶと、座席図が日なた（黄）と日かげ（灰）になる */
+#sunPick{display:inline-flex;flex-wrap:wrap;max-width:100%;align-items:center;gap:6px;min-width:0;white-space:nowrap}
+#sunPick :is(input,select){position:relative;height:44px;min-width:0;font-size:14px;font-weight:600;color:var(--ink)}
+#day{box-sizing:content-box;width:8.3em;margin:0 -14px 0 -54px;padding:0 14px 0 54px;border-radius:22px;-webkit-appearance:none;appearance:none;text-align:left}
+#day::-webkit-date-and-time-value{text-align:left}
+#day::-webkit-calendar-picker-indicator{margin-left:2px;opacity:.7}
+/* 選ぶまでは、端末が出す「年/月/日」を隠して、「試合の日」と出す */
+#sunPick span{display:none;position:absolute;left:calc(3em + 23px);font-size:14px;font-weight:600;color:var(--ink);pointer-events:none}
+#sunPick[data-empty] #day{width:6.6em}
+#sunPick[data-empty] #day:not(:focus){color:transparent}
+#sunPick[data-empty] #day:not(:focus)+span{display:block}
+#kickoff{flex:none;padding:0 10px;border-radius:22px;background:var(--fill)}
+#noDay{flex:none;width:44px;height:44px;margin:0 -4px;border-radius:50%;background-size:16px}
+#noDay:hover{background-color:var(--fill)}
+#sunNote,#areaNote{padding:8px 6px 0;font-size:12px;line-height:1.5;color:var(--mute)}
+#sunNote i{display:inline-block;width:10px;height:10px;margin:0 5px 0 10px;border-radius:50%}
+#sunNote i:first-child{margin-left:0}#sunNote span{margin-left:12px}
+.sunny{background:var(--sunny)}.shady{background:var(--shady)}
+/* 座席図ができるまでの中身。AI の収集など、プログラムを動かさない相手が読む（build-site.mjs の plain） */
+.map>:is(p,h2,ul){display:none}
+#map{position:relative;width:100%;height:100%;overflow:visible;-webkit-user-select:none;user-select:none}
+#map polygon{stroke:var(--panel);stroke-width:1.4;stroke-linejoin:round;cursor:pointer}
+.tier1{fill:var(--tier1)}.tier2{fill:var(--tier2)}.tier3{fill:var(--tier3)}.tier4{fill:var(--tier4)}
+/* 地の色を変えると番号が読みにくくなるので、縁で示す */
+#map polygon:hover{stroke:#fff;stroke-width:2.6}
+#map polygon.chosen{fill:var(--red)}
+#map polygon.other{opacity:.22}
+#map #ring{display:none;fill:none;stroke:var(--red);stroke-width:2;stroke-linejoin:round;pointer-events:none}
+.map[data-sun]>canvas,[data-sun] #map #ring{display:block}
+[data-sun] #map polygon,[data-sun] #map polygon.chosen{fill:#fff0}
+[data-sun] #map polygon.other{fill:var(--panel);opacity:.8}
+#map text{font-weight:700;fill:var(--ink);stroke:#141a24;stroke-width:.28em;stroke-linejoin:round;paint-order:stroke;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+a.code{position:absolute;transform:translate(-50%,-50%);font:700 calc(110cqw*var(--text))/1 var(--sign);color:#fff;letter-spacing:.02em;text-decoration:none;white-space:nowrap;pointer-events:none;text-box:trim-both cap alphabetic}
+/* 薄い青と、日ざしの色の上では、番号を濃い字にする */
+a.code.tier1,[data-sun] a.code{color:var(--deep)}
+a.code.chosen{color:#fff}
+:is(a.code,[data-sun] a.code).other{color:var(--mute)}
+[data-sun] a.code.chosen:not(.other){color:var(--deep)}
+.field{fill:#4fae74;stroke:#ffffffb0;stroke-width:1;pointer-events:none}
+.field :is(path,circle,rect+rect),#cone{fill:none}
+#map #cone{fill:var(--red);opacity:.28;pointer-events:none}[data-sun] #map #cone{opacity:.18}   /* 日かげの灰色の上では、番号が読めるように薄くする */
+.me{position:absolute;width:48px;height:48px;margin:-24px 0 0 -24px;cursor:grab;touch-action:none}
+.me:before{content:"";position:absolute;inset:13px;border:4px solid #fff;border-radius:50%;background:var(--red);box-shadow:0 1px 5px #000a}
+.me[data-held]{cursor:grabbing}
+.me[data-held]:before{inset:9px}
+.me[data-me="1"]:before{background:var(--panel)}
+/* 動かすまでの間、印のまわりに輪が3回広がる */
+.me:after{content:"";position:absolute;inset:11px;border:3px solid var(--red);border-radius:50%;opacity:0}
+@media(prefers-reduced-motion:no-preference){body:not([data-moved]) .me[data-active]:after{animation:here 1.5s 1s 3 ease-out}}
+@keyframes here{0%{opacity:.9;transform:none}100%{opacity:0;transform:scale(2.4)}}
+
+/* 眺め */
+canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+.old{position:absolute;inset:0;pointer-events:none}
+/* 3Dができるまで。見本の絵をぼかして出しておき、できたら、ピントが合うように3Dへ替わる。輪は、センターサークル */
+#opening{position:absolute;inset:0 0 auto;height:var(--frame,100%);overflow:hidden;background:#b9cfe0;pointer-events:none;transition:opacity .55s ease-in,visibility .55s}
+.frame #opening{height:100%}
+#opening img{display:block;width:calc(100% + 20px);height:calc(100% + 20px);margin:-10px;object-fit:cover;filter:blur(5px);transition:filter .45s}
+#opening[data-rough] img{filter:blur(18px)}
+[data-scene] #opening{opacity:0;visibility:hidden}
+[data-scene] #opening img{filter:none}
+.ring{position:absolute;left:50%;top:50%;width:92px;height:92px;margin:-46px 0 0 -46px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;animation:turn 1.2s linear infinite}
+.ring circle{stroke-opacity:.4}
+@keyframes turn{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){.ring{animation-duration:4s}}
+/* 双眼鏡の丸い視野。見かけの視界を50度として、横40度の画面に重ねる。 */
+.frame:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(circle at center,transparent 60cqw,#05080f 63cqw)}
+[data-scope] .frame:after{opacity:1}
+/* 見え方。双眼鏡は、丸い切り替えの中の印で分ける */
+.zoom{flex:none;display:flex;align-items:center;padding:3px;white-space:nowrap;border-radius:25px;background:var(--fill)}
+.zoom button{height:44px;min-width:54px;padding:0 14px;font-size:13px;font-weight:600;border-radius:22px}
+.zoom button:hover{background:var(--fill)}
+.zoom button[aria-pressed=true]{background:var(--pick);color:var(--onpick)}
+.zoom span{display:flex;align-items:center;padding:0 2px 0 8px;font-size:0;color:var(--mute)}
+.zoom span svg{width:21px;fill:none;stroke:currentColor;stroke-width:2}
+/* 席の屋根と日ざし。見出しの下の左に出す。「正面に戻す」は同じ高さの真ん中に出し、横が狭い画面では右へ寄せて、重ならないようにする */
+.sky{position:absolute;z-index:2;left:var(--gap);top:calc(var(--gap) + var(--head));max-width:calc(50% - 90px);padding:7px 14px;font-size:13px;line-height:1.5;border-radius:18px;pointer-events:none}
+.sky b{font-weight:600}
+.sky small{margin-left:8px;font-size:11px;font-weight:400}
+.sky>span{display:flex;flex-wrap:wrap}.sky i{margin:0 5px;font-style:normal}
+.ahead{position:absolute;z-index:2;left:50%;top:calc(var(--gap) + var(--head));transform:translateX(-50%);height:44px;padding:0 18px;font-size:13px;font-weight:600;border-radius:22px}
+.ahead:hover{background:var(--panel)}
+
+/* 見回すまでの間、眺めを左右に引けることを、矢印の動きで2回見せる */
+.frame:before{content:"";position:absolute;z-index:1;left:50%;top:34%;width:112px;height:56px;margin:-28px 0 0 -56px;pointer-events:none;opacity:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 112 56' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath id='a' d='M26 10 8 28l18 18M8 28h96M86 10l18 18-18 18' stroke='%23071733' stroke-opacity='.55' stroke-width='13'/%3E%3Cpath d='M26 10 8 28l18 18M8 28h96M86 10l18 18-18 18' stroke='%23fff' stroke-width='7'/%3E%3C/svg%3E") center/contain no-repeat}
+@media(prefers-reduced-motion:no-preference){:root:not([data-from]) [data-scene=full]:not([data-turned]) [data-view="0"] .frame:before{animation:look 1.9s 5.8s 2 ease-in-out}}
+@keyframes look{0%,100%{opacity:0;transform:none}18%,82%{opacity:1}34%{transform:translateX(-34px)}68%{transform:translateX(34px)}}
+
+/* 席を動かす。真ん中の席は、座席図の赤い印と同じ色の点で結ぶ */
+.move{display:flex;align-items:center;min-width:0;max-width:100%;height:var(--key)}
+.move button{flex:0 1 auto;width:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-width:0;height:100%;font-size:12px;font-weight:600;line-height:1;white-space:nowrap;border-radius:16px}
+.move button:hover{background:var(--fill)}
+.move button:active{background:var(--fill2)}
+.move button:disabled{opacity:.3;cursor:default;background:none}
+.move svg{width:24px;height:24px;stroke-width:2.8}
+.seat{position:relative;flex:none;display:flex;align-items:center;height:100%;padding:0 6px;font-weight:600}
+.seat:before{content:"";flex:none;width:10px;height:10px;margin:-8px 0 0 6px;border-radius:50%;background:var(--dot)}
+.seat[data-numbered] label:first-of-type{order:1}
+.seat label{position:relative;display:flex;align-items:baseline;justify-content:center;gap:2px;min-width:44px;height:var(--key);line-height:calc(var(--key) - 8px);padding:0 15px;border-radius:14px;white-space:nowrap}
+/* 選べる印は、名前の下に置く。横に置くと、長い名前がボタンを押しのける */
+.seat label:after{position:absolute;left:50%;bottom:calc(var(--key)*.13 - 1px);margin:0 0 0 -4px}
+.seat label:hover{background:var(--fill)}
+.seat b{font:400 38px/calc(var(--key) - 8px) var(--sign);letter-spacing:.02em}
+.seat label span:not(:empty){display:flex;align-items:baseline;gap:2px;margin-left:.5em}.seat b.code + span{margin:0!important}
+.seat b small{margin:0 .06em;font:600 max(13px,.37em)/1 var(--plain);letter-spacing:0}
+.seat select{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px}
+.view[data-view="1"] .seat:before{background:var(--ink)}
+
+/* 2席くらべ。帯は、それぞれの眺めの上に浮かせる。見え方は2席で同じなので、1つだけ出す */
+[data-layout=c] .views{grid-template-columns:1fr 1fr;gap:3px}
+[data-layout=c] .view[data-view="1"]{display:block}
+[data-layout=c] .view[data-view="1"] .zoom,[data-layout=c] footer{display:none}
+@media(min-width:761px) and (min-aspect-ratio:1/1){
+  [data-layout=c]{--bar:0px;--low:calc(var(--gap) + 150px)}
+  [data-layout=c] .mapBox{left:50%;translate:-50%}
+  body:not([data-map])[data-layout=c] .mapBox{bottom:var(--gap)}
+  [data-layout=c] .bar{height:auto;inset:auto 104px var(--gap) var(--gap);flex-direction:column-reverse;align-items:flex-start;gap:8px;padding:0}
+  [data-layout=c] .view[data-view="1"] .bar{inset-inline:104px var(--gap)}
+  [data-layout=c] .bar>*{margin:0;background:var(--glass);border-radius:25px}
+  [data-layout=c] .view[data-view="1"] .bar{align-items:flex-end}
+  [data-layout=c] .view[data-view="1"] .sky{left:auto;right:var(--gap)}
+}
+/* ノートパソコンの2席。座席図と、席の名前のまわりを詰めて、席を動かすボタンの幅を残す */
+@media(min-width:1280px) and (max-width:1499px) and (min-aspect-ratio:1/1){
+  body:not([data-map])[data-layout=c] .map{width:min(132px,calc(112px*var(--ratio)))}
+  [data-layout=c] .bar{inset-inline-end:86px}[data-layout=c] .view[data-view="1"] .bar{inset-inline-start:86px}
+  [data-layout=c] .seat{padding:0}[data-layout=c] .seat label{padding:0 7px}
+  [data-layout=c] .seat[data-long="1"] b{font-size:31px}[data-layout=c] .seat[data-long="1"] label{padding:0 4px}[data-layout=c] .seat[data-long="2"] b{font-size:20px}[data-layout=c] .seat[data-long="2"] label{padding:0 2px}
+}
+@media(min-width:1500px) and (max-width:1799px){[data-layout=c] .seat[data-long="2"] b{font-size:29px}}
+/* 横が足りない画面では、見え方を帯の上の段に置く */
+@media(max-width:1279px) and (min-width:761px) and (min-aspect-ratio:1/1){
+  body:not([data-layout=c]){--bar:146px}
+  body:not([data-layout=c]) .bar{flex-direction:column-reverse;justify-content:center;gap:4px}
+  body:not([data-layout=c]) .bar .move{margin:0}
+  [data-layout=c]{--low:162px}
+  [data-layout=c][data-layout] .view .bar{inset-inline:10px}
+  body:not([data-map])[data-layout=c] .mapBox{bottom:162px}
+}
+
+/* 横に持ったスマホ。帯を1段にし、座席図は、画面の高さいっぱいに開く */
+@media(max-height:500px) and (min-width:761px) and (min-aspect-ratio:1/1){
+  :root{--gap:10px;--key:56px;--head:52px}body{--low:10px}
+  body:not([data-layout=c]){--bar:60px}
+  body:not([data-layout=c]) .bar{flex-direction:row;justify-content:space-between;gap:2px;padding:0 4px 0 138px}
+  h1{padding:6px 14px 7px;font-size:14px;border-radius:18px}h1>span:last-child{font-size:11px}#stadiumPick i{font-size:11px}
+  .map{width:min(112px,calc(88px*var(--ratio)))}
+  .mapBox{padding:7px;border-radius:16px}
+  [data-map] .mapBox{width:auto;background:#141a24f5}
+  .move button{width:64px;gap:4px;font-size:11px}.move svg{width:20px;height:20px}
+  .seat b{font-size:28px}.seat{padding:0}.seat label,.seat[data-long] label{padding:0 2px}
+  .seat:before{margin-left:2px}
+  .zoom button{min-width:44px;padding:0 5px;font-size:12px}.zoom span{padding-left:4px}
+  body:not([data-layout=c]) .bar:has([data-long="2"]) .zoom span{position:absolute;clip-path:inset(50%)}
+  .sky{font-size:12px;padding:5px 12px}
+  /* 列や番の名前が長い席では、帯が画面の半分の幅まで伸びる。座席図は、2つの帯の上に置く */
+  [data-layout=c]{--low:10px}
+  body:not([data-map])[data-layout=c] .mapBox{bottom:74px}
+  [data-layout=c][data-layout] .view .bar{inset:auto 6px 10px;flex-direction:column}
+}
+
+/* 背の低い窓でも、横が広ければ、ボタンはパソコンの幅のまま */
+@media(max-height:500px) and (min-width:1181px){.move button{width:84px}}
+
+/* その中でも幅の狭いスマホ。座席図を小さくして、席を動かすボタンの幅を残す */
+@media(max-height:500px) and (min-width:761px) and (max-width:843px){
+  body:not([data-map]):not([data-layout=c]) .map{width:min(94px,calc(84px*var(--ratio)))}
+  body:not([data-layout=c]) .bar{padding-left:120px}
+  body:not([data-layout=c]) .zoom span{position:absolute;clip-path:inset(50%)}
+  /* 名前の長い席では、見え方を帯の上に浮かせる */
+  body:not([data-layout=c]) .bar:has([data-long]) .zoom{position:absolute;right:var(--gap);bottom:calc(100% + 8px);background:var(--glass)}
+  body:not([data-layout=c]) .bar:has([data-long]) .move{margin:0 auto}
+  body:not([data-layout=c]):has(.view[data-view="0"] [data-long]) footer{bottom:calc(var(--bar) + 64px)}
+}
+
+/* スマホと、縦長の画面。眺めの下に、見え方と、席を動かす帯。座席図は、眺めの右下に置き、押すと下から出る */
+@media(max-width:760px),(max-aspect-ratio:999/1000){
+  :root{--gap:12px;--head:66px;--key:68px;--bar:calc(126px + env(safe-area-inset-bottom))}
+  body{--low:0px}
+  main{min-height:460px}
+  h1{padding:7px 14px 8px;font-size:15px;border-radius:20px;column-gap:8px}
+  /* 「非公式」は2行目へ移し、長い会場名を省かずに出す */
+  h1{grid-template-columns:auto 1fr}#stadiumPick{grid-column:1/-1}h1>span:last-child{grid-column:1;grid-row:2;font-size:12px}h1 small{grid-row:2}
+  #stadiumPick i{font-size:11px}h1.long #stadiumPick{font-size:.88em}
+  #share{width:46px;padding:0;justify-content:center;gap:0;font-size:0}#share:before{content:"";position:absolute;inset:-12px -12px -12px -10px}   /* 名前を出さない分、押せる所をまわりへ広げる */
+  h1{max-width:calc(100% - 58px)}
+  .bar{flex-direction:column-reverse;justify-content:flex-start;gap:4px;padding:0 0 env(safe-area-inset-bottom)}
+  .bar .move{margin:0;width:100%}.move button{flex:1 1 0;width:auto;font-size:12px}.move svg{width:22px;height:22px}
+  .seat{padding:0}.seat:before{width:8px;height:8px;margin:-8px 0 0 4px}.seat b{font-size:33px}.seat label{padding:0 5px}
+  .zoom button{min-width:50px;padding:0 6px}
+  .sky{max-width:calc(100% - 160px);font-size:12px;padding:6px 12px}
+  .ahead{left:auto;right:var(--gap);transform:none}
+  .frame:before{width:84px;height:42px;margin:-21px 0 0 -42px}
+  .mapBox{left:auto;right:var(--gap);bottom:calc(var(--bar) + 10px);padding:8px;border-radius:18px}
+  .map{width:min(104px,calc(90px*var(--ratio)))}
+  #mapOpen:after{right:7px;top:7px;width:13px;height:13px}
+  footer{left:var(--gap);right:auto;max-width:calc(100% - 156px);font-size:10px;line-height:1.5;padding:3px 9px;text-wrap:balance}
+  [data-map] .mapBox{position:fixed;left:0;right:0;bottom:0;width:100%;padding:12px 12px calc(18px + env(safe-area-inset-bottom));border-radius:26px 26px 0 0;background:#141a24f5}   /* 下の帯の字が透けて、図の番号と混ざらないように、ここだけ濃くする */
+  /* 見本の絵は真四角。縦に長い枠では、幅を合わせて3Dと同じ大きさで出し、上下をなじませる */
+  #opening{background:linear-gradient(#8db9ea,#b9cfe0 30%,#39465c 70%,#1c2433)}
+  #opening img{position:absolute;inset:0 -10px;height:auto;margin:auto 0;aspect-ratio:1;-webkit-mask:linear-gradient(#0000,#000 14%,#000 84%,#0000);mask:linear-gradient(#0000,#000 14%,#000 84%,#0000)}
+  #sunPick :is(input,select){font-size:16px}#sunPick span{font-size:14px}
+  [data-layout=c]{--bar:calc(68px + env(safe-area-inset-bottom))}
+  [data-layout=c] .views{grid-template:1fr 1fr/1fr;gap:0}
+  [data-layout=c] main{min-height:640px}   /* 背の低いスマホでは、少し送る。上の眺めの中で、見出し、札、見え方が重ならない高さ */
+  [data-layout=c] .view[data-view="0"]{--bar:68px}[data-layout=c] .view[data-view="0"] .bar{padding-bottom:0}
+  [data-layout=c] .zoom{position:absolute;bottom:calc(100% + 6px);background:var(--glass)}
+  [data-layout=c] .view[data-view="1"] :is(.sky,.ahead){top:10px}
+}
+/* 横に持ったスマホ。図は右に、画面の高さいっぱい。席種と日ざしは、その左 */
+@media(max-height:500px) and (min-aspect-ratio:1/1){
+  [data-map] .mapBox{display:grid;grid-template-columns:44px 156px auto;align-content:start;gap:6px 8px;padding:12px}   /* 上下は、図の端の席の印（半径 11px）が切れない幅 */
+  [data-map] .tools{display:contents}
+  #mapClose,.tools>div,.tools>label{margin:0}#areaPick{justify-self:start}#areaPick select{max-width:11em}
+  #sunPick,[data-map] :is(#sunNote,#areaNote){grid-column:1/3}
+  [data-map] :is(#sunNote,#areaNote){padding:2px 6px}
+  [data-map] .map{grid-area:1/3/9;margin:0;width:min(100vw - 270px,calc((100dvh - 44px)*var(--ratio)))}
+}
+@media(max-height:500px) and (max-width:760px) and (min-aspect-ratio:1/1){
+  body:not([data-layout=c]) main{min-height:300px}
+  /* 右には、しまった座席図がある */
+  .ahead{left:50%;right:auto;transform:translateX(-50%)}.sky{max-width:calc(50% - 74px)}
+  [data-map] .mapBox{grid-template-columns:44px minmax(0,1fr) auto;max-height:100dvh;border-radius:0}
+  [data-map] .map{width:max(218px,min(100vw - 240px,calc((100dvh - 24px)*var(--ratio))))}   /* これより小さくなる会場は、中を送る */
+}
+@media(max-width:640px) and (max-aspect-ratio:999/1000){header{flex-wrap:wrap}[data-nav="1"] nav{order:3;margin:0 auto}[data-nav="1"][data-layout=c] main{min-height:780px}}   /* 並べ方の段が増える分、上の眺めを高くする */
+@media(max-width:380px){.seat b{font-size:29px}.move button{font-size:11px}#sunPick{gap:4px}#kickoff{padding:0 6px}}
+@media(max-width:350px){.zoom button{min-width:44px;padding:0 3px;font-size:12px}.zoom{padding:2px}.zoom span{padding:0 0 0 3px}.zoom span svg{width:17px}.seat b{font-size:28px}.seat label{padding:0 5px}.seat:before{position:absolute;left:50%;top:7px;margin:0 0 0 -4px}#day{width:6.4em}#day::-webkit-calendar-picker-indicator{display:none}}
+/* 名前の長い席（「W10 10列 10番」「ボックス8の後ろ段 BOX4-1番」）は、字を小さくして、両わきのボタンに重ねない。それでも入らない分だけ、ボタンが細くなる */
+@media(max-width:1279px){.seat[data-long="2"] b{font-size:22px}.seat[data-long="2"] b small{font-size:12px}}
+@media(max-width:1000px) and (min-width:761px){[data-layout=c] .seat label{padding:0 4px}[data-layout=c] .seat b{font-size:30px}[data-layout=c] .seat[data-long="1"] b{font-size:25px}[data-layout=c] .seat[data-long="2"] b{font-size:18px}[data-layout=c] .seat[data-long="2"] b small{font-size:11px}}
+@media(max-width:760px),(max-height:500px){.seat[data-long="1"] b{font-size:26px}.seat[data-long="2"] b{font-size:20px}.seat[data-long] label{padding:0 3px}}
+@media(max-height:500px) and (min-width:761px){body:not([data-layout=c]) .seat[data-long="2"] b{font-size:16px}body:not([data-layout=c]) .seat[data-long="2"] b small{font-size:10px}}
+@media(max-width:380px){.seat[data-long="1"] b{font-size:25px}.seat[data-long="2"] b{font-size:18px}.seat[data-long="2"] b small{font-size:11px}}
+@media(max-width:350px){.seat[data-long="2"] b{font-size:17px}.seat[data-long="2"] b small{font-size:10px}.seat[data-long="2"] label{padding:0 2px}}
+
+/* シェア */
+#shareBox{width:min(620px,100vw - 24px);max-width:none;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;padding:0;border:0;border-radius:26px;color:var(--ink);background:var(--panel);box-shadow:0 0 0 1px var(--line),0 24px 80px #000a}
+/* 後ろの眺めを、薄く残す */
+#shareBox::backdrop{background:#05080f99}
+#shareBox .shareHead{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;padding:10px 10px 6px 22px;background:var(--panel)}
+#shareTitle{margin:0;font-size:17px;line-height:1.4;font-weight:700}
+#shareBox .close{width:44px;height:44px;border-radius:50%;background-color:var(--fill)}
+#shareBox .preview{position:relative;display:grid;place-items:center;margin:4px 16px 0;aspect-ratio:1200/630;overflow:hidden;border-radius:16px;background:var(--fill);color:var(--mute);text-align:center;font-size:13px}
+#shareBox .preview.unavailable{aspect-ratio:auto;padding:16px}
+#shareBox img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#shareBox .shareOptions{padding:12px 16px calc(16px + env(safe-area-inset-bottom));overflow-wrap:anywhere}
+#shareBox .place{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;padding:0 6px;font-size:13px;line-height:1.5;color:var(--mute)}
+#shareBox .place b{color:var(--ink)}
+#shareBox label{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-between;gap:14px;margin:12px 0;padding:12px 14px;border-radius:18px;background:var(--fill);cursor:pointer}
+#shareBox label b{font-weight:600}
+#shareHint{display:block;margin-top:1px;font-size:12px;color:var(--mute)}
+/* 詳細を付けるかの切り替え */
+#shareBox input{-webkit-appearance:none;appearance:none;position:relative;flex:none;width:50px;height:30px;border-radius:15px;background:#7c879a}
+#shareBox input:after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff}
+#shareBox input:checked{background:#23855a}
+#shareBox input:checked:after{left:23px}
+@media(prefers-reduced-motion:no-preference){#shareBox input{transition:background .15s}#shareBox input:after{transition:left .15s}}
+#shareBox .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#shareBox .actions :is(a,button){display:grid;place-items:center;min-height:48px;padding:4px;border-radius:24px;text-align:center;font-weight:600;text-decoration:none;background:var(--fill)}
+#shareBox .actions [target]{background:var(--pick);color:var(--onpick)}
+#shareBox .actions [aria-disabled]{color:var(--mute);cursor:default}
+#shareBox .native{grid-column:1/-1}
+#shareBox :is(.close,.actions button,.actions a[download]):hover{background-color:var(--fill2)}
+#shareBox .actions [target]:hover{background:#fff}
+@media(max-width:760px) and (max-aspect-ratio:999/1000){#shareBox{width:100%;margin:auto 0 0;border-radius:26px 26px 0 0}}
+@media(max-height:540px) and (min-width:600px){
+  #shareBox{width:min(920px,100vw - max(24px,env(safe-area-inset-left)*2,env(safe-area-inset-right)*2))}
+  #shareBox .shareHead{padding-block:4px}
+  #shareBox .shareBody{display:grid;grid-template-columns:minmax(0,1fr) max(284px,43%);align-items:center}
+  #shareBox label{margin:8px 0;padding:8px 14px}
+}
+
+.no3d :is(.zoom,.ahead,.ring,.frame canvas){display:none!important}
+.no3d #opening img{filter:none;transition:none}
+.no3d .frame:before{content:"この端末では、ブロックごとの見本を表示します";z-index:2;left:var(--gap);top:auto;bottom:44px;width:auto;height:auto;margin:0;padding:5px 12px;opacity:1;color:#fff;background:var(--glass);border-radius:14px;font-size:12px}
+@media(max-width:760px),(max-aspect-ratio:999/1000){.no3d .frame:before{bottom:52px;max-width:calc(100% - 156px)}}
+/* 紙では、地の色が省かれて、白い字が消える。画面と同じ色で刷る */
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}
+/* プログラムを切った端末では、座席図の代わりに、その中身を出す */
+@media(scripting:none){
+  #share,#mapClose,.tools,#sunNote,.ring,#mapOpen,#stadiumPick:after,#stadiumPick select{display:none!important}
+  #opening img{filter:none}
+  main{height:auto;overflow:visible}
+  body:not([data-ready]) .mapBox{visibility:visible}
+  header,.views,.mapBox,footer{position:static;width:auto;translate:none}
+  article{display:flex;flex-direction:column}
+  .views{display:block;height:62vh}.view,#opening{height:100%}
+  #opening{position:relative}
+  .map{container-type:normal;aspect-ratio:auto;width:auto;margin:0;padding:12px 14px}
+  .map>:is(p,h2,ul){display:block;margin:0 0 12px;padding:0;list-style:none}
+  .map h2{font-size:15px}
+  .map li{line-height:2.4}
+  body:not([data-map]) #areaNote[hidden]{display:block!important;padding:0 14px}
+}
+
+/* 移動の映像（src/flight.js）。トップページから来たときは、画面の真ん中の日本から始まる。ピッチは、眺めの枠の真ん中に、センターサークルが読み込み中の輪の大きさになるように置く */
+#flight{display:none;position:fixed;inset:0;z-index:9;overflow:hidden;touch-action:none;cursor:pointer}
+/* どこを押しても飛ばせる */
+#flight:after{content:"スキップ";position:absolute;z-index:1;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));padding:5px 14px;color:#fff;background:#071733b3;border-radius:16px;font-size:13px;opacity:var(--skip,1);transition:opacity .18s .45s}
+[data-from] #flight{display:block}
+[data-from]{overflow:hidden}
+/* 下のページは隠しておく。最初の絵が出るまで、ブラウザが前のページの最後の画面を残すので、つなぎ目が見えない */
+[data-from]:not([data-from=here]) :is(main,#loading){visibility:hidden}
+[data-from]:not([data-from=here]) #flight{background:#d6e2ee}
+[data-from=top] #flight{background:var(--space)}
+#flight>*{position:absolute;max-width:none}
+#flight .layer{left:0;top:0;will-change:transform,opacity}
+#flight .white{inset:0;background:#d6e2ee}
+#flight canvas{inset:0}
+#flight .japan{left:var(--japan-x);top:var(--japan-y);width:var(--japan);height:var(--japan);margin:calc(var(--japan)/-2)}
+#flight .pin{left:var(--japan-x);top:var(--japan-y)}
+.pin:after{content:"";position:absolute;inset:-5px;border:3px solid #fff;border-radius:50%;opacity:0;animation:here 2.4s infinite ease-out}
+@keyframes here{0%{opacity:.9;transform:none}70%,100%{opacity:0;transform:scale(3.6)}}
+/* 映像の絵がそろうまでも止まって見えないように、ゆっくり動かしておく。続きは flight.js が、動いた所から始める */
+#flight .japan{animation:near 7s cubic-bezier(.3,.4,.4,1) both}
+#flight .cloud{transform:rotate(130deg);animation:drift 7s linear both}
+#flight .ring{stroke:#5d7c9c}
+@keyframes near{to{transform:scale(1.3)}}
+@keyframes drift{to{scale:.8}}
+.pin{position:absolute;width:20px;height:20px;margin:-10px 0 0 -10px;border:4px solid #fff;border-radius:50%;background:var(--red);box-shadow:0 1px 6px #0009}
+/* 会場の間をつなぐ雲。眺めの枠の真ん中に、画面の長い方の1.6倍で置く（flight.js の VEIL） */
+/* 移った先は1席で開く。2席から出るときも、雲は、移った先と同じ所に置く */
+[data-layout=c] #flight{--bar:88px}
+@media(max-width:1279px){[data-layout=c] #flight{--bar:146px}}
+@media(max-height:500px){[data-layout=c] #flight{--bar:60px}}
+@media(max-width:760px),(max-aspect-ratio:999/1000){[data-layout=c] #flight{--bar:calc(126px + env(safe-area-inset-bottom))}}
+#flight .cloud{--side:160vmax;left:50%;top:calc((max(100*var(--h),300px) - var(--bar))/2);width:var(--side);height:var(--side);margin:calc(var(--side)/-2)}

@@ -1,0 +1,20 @@
+{
+ "hiroshima": false,
+ "hiroshima-pitch": false,
+ "kashiwa": true,
+ "kashiwa-pitch": true,
+ "kobe": true,
+ "kobe-pitch": true,
+ "saitama": false,
+ "saitama-pitch": false,
+ "sakura": false,
+ "sakura-pitch": false,
+ "sanga": false,
+ "sanga-pitch": false,
+ "suita": false,
+ "suita-pitch": false,
+ "todoroki": false,
+ "todoroki-pitch": false,
+ "toyota": true,
+ "toyota-pitch": true
+}

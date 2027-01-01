@@ -1,0 +1,7 @@
+.work/
+node_modules
+.DS_Store
+dist/
+dist-og/
+.vercel
+web/og/

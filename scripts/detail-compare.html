@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>同じ席から見比べる</title>
+<style>
+* { box-sizing: border-box }
+body { margin:0; color:#f6f8fc; background:#10151b; font:15px/1.5 system-ui,sans-serif }
+header,nav,section,footer { display:flex; gap:10px; align-items:center; flex-wrap:wrap }
+header { padding:16px 2vw 12px; justify-content:space-between; border-bottom:1px solid #33404e }
+h1 { margin:0; font-size:18px }
+button,select { border:1px solid #485666; padding:9px 12px; font:inherit; background:#1b2430; color:inherit; border-radius:6px; cursor:pointer; min-height:44px; max-width:100% }
+button[aria-pressed=true] { background:#d7f9e0; color:#143a26; border-color:#d7f9e0; font-weight:bold }
+button:hover,select:hover { border-color:#d7f9e0 }
+:focus-visible { outline:3px solid #ffbc59; outline-offset:2px }
+nav { justify-content:space-between; padding:16px 2vw }
+select { max-width:min(50vw,360px) }
+p { margin:0; color:#c9d2de; font-variant-numeric:tabular-nums }
+main { display:grid; grid-auto-flow:column; grid-auto-columns:1fr; gap:4px }
+figure { margin:0; min-width:0; position:relative }
+figcaption { position:absolute; right:12px; top:12px; padding:4px 12px; border-radius:4px; background:#0a111aea; font-weight:600; pointer-events:none }
+.frame { overflow:auto; max-height:calc(100svh - 170px); min-height:90px }
+img { width:100%; display:block; height:auto; margin:auto }
+.actual img { width:auto; max-width:none }
+main.overlay figure { grid-area:1/1 }
+.overlay figure:last-child { opacity:0.5 }
+.overlay figcaption { display:none }
+footer { padding:14px 2vw; justify-content:space-between }
+@media(max-width:900px) {
+  main { grid-auto-flow:row }
+  nav,header,section { gap:6px }
+  nav,header { padding:10px 3vw }
+  h1 { font-size:16px }
+  select,button { font-size:14px; padding:7px 10px }
+  .frame { max-height:60svh }
+  .actual .frame { max-height:35svh }
+}
+</style>
+<header>
+  <h1>同じ席から見比べる</h1>
+  <section><select id="venue" aria-label="会場"></select><select id="view" aria-label="見る場所"></select></section>
+  <section><button id="prev">前の眺め</button><button id="next">次の眺め</button></section>
+</header>
+<nav>
+  <p id="caption" aria-live="polite"></p>
+  <section aria-label="表示">
+    <button id="both" aria-pressed="true">並べる</button>
+    <button id="before" aria-pressed="false">変更前</button>
+    <button id="after" aria-pressed="false">変更後</button>
+    <button id="overlay" aria-pressed="false">重ねる</button>
+    <button id="actual" aria-pressed="false">原寸</button>
+  </section>
+</nav>
+<main>
+  <figure><div class="frame"><img alt="変更前"></div><figcaption>変更前</figcaption></figure>
+  <figure><div class="frame"><img alt="変更後"></div><figcaption>変更後</figcaption></figure>
+</main>
+<footer><p id="count"></p><p>左右キーで前後の眺めへ移動。原寸では両方の画像が一緒に動きます。</p></footer>
+<script>
+const { labels, names, data } = /*DATA*/
+const byId = id => document.getElementById(id)
+const venue = byId('venue'), view = byId('view'), frames = [...document.querySelectorAll('.frame')], modes = ['both', 'before', 'after', 'overlay']
+const signature = row => row.id + '-' + row.key
+let current, mode = 'both'
+for (const id of new Set(data.map(s => s.id))) venue.add(new Option(names[id], id))
+const move = (x, y) => frames.forEach(f => f.scrollTo(x, y))
+function display(next) {
+  const { scrollLeft, scrollTop } = frames[mode === 'after' ? 1 : 0]
+  document.querySelector('main').classList.toggle('overlay', next === 'overlay')
+  mode = next
+  for (const id of modes) byId(id).setAttribute('aria-pressed', mode === id)
+  frames[0].parentNode.hidden = mode === 'after'
+  frames[1].parentNode.hidden = mode === 'before'
+  move(scrollLeft, scrollTop)
+}
+function show(i) {
+  current = (i + data.length) % data.length
+  const row = data[current], { key, id, seat, look, images, same } = row
+  venue.value = id
+  view.replaceChildren(...data.filter(s => s.id === id).map(s => new Option(labels[s.key], s.key)))
+  view.value = key
+  byId('caption').textContent = [seat.block, seat.row + '列', row.number == null ? '番号なし' : row.number + '番', '画角 ' + row.fov.toFixed(1) + '°', { day: '昼', cloudy: '曇り', night: '夜' }[look.time], '観客 ' + Math.round(look.crowd * 100) + '%'].join('　') + (same ? '　同一画像' : '')
+  byId('count').textContent = (current + 1) + ' / ' + data.length
+  frames.forEach((f, j) => { f.querySelector('img').src = images[j] })
+  move(0, 0)
+  document.title = names[id] + '　' + labels[key] + '｜同じ席から見比べる'
+  history.replaceState(null, '', '#' + signature(row))
+}
+for (const id of modes) byId(id).onclick = () => display(id)
+for (const select of [venue, view]) select.onchange = () => show(data.findIndex(s => s.id === venue.value && s.key === view.value))
+byId('prev').onclick = () => show(current - 1)
+byId('next').onclick = () => show(current + 1)
+byId('actual').onclick = e => {
+  const on = document.body.classList.toggle('actual')
+  e.target.setAttribute('aria-pressed', on)
+  const f = frames[mode === 'after' ? 1 : 0]
+  move((f.scrollWidth - f.clientWidth) / 2, (f.scrollHeight - f.clientHeight) / 2)
+}
+frames.forEach((f, i) => f.onscroll = () => {
+  if (mode === 'both' || mode === 'overlay') frames[1 - i].scrollTo(f.scrollLeft, f.scrollTop)
+})
+document.onkeydown = e => {
+  if (e.target.tagName === 'SELECT' || e.ctrlKey || e.altKey || e.metaKey) return
+  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); show(current + (e.key === 'ArrowRight' ? 1 : -1)) }
+}
+show(Math.max(0, data.findIndex(row => signature(row) === location.hash.slice(1))))
+</script>
+</html>

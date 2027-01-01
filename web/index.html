@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#eef1f5">
+  <title>この席、どう見える？</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon.png">
+  <style>
+    /* 明るい地に、眺めの大きな絵と、絵つきの一覧。絵の上に置く物は、半透明の面にそろえる（席のページと同じ） */
+    :root{--side:clamp(12px,1.6vw,28px);--h:1vh;--hero:clamp(300px,calc(50*var(--h)),620px);--w:clamp(150px,min(14vw,24vh),210px);--ink:#0f172a;--mute:#566074}
+    @supports(height:1svh){:root{--h:1svh}}
+    *{box-sizing:border-box}
+    body{margin:0;color:var(--ink);background:#eef1f5;font:15px/1.5 system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic Medium",sans-serif;-webkit-text-size-adjust:100%}
+    main{position:relative;padding:var(--side) var(--side) calc(48px + env(safe-area-inset-bottom))}
+    /* 背景。最初の絵の上に、同じ絵から始まる動画を重ねる */
+    #hero{position:relative;height:var(--hero);border-radius:26px;overflow:hidden;isolation:isolate;background:#8fa6bd}
+    #hero :is(img,video){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+    #hero:after{content:"";position:absolute;inset:0;background:linear-gradient(75deg,#0b1220c4,#0b1220a0 34%,#0b122000 66%)}
+    h1{position:absolute;left:calc(var(--side) + clamp(20px,2.6vw,36px));top:calc(var(--side) + var(--hero) - clamp(20px,2.6vw,36px));transform:translateY(-100%);margin:0;color:#fff;font-size:clamp(28px,3.8vw,60px);line-height:1.16;font-weight:700;word-break:keep-all;text-shadow:0 1px 14px #071a4299}
+    h1 small{display:block;width:max-content;margin:.5em 0 0 .15em;font-size:clamp(13px,1.1vw,17px);line-height:1.5;font-weight:500;letter-spacing:.02em}
+    /* いま映っている席 */
+    #seat{position:absolute;right:calc(var(--side) + 18px);top:calc(var(--side) + 18px);width:var(--w);padding:calc(var(--w)*.045);border-radius:18px;color:var(--ink);background:#ffffffe0;text-align:center;font-size:calc(var(--w)*.069);line-height:1.4;font-weight:600;white-space:nowrap}
+    @media(hover:hover) and (pointer:fine){#seat{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}}
+    #seat svg{display:block;width:100%;aspect-ratio:1.28;margin-bottom:.4em;overflow:visible}
+    #seat .t1{fill:#79ade0}#seat .t2{fill:#2d5996}#seat .t3{fill:#173561}#seat .t4{fill:#0a1c3a}#seat .field{fill:#5fae6e}#seat .here{fill:#d5152b}
+    #seat polygon{stroke:#fff}
+    /* 背景の動きを止めるボタン */
+    #hero button{position:absolute;z-index:1;right:18px;bottom:18px;width:44px;height:44px;padding:16px;border:0;border-radius:50%;color:#fff;background:#10151ed9;cursor:pointer}
+    #hero svg{display:block;width:100%;height:100%;fill:currentColor}
+    #hero button:not([aria-pressed=true]) .go,#hero button[aria-pressed=true] .stop{display:none}
+    /* 段の高さを auto にすると、iPhone を横にしたあとに、前の幅の高さが残り、名前の下が切れる（WebKit） */
+    nav{display:grid;grid-template-columns:repeat(8,1fr);grid-auto-rows:max-content;gap:10px;margin-top:14px}
+    a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:#0f172a22}
+    a:focus-visible,button:focus-visible{outline:4px solid #ffb300;outline-offset:2px}
+    nav a{display:flex;flex-direction:column;min-height:44px;border-radius:18px;overflow:hidden;background:#fff}
+    nav a:is(.on,:hover){box-shadow:0 0 0 2px var(--ink)}
+    nav a:focus-visible{outline-color:#b26b00}
+    nav img{flex:none;display:block;width:100%;height:auto;aspect-ratio:2;object-fit:cover;background:#cfd8e4}
+    b{padding:9px 12px 11px;font-size:clamp(12.5px,.95vw,15px);line-height:1.3;font-weight:600;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+    /* 括弧の中の正式の名前は、いつも下の行に置く */
+    b small{display:block;font-size:11px;font-weight:400;color:var(--mute);font-feature-settings:"palt"}
+    b small:lang(en){display:inline-block}
+    footer{position:absolute;right:calc(var(--side) - 4px);bottom:env(safe-area-inset-bottom);font-size:11px;color:var(--mute)}
+    footer a{display:flex;align-items:center;min-height:44px;padding:0 10px}
+    footer a:hover{text-decoration:underline}
+    [hidden]{display:none!important}
+    @media(min-aspect-ratio:1/1) and (max-width:1100px){nav{grid-template-columns:repeat(5,1fr)}}
+    @media(min-aspect-ratio:1/1) and (max-width:760px){nav{grid-template-columns:repeat(4,1fr)}}
+    /* 横に持ったスマホ */
+    @media(min-aspect-ratio:1/1) and (max-height:500px){:root{--hero:calc(68*var(--h));--w:clamp(124px,30vh,150px)}#hero{border-radius:20px}#seat{right:calc(var(--side) + 10px);top:calc(var(--side) + 10px);border-radius:14px}#hero button{right:10px;bottom:10px}}
+    /* スマホと、縦長の画面。絵は画面の端まで、一覧は1列 */
+    @media(max-aspect-ratio:999/1000){
+      :root{--hero:clamp(320px,calc(56*var(--h)),520px);--w:clamp(150px,18vh,170px)}
+      main{padding:0 10px calc(52px + env(safe-area-inset-bottom))}
+      #hero{margin:0 -10px;border-radius:0 0 26px 26px}
+      #hero:after{background:linear-gradient(#0b1220c0,#0b1220a8 calc(20px + 32vw),#0b122000 calc(70px + 52vw))}
+      h1{left:20px;top:20px;transform:none;font-size:clamp(28px,9.6vw,64px)}
+      #seat{left:16px;right:auto;top:calc(var(--hero) - 14px);transform:translateY(-100%)}
+      #hero button{right:16px;bottom:14px}
+      nav{grid-template-columns:1fr;gap:6px;margin-top:10px}
+      nav a{flex-direction:row;align-items:center;min-height:72px;padding:6px}
+      nav img{flex:none;width:104px;height:60px;border-radius:13px}
+      b{padding:0 12px;font-size:15px}
+    }
+    @media(max-aspect-ratio:999/1000) and (min-width:600px){nav{grid-template-columns:1fr 1fr}}
+    @media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}
+  </style>
+</head>
+<body>
+  <main>
+    <div id="hero"><picture><source media="(max-aspect-ratio:999/1000)" srcset="./top/hero-tall.webp"><img src="./top/hero-wide.webp" alt="" fetchpriority="high"></picture><button type="button" aria-label="背景の動きを止める" hidden><svg viewBox="0 0 10 10" aria-hidden="true"><path class="stop" d="M1 0h3v10H1zM6 0h3v10H6z"/><path class="go" d="M1 0l9 5-9 5z"/></svg></button></div>
+    <h1>この席、<wbr>どう見える？<small>スタジアム座席の見え方を3Dで（非公式）</small></h1>
+    <div id="seat" aria-hidden="true"><svg></svg><span>&nbsp;</span></div>
+    <nav>
+      <a href="./stadium.html?stadium=saitama"><img src="./top/saitama.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>埼玉<wbr>スタジアム2002</b></a>
+      <a href="./stadium.html?stadium=todoroki"><img src="./top/todoroki.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>Uvanceとどろき<wbr>スタジアム <small lang="en">by Fujitsu</small><small>（等々力陸上競技場）</small></b></a>
+      <a href="./stadium.html?stadium=kashiwa"><img src="./top/kashiwa.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>三協フロンテア<wbr>柏スタジアム<small>（日立柏サッカー場）</small></b></a>
+      <a href="./stadium.html?stadium=toyota"><img src="./top/toyota.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>豊田<wbr>スタジアム</b></a>
+      <a href="./stadium.html?stadium=sanga"><img src="./top/sanga.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>サンガ<wbr>スタジアム <small lang="en">by KYOCERA</small><small>（京都府立<wbr>京都スタジアム）</small></b></a>
+      <a href="./stadium.html?stadium=suita"><img src="./top/suita.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>パナソニック <wbr>スタジアム <wbr>吹田<small>（市立吹田<wbr>サッカースタジアム）</small></b></a>
+      <a href="./stadium.html?stadium=sakura"><img src="./top/sakura.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>YANMAR <wbr>HANASAKA <wbr>STADIUM<small>（長居球技場）</small></b></a>
+      <a href="./stadium.html?stadium=kobe"><img src="./top/kobe.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>ノエビア<wbr>スタジアム<wbr>神戸<small>（御崎公園球技場）</small></b></a>
+      <a href="./stadium.html?stadium=hiroshima"><img src="./top/hiroshima.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>エディオン<wbr>ピースウイング<wbr>広島<small>（広島サッカー<wbr>スタジアム）</small></b></a>
+    </nav>
+    <footer><a href="./credits/">出典</a></footer>
+  </main>
+  <script>
+    // 背景の動画と、いま映っている席の印。動画と hero.json は scripts/hero.mjs が作る。
+    {
+      const $ = name => document.querySelector(name), gates = [...document.querySelectorAll('nav a')], svg = $('#seat svg'), label = $('#seat span'), button = $('#hero button'), hero = $('#hero')
+      const tall = matchMedia('(max-aspect-ratio:999/1000)'), calm = matchMedia('(prefers-reduced-motion:reduce)').matches, line = navigator.connection, frugal = line?.saveData || line?.effectiveType && line.effectiveType !== '4g'
+      let data, shown
+      // 時刻（ミリ秒）の、スタジアムと席と印。
+      const show = t => {
+        const { each, hold, go, fade, stadiums } = data; t += fade / 2
+        const i = Math.floor(t / each) % stadiums.length, k = Math.min(1, Math.max(0, (t % each - fade / 2 - hold) / go)), s = stadiums[i], n = k < .5 ? 0 : 1, at = k * (s.path.length - 1), a = s.path[Math.floor(at)], b = s.path[Math.ceil(at)]
+        if (shown !== i) {
+          const [w, h] = s.size; shown = i; gates.forEach(g => g.classList.toggle('on', g.href.includes(s.id)))
+          svg.setAttribute('viewBox', [-w, -h, 2 * w, 2 * h].join(' '))
+          svg.innerHTML = s.blocks.map(([tier, points]) => `<polygon class="t${tier}" stroke-width="${w * .012}" points="${points}"/>`).join('') + `<rect class="field" x="-52.5" y="-34" width="105" height="68"/><polygon class="here" stroke-width="${w * .012}"/><circle r="${w * .085}" fill="#d5152b" stroke="#fff" stroke-width="${w * .035}"/>`
+        }
+        svg.querySelector('.here').setAttribute('points', s.seats[n].line); label.textContent = s.seats[n].name
+        const dot = svg.querySelector('circle'); dot.setAttribute('cx', a[0] + (b[0] - a[0]) * (at % 1)); dot.setAttribute('cy', a[1] + (b[1] - a[1]) * (at % 1))
+      }
+      const ready = fetch('./top/hero.json').then(r => r.json()).then(found => { data = found; show(0) }).catch(() => { $('#seat').hidden = true })
+      function play() {
+        const video = Object.assign(document.createElement('video'), { muted: true, autoplay: true, loop: true, playsInline: true }), from = () => { video.src = `./top/hero-${tall.matches ? 'tall' : 'wide'}.mp4` }
+        const tick = () => { if (!video.paused) { show(video.currentTime * 1000); requestAnimationFrame(tick) } }
+        // Safari は、ページに置いてある動画だけを自動で再生する。動き出すまでは透明にしておき、動画を出せない端末や、省電力で止められたときは、最初の絵のまま。
+        video.style.opacity = 0; hero.append(video)
+        const mark = () => { button.setAttribute('aria-pressed', video.paused); button.ariaLabel = video.paused ? '背景を動かす' : '背景の動きを止める' }
+        video.onplaying = () => { video.style.opacity = 1; button.hidden = false; mark(); tick() }; video.onpause = mark
+        button.onclick = () => { if (video.paused) video.play(); else video.pause() }
+        tall.addEventListener('change', from); from()
+      }
+      // 画面の絵が出そろってから、移動の映像の絵と、次のページのプログラム（公開版で data-next に入る）を読み、そのあとで動画を読む。スタジアムごとの絵は、指かカーソルが乗ったときに読む。
+      const picture = name => Object.assign(new Image(), { src: `./fly/${name}.webp` }).decode(), far = { toyota: ['tokai', 'mikawa'], hiroshima: ['chugoku', 'aki'], suita: ['kinki', 'kansai'], sakura: ['kinki', 'kansai'], kobe: ['kinki', 'kansai'], sanga: ['kinki', 'kansai'] }   // far は、関東の外のスタジアムの近くの地図（src/flight.js の MAPS）
+      addEventListener('load', async () => {
+        if (frugal) return
+        for (const href of document.documentElement.dataset.next?.split(' ') ?? []) document.head.append(Object.assign(document.createElement('link'), { rel: 'modulepreload', href }))
+        if (calm) return
+        for (const a of gates) a.onpointerenter = () => { const id = a.href.match(/\w+(?=\/?$)/)[0]; for (const name of [id, id + '-pitch', ...far[id] ?? []]) picture(name).catch(() => {}) }
+        await Promise.allSettled([ready, ...['japan', 'honshu', 'bay', 'cloud'].map(picture)])
+        if (data) play()
+      })
+    }
+  </script>
+</body>
+</html>
