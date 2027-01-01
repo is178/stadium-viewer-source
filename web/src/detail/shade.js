@@ -22,6 +22,8 @@ export function albedo(hex, light = 1.9) {
   }, 0)
 }
 
+// 光が何にさえぎられるかは、スタジアムの形で決まるので、次の関数を GLSL で受け取る（web/stadiums/nissan/shade.js が例）。
+// p は場所（ピッチ座標、m）、n は面の向き。右の中身がある物は、書かなければそのまま使う。
 const HOOKS = {
   'float bowl(vec2 p)': null,                  // 客席の最前列から外へ何 m か。ピッチの側は負
   'float sunlit(vec3 p)': 'return 1.;',        // 日が当たるか（0〜1）

@@ -74,9 +74,15 @@
     <h1>この席、<wbr>どう見える？<small>スタジアム座席の見え方を3Dで（非公式）</small></h1>
     <div id="seat" aria-hidden="true"><svg></svg><span>&nbsp;</span></div>
     <nav>
+      <a href="./stadium.html?stadium=nissan"><img src="./top/nissan.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>日産<wbr>スタジアム<small>（横浜国際<wbr>総合競技場）</small></b></a>
+      <a href="./stadium.html?stadium=mitsuzawa"><img src="./top/mitsuzawa.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>ニッパツ<wbr>三ツ沢球技場<small>（三ツ沢公園球技場）</small></b></a>
+      <a href="./stadium.html?stadium=kokuritsu"><img src="./top/kokuritsu.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>MUFG<wbr>スタジアム<small>（国立競技場）</small></b></a>
       <a href="./stadium.html?stadium=saitama"><img src="./top/saitama.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>埼玉<wbr>スタジアム2002</b></a>
       <a href="./stadium.html?stadium=todoroki"><img src="./top/todoroki.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>Uvanceとどろき<wbr>スタジアム <small lang="en">by Fujitsu</small><small>（等々力陸上競技場）</small></b></a>
+      <a href="./stadium.html?stadium=ajinomoto"><img src="./top/ajinomoto.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>味の素<wbr>スタジアム<small>（東京スタジアム）</small></b></a>
       <a href="./stadium.html?stadium=kashiwa"><img src="./top/kashiwa.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>三協フロンテア<wbr>柏スタジアム<small>（日立柏サッカー場）</small></b></a>
+      <a href="./stadium.html?stadium=fukuari"><img src="./top/fukuari.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>フクダ電子<wbr>アリーナ<small>（千葉市<wbr>蘇我球技場）</small></b></a>
+      <a href="./stadium.html?stadium=kashima"><img src="./top/kashima.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>メルカリ<wbr>スタジアム<small>（カシマ）</small></b></a>
       <a href="./stadium.html?stadium=toyota"><img src="./top/toyota.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>豊田<wbr>スタジアム</b></a>
       <a href="./stadium.html?stadium=sanga"><img src="./top/sanga.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>サンガ<wbr>スタジアム <small lang="en">by KYOCERA</small><small>（京都府立<wbr>京都スタジアム）</small></b></a>
       <a href="./stadium.html?stadium=suita"><img src="./top/suita.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>パナソニック <wbr>スタジアム <wbr>吹田<small>（市立吹田<wbr>サッカースタジアム）</small></b></a>
@@ -116,7 +122,7 @@
         tall.addEventListener('change', from); from()
       }
       // 画面の絵が出そろってから、移動の映像の絵と、次のページのプログラム（公開版で data-next に入る）を読み、そのあとで動画を読む。スタジアムごとの絵は、指かカーソルが乗ったときに読む。
-      const picture = name => Object.assign(new Image(), { src: `./fly/${name}.webp` }).decode(), far = { toyota: ['tokai', 'mikawa'], hiroshima: ['chugoku', 'aki'], suita: ['kinki', 'kansai'], sakura: ['kinki', 'kansai'], kobe: ['kinki', 'kansai'], sanga: ['kinki', 'kansai'] }   // far は、関東の外のスタジアムの近くの地図（src/flight.js の MAPS）
+      const picture = name => Object.assign(new Image(), { src: `./fly/${name}.webp` }).decode(), far = { kashima: ['kashimanada'], toyota: ['tokai', 'mikawa'], hiroshima: ['chugoku', 'aki'], suita: ['kinki', 'kansai'], sakura: ['kinki', 'kansai'], kobe: ['kinki', 'kansai'], sanga: ['kinki', 'kansai'] }   // far は、関東の外のスタジアムの近くの地図（src/flight.js の MAPS）
       addEventListener('load', async () => {
         if (frugal) return
         for (const href of document.documentElement.dataset.next?.split(' ') ?? []) document.head.append(Object.assign(document.createElement('link'), { rel: 'modulepreload', href }))

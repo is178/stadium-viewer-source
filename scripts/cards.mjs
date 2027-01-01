@@ -10,6 +10,8 @@ import { serve } from './serve.mjs'
 // 公開先へ1回に送れる量には上限があり（scripts/build-site.mjs の LIMIT）、ブロックの数だけある、この2種類の絵がいちばん場所をとる。ブラウザからは劣化なしで受け取り、sharp で書き出す。同じ質なら、ブラウザの書き出しより小さい。
 // 書き出し方を変えると、7枚に1枚（2種類が交互に来るので、奇数にする）を劣化なしの元絵と比べ、基準（quality.mjs の standard）より質が落ちていれば、落ちて終わる。2026-12-26 に JPEG 7通り、WebP 17通りを試し、これより小さくて質の落ちない書き出し方は無かった。
 const STILL = { size: 480, write: image => image.webp({ quality: 55, effort: 6 }) }
+// シェアの絵は 1200×630 で描き、この幅に縮める。WebP なら同じ質で3割以上小さいが、LINE のカードに出るかを確かめていないので、JPEG にする。
+// mozjpeg の trellis は使わない。大きさは2割減るが、国立の上の階から見たトラックの白線のような、細い線が薄くなる。
 const SHARE = { width: 720, write: image => image.jpeg({ quality: 55, progressive: true, optimiseScans: true }) }
 // トップページの一覧の絵。最初に開く席の見本を、上下を切って縮める。スマホでは 104×60、PCでは横 200〜270 の大きさで出る。git に入れる。
 const GATE = { size: [400, 230], write: image => image.webp({ quality: 62, effort: 6 }) }

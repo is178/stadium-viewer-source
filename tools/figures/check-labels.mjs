@@ -27,7 +27,7 @@ function checkPlate(g, sides, label) {
   assert.deepEqual(seen, new Set(sides), label)
 }
 
-for (const [id, expected] of Object.entries({ sanga: 21065, suita: 38053 })) {
+for (const [id, expected] of Object.entries({ sanga: 21065, suita: 38053, kashima: 3414 })) {
   const from = part => import(`../../web/stadiums/${id}/${part}.js`)
   const { crowd } = await from('crowd'), { benches } = await from('rows')
   const geo = await from('geometry'), { default: venue } = await from('index')
@@ -41,13 +41,16 @@ for (const [id, expected] of Object.entries({ sanga: 21065, suita: 38053 })) {
     if (!block || !set.open[0].attributes.sticker) continue
     if (!tested.has(model)) {
       const label = `${id} 椅子${model}`
-      for (const g of set.open) checkPlate(g, [-1], label + ' 着座')
-      for (const g of set.folded) checkPlate(g, [-1, 1], label + ' 空席')
+      for (const g of set.open) checkPlate(g, id === 'kashima' ? [1] : [-1], label + ' 着座')
+      for (const g of set.folded) checkPlate(g, id === 'kashima' ? [1] : [-1, 1], label + ' 空席')
       tested.add(model)
     }
     const x = p[0] + f[0] * chair.eye, y = p[1] + f[1] * chair.eye
+    // 鹿島では角の席も含め、その列でこの椅子に最も近い座席図の点を選ぶ。
     const distance = point => Math.hypot(point.x - x, point.y - y)
-    const t = geo.placeOf(block, middle(place))
+    const t = id === 'kashima'
+      ? geo.blockOf(block.code).lines.get(row).map(c => ({ ...geo.chairSpot(block, row, c), t: c.t })).reduce((a, b) => distance(a) < distance(b) ? a : b).t
+      : geo.placeOf(block, middle(place))
     const seat = { block: block.code, row, t }
     assert(distance(venue.eye(seat)) < .11, JSON.stringify(seat))
     assert(number >= 1 && number <= 999 && Number.isInteger(number), JSON.stringify(seat))

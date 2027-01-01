@@ -1,6 +1,7 @@
 // 作り込んだ3Dの、動かない形を貯める道具。座標はピッチ座標（m）。
 import * as THREE from '../../vendor/three.used.min.js'
 
+// 面の種類のうち、どのスタジアムでも使う物。描き方と、面ごとに持つ2つの数（uv）の意味は surface.js にある。スタジアムだけの種類は、ぶつからないように 50 から番号を付ける（日産だけは、先に作ったので 50 より小さい番号も使っている。ここに足すときは、日産の paint.js に無い番号にする）。
 export const KIND = { plain: 0, concrete: 1, seat: 2, steel: 5, board: 7, glass: 8, boardBack: 12, bench: 13, step: 14, cloth: 16, sign: 17, stand: 22, loop: 23, glow: 34, prop: 37, mat: 43, flag: 44 }
 
 // 面を貯める。info は [種類, 横, 縦]。line に並びを入れておくと、面ごとに lineNow（座席の列の通し番号）も持つ。

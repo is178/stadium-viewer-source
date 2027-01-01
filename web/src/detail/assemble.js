@@ -15,7 +15,7 @@ export const linear = hex => [16, 8, 0].map(k => ((hex >> k & 255) / 255) ** 2.2
 
 export async function assemble(renderer, stadium) {
   const figures = loadFigures(renderer)
-  const balance={"saitama":[21,24,-1,0,7,12,35],"todoroki":[21,19,-9,-3,3,-5,17],"kashiwa":[3,2,-7,-3,0,3,13],"toyota":[18,0,-14,-10,-6,1,12],"sanga":[6,-12,-3,1,-8,-2,20],"suita":[12,13,-8,1,-2,5,17],"sakura":[24,11,-13,-23,-2,37,14],"kobe":[16,1,3,-5,-3,12,23],"hiroshima":[-3,12,-4,11,-6,-1,10]}[renderer.venue]||[6,6,-3,0,0,2,14]
+  const balance={"nissan":[10,-3,1,-11,1,6,26],"mitsuzawa":[-1,1,-2,-3,0,-3,10],"kokuritsu":[44,50,7,13,7,38,49],"saitama":[21,24,-1,0,7,12,35],"todoroki":[21,19,-9,-3,3,-5,17],"ajinomoto":[19,9,3,4,0,13,12],"kashiwa":[3,2,-7,-3,0,3,13],"kashima":[11,6,-4,0,8,26,13],"toyota":[18,0,-14,-10,-6,1,12],"sanga":[6,-12,-3,1,-8,-2,20],"suita":[12,13,-8,1,-2,5,17],"sakura":[24,11,-13,-23,-2,37,14],"kobe":[16,1,3,-5,-3,12,23],"hiroshima":[-3,12,-4,11,-6,-1,10]}[renderer.venue]||[6,6,-3,0,0,2,14]
   const { kit, head, solids, floors, flags, glass, screens, layers = [] } = stadium
   const shading = createShading(stadium.shade), { uniforms } = shading, group = new THREE.Group()
   const add = (mesh, order = 0) => { mesh.frustumCulled = false; mesh.renderOrder = order; group.add(mesh); return mesh }
@@ -59,9 +59,16 @@ export async function assemble(renderer, stadium) {
     uniforms.uDeck.value.set(base+(mist?2:0),top,field*(night?.4:1),edge)
     uniforms.uBalance.value.set(atmos+(night?29:0),seat-(night?2:0),people*(night?.84:1),time==='evening'?1:0)
     const venue=renderer.venue, dark=time==='night'||time==='dusk', over=time==='cloudy',day=time==='day'
-    const roofFill=({saitama:1.085,todoroki:1.067,suita:1.068,hiroshima:1.028,toyota:.978,kobe:.952,sanga:.975})[venue]??1
+    const roofFill=({kokuritsu:1.19,saitama:1.085,todoroki:1.067,suita:1.068,hiroshima:1.028,toyota:.978,kobe:.952,sanga:.975})[venue]??1
     uniforms.uSky.value.multiplyScalar(roofFill)
     uniforms.uBounce.value.multiplyScalar(.94+1.38*(roofFill-1))
+    if(time==='evening'&&venue==='kokuritsu'){
+     uniforms.uCloud.value.set(.28,.29,.31,.23)
+     uniforms.uTop.value.set(.028,.111,.274)
+     uniforms.uFade.value.set(5.6,4.5,4.1,.15)
+     uniforms.uLow.value.set(.54,.438,.178)
+     uniforms.uGlow.value.set(.564,.345,.068)
+    }
     if(time==='evening'&&venue==='suita'){
      uniforms.uTop.value.set(.030,.089,.221)
      uniforms.uFade.value.set(3.21,3.2,3.5,.29)
@@ -72,7 +79,7 @@ export async function assemble(renderer, stadium) {
       uniforms.uTop.value.set(.058,.165,.366)
       uniforms.uLow.value.set(.462,.501,.568)
     }
-    const urban=venue==='saitama'||venue==='todoroki'
+    const urban=venue==='kokuritsu'||venue==='saitama'||venue==='todoroki'
     if(urban&&day){
       uniforms.uFade.value.set(4.86,5.14,3.1,.072)
       uniforms.uLow.value.multiplyScalar(1.17)
@@ -82,8 +89,8 @@ export async function assemble(renderer, stadium) {
       uniforms.uLow.value.multiplyScalar(1.81)
     }
     if(over&&venue==='sanga')uniforms.uCloud.value.multiplyScalar(.93)
-    if(day)uniforms.uSunCol.value.multiplyScalar(({suita:1.142,hiroshima:1.023,kobe:.965})[venue]??1)
-    if(dark)uniforms.uFlood.value*=({saitama:1.048,todoroki:1.045,suita:1.037})[venue]??1
+    if(day)uniforms.uSunCol.value.multiplyScalar(({kokuritsu:1.145,suita:1.142,hiroshima:1.023,kobe:.965})[venue]??1)
+    if(dark)uniforms.uFlood.value*=({kokuritsu:1.072,saitama:1.048,todoroki:1.045,suita:1.037})[venue]??1
     uniforms.uExpose.value = look.expose ?? 1
     uniforms.uStands.value = look.stands ?? 1   // 客席に届く照明の量。試合によって違う
     const open = full > 0.02
@@ -105,9 +112,18 @@ export async function assemble(renderer, stadium) {
     }
     if(venue==='hiroshima' && day)uniforms.uDeck.value.y-=9
     if(night&&venue==='todoroki')uniforms.uDeck.value.w-=10
+    if(night&&venue==='nissan')uniforms.uDeck.value.w-=11
+    if(venue==='nissan'&&day)extra.uStripe.value*=1.14
     if(venue==='sanga')extra.uStripe.value*=.734
+    if(venue==='kokuritsu'){
+     const d=uniforms.uDeck.value
+     if(over){d.z+=15.;extra.uStripe.value*=.91}
+     else if(day){d.z-=13.;extra.uStripe.value*=1.16}
+     else if(time==='evening'){d.z-=33.;d.w-=11.}
+     else if(time==='night')extra.uStripe.value*=.95
+    }
     extra.uCheck.value = look.check ?? 0
-    extra.uSkyGain.value = (look.sky ?? 1)*(day?urban?1.27:({hiroshima:.95,sanga:.91,kobe:.91,suita:.96})[venue]??1.035:over?({hiroshima:1.51,suita:1.39,sanga:.96})[venue]??1.05:time==="evening"?({suita:.93,kobe:.8})[venue]??.982:time==="dusk"&&venue==="suita"?1.162:1.)   // 空だけの明るさ（写真と比べるときに使う）
+    extra.uSkyGain.value = (look.sky ?? 1)*(day?urban?1.27:({nissan:.93,mitsuzawa:.89,hiroshima:.95,sanga:.91,kobe:.91,kashima:.79,suita:.96})[venue]??1.035:over?({hiroshima:1.51,kashima:1.68,suita:1.39,sanga:.96})[venue]??1.05:time==="evening"?({kokuritsu:.432,suita:.93,kobe:.8})[venue]??.982:time==="dusk"&&venue==="suita"?1.162:1.)   // 空だけの明るさ（写真と比べるときに使う）
     extra.uAway.value.fromArray(linear(look.away ?? kit.away))
     extra.uVideo.value.set(...linear(look.home ?? kit.home), open ? 1 : 0)
     stadium.look?.(look)

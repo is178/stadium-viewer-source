@@ -18,15 +18,21 @@
 
 ## 国土地理院「地理院タイル」
 
-国土地理院がウェブで公開している、地図と空中写真です。空中写真から、ピッチの向きと位置を読み取りました。一部の会場では、スタンド、屋根、まわりの物の位置も読み取りました。空中写真や地図そのものは載せていません。吹田は、空中写真ではなく、標準地図から読み取りました。広島は、工事中の空中写真を使いました。
+国土地理院がウェブで公開している、地図と空中写真です。空中写真から、ピッチの向きと位置を読み取りました。一部の会場では、スタンド、屋根、まわりの物の位置も読み取りました。空中写真や地図そのものは載せていません。味の素では、標高タイルから高さも読み取りました。吹田は、空中写真ではなく、標準地図から読み取りました。広島は、工事中の空中写真を使いました。
 
 <https://maps.gsi.go.jp/development/ichiran.html>（利用規約 <https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html>）
 
 次の会場で使いました。
 
+- 日産スタジアム（横浜国際総合競技場）
+- ニッパツ三ツ沢球技場（三ツ沢公園球技場）
+- MUFGスタジアム（国立競技場）
 - 埼玉スタジアム2002
 - Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）
+- 味の素スタジアム（東京スタジアム）
 - 三協フロンテア柏スタジアム（日立柏サッカー場）
+- フクダ電子アリーナ（千葉市蘇我球技場）
+- メルカリスタジアム（カシマ）
 - 豊田スタジアム
 - サンガスタジアム by KYOCERA（京都府立京都スタジアム）
 - パナソニック スタジアム 吹田（市立吹田サッカースタジアム）
@@ -42,10 +48,49 @@ Wikimedia Commons は、写真などを、使ってよい条件と一緒に公�
 
 写真ごとに、題名（写真のページへのリンク）、撮影者、許諾（使ってよい条件）の順に書いています。
 
+### MUFGスタジアム（国立競技場）
+
+- [Japan-National-Stadium-field-area-tour 030.jpg](https://commons.wikimedia.org/wiki/File:Japan-National-Stadium-field-area-tour_030.jpg) RuinDig/Yuki Uchida、CC BY 4.0（<https://creativecommons.org/licenses/by/4.0/>）
+- [Japan-National-Stadium-field-area-tour 338.jpg](https://commons.wikimedia.org/wiki/File:Japan-National-Stadium-field-area-tour_338.jpg) RuinDig/Yuki Uchida、CC BY 4.0（<https://creativecommons.org/licenses/by/4.0/>）
+- [Japan-National-Stadium-vip-area-tour 0129.jpg](https://commons.wikimedia.org/wiki/File:Japan-National-Stadium-vip-area-tour_0129.jpg) RuinDig/Yuki Uchida、CC BY 4.0（<https://creativecommons.org/licenses/by/4.0/>）
+- [Open roof of Japan National Stadium.jpg](https://commons.wikimedia.org/wiki/File:Open_roof_of_Japan_National_Stadium.jpg) Indiana jo、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+
+### 味の素スタジアム（東京スタジアム）
+
+- [Ajinomoto Stadium 2018-11.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium_2018-11.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajinomoto Stadium 2018-12.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium_2018-12.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajinomoto Stadium 2018-13.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium_2018-13.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajinomoto Stadium 2018-7.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium_2018-7.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajinomoto Stadium Panorama 2.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium_Panorama_2.jpg) Spitfireap、CC BY 3.0（<https://creativecommons.org/licenses/by/3.0/>）
+- [Ajinomoto Stadium Panorama.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium_Panorama.jpg) Spitfireap、CC BY 3.0（<https://creativecommons.org/licenses/by/3.0/>）
+- [Ajinomoto Stadium1.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium1.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajinomoto Stadium1a.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium1a.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajinomoto Stadium1b.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium1b.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajinomoto Stadium1c.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium1c.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajinomoto Stadium1d.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium1d.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajinomoto Stadium2.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium2.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajinomoto Stadium2a.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium2a.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajinomoto Stadium2b.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium2b.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajinomoto Stadium2c.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium2c.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajisuta-track1.jpg](https://commons.wikimedia.org/wiki/File:Ajisuta-track1.jpg) 大谷 実、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+- [Ajisuta-track2.jpg](https://commons.wikimedia.org/wiki/File:Ajisuta-track2.jpg) 大谷 実、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+
 ### 三協フロンテア柏スタジアム（日立柏サッカー場）
 
 - [柏レイソルスタジアム大型ビジョン2025.jpg](https://commons.wikimedia.org/wiki/File:%E6%9F%8F%E3%83%AC%E3%82%A4%E3%82%BD%E3%83%AB%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0%E5%A4%A7%E5%9E%8B%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B32025.jpg) ももとみかんの缶詰、CC0（<http://creativecommons.org/publicdomain/zero/1.0/deed.en>）
 - [柏レイソル大型ビジョン2025.jpg](https://commons.wikimedia.org/wiki/File:%E6%9F%8F%E3%83%AC%E3%82%A4%E3%82%BD%E3%83%AB%E5%A4%A7%E5%9E%8B%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B32025.jpg) ももとみかんの缶詰、CC0（<http://creativecommons.org/publicdomain/zero/1.0/deed.en>）
+
+### メルカリスタジアム（カシマ）
+
+- [Estádio Kashima 01.JPG](https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Kashima_01.JPG) Dɐ、CC0（<http://creativecommons.org/publicdomain/zero/1.0/deed.en>）
+- [Estádio Kashima 03.JPG](https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Kashima_03.JPG) Dɐ、CC0（<http://creativecommons.org/publicdomain/zero/1.0/deed.en>）
+- [Estádio Kashima 04.JPG](https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Kashima_04.JPG) Dɐ、CC0（<http://creativecommons.org/publicdomain/zero/1.0/deed.en>）
+- [Estádio Kashima 05.JPG](https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Kashima_05.JPG) Dɐ、CC0（<http://creativecommons.org/publicdomain/zero/1.0/deed.en>）
+- [Kashima Soccer Stadium Interior View.jpg](https://commons.wikimedia.org/wiki/File:Kashima_Soccer_Stadium_Interior_View.jpg) KENNPEZU、CC0（<http://creativecommons.org/publicdomain/zero/1.0/deed.en>）
+- [Kashima Stadium 3.JPG](https://commons.wikimedia.org/wiki/File:Kashima_Stadium_3.JPG) Waka77、CC0（<http://creativecommons.org/publicdomain/zero/1.0/deed.en>）
+- [Kashima Stadium 4.JPG](https://commons.wikimedia.org/wiki/File:Kashima_Stadium_4.JPG) Waka77、CC0（<http://creativecommons.org/publicdomain/zero/1.0/deed.en>）
+- [Kashima Stadium 5.JPG](https://commons.wikimedia.org/wiki/File:Kashima_Stadium_5.JPG) Waka77、CC0（<http://creativecommons.org/publicdomain/zero/1.0/deed.en>）
+- [Kashima Antlers vs Urawa Red Diamonds (4410164189).jpg](https://commons.wikimedia.org/wiki/File:Kashima_Antlers_vs_Urawa_Red_Diamonds_%284410164189%29.jpg) T. Fukagawa、CC BY-SA 2.0（<https://creativecommons.org/licenses/by-sa/2.0/>）
 
 ### 豊田スタジアム
 
@@ -156,16 +201,18 @@ three.js（Copyright © 2010-2024 three.js authors、MIT License）の一部を�
 
 ### 種類ごとの行数
 
-表は 831 行です。
+表は 1,252 行です。
 
 | 種類 | 行 | うち一部は推定 |
 |---|--:|--:|
 | 公表値 | 1 |  |
-| 図や空中写真から計測 | 15 | 1 |
-| 写真から | 597 | 77 |
-| 写真に合わせた | 158 | 36 |
-| 推定 | 54 |  |
-| 見出し | 6 |  |
+| 公表値と写真から | 1 |  |
+| 図と写真から | 45 | 6 |
+| 図や空中写真から計測 | 25 | 2 |
+| 写真から | 840 | 169 |
+| 写真に合わせた | 161 | 37 |
+| 推定 | 171 |  |
+| 見出し | 8 |  |
 
 「推定」は、資料だけでは決まらず、このサイトの制作者が決めた値です。掲載元が書いてあっても、その資料に値が載っているわけではありません。
 
@@ -175,17 +222,23 @@ three.js（Copyright © 2010-2024 three.js authors、MIT License）の一部を�
 
 | 会場 | [commons.wikimedia.org](https://commons.wikimedia.org/) | [maps.gsi.go.jp](https://maps.gsi.go.jp/) | [www.city.kobe.lg.jp](https://www.city.kobe.lg.jp/) |
 |---|--:|--:|--:|
+| 日産スタジアム（横浜国際総合競技場） |  | 14 |  |
+| ニッパツ三ツ沢球技場（三ツ沢公園球技場） |  | 5 |  |
+| MUFGスタジアム（国立競技場） | 1 | 3 |  |
 | 埼玉スタジアム2002 |  | 3 |  |
 | Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場） |  | 73 |  |
+| 味の素スタジアム（東京スタジアム） | 50 | 4 |  |
 | 三協フロンテア柏スタジアム（日立柏サッカー場） | 6 | 28 |  |
+| フクダ電子アリーナ（千葉市蘇我球技場） |  | 10 |  |
+| メルカリスタジアム（カシマ） | 223 | 31 |  |
 | 豊田スタジアム | 170 | 1 |  |
 | サンガスタジアム by KYOCERA（京都府立京都スタジアム） | 26 | 2 |  |
 | パナソニック スタジアム 吹田（市立吹田サッカースタジアム） | 121 | 3 |  |
 | YANMAR HANASAKA STADIUM（長居球技場） | 84 | 8 |  |
 | ノエビアスタジアム神戸（御崎公園球技場） | 63 | 2 | 1 |
 | エディオンピースウイング広島（広島サッカースタジアム） | 196 | 2 |  |
-| 合計 | 666 | 122 | 1 |
-| 合計のうち、推定を含む行 | 106 | 22 |  |
+| 合計 | 940 | 189 | 1 |
+| 合計のうち、推定を含む行 | 204 | 38 |  |
 
 表の「資料のページ」の欄にあるアドレスは、次のとおりです。
 
@@ -200,8 +253,11 @@ three.js（Copyright © 2010-2024 three.js authors、MIT License）の一部を�
 
 - 会場名に対応する ID（`toyota` のような英字の名前）は [web/stadiums/index.js](web/stadiums/index.js) の `names` にあります。
 - `/dims/row_depth` などは、`data/<ID>.json` の中を `/` で区切った順にたどります。
+- 日産の寸法は [data/stadium.json](data/stadium.json) にあります。
 - 柏の `/origins/seats` は席の出典を表します。席の番号と並びは [data/kashiwa.json](data/kashiwa.json) の `/seats` にあります。
 - `/parts/` の後ろは、画面に描く部品（屋根や壁など）の名前です。その名前を `web/stadiums/<ID>/` 内の JavaScript と `data/<ID>.json` で検索してください。
+  - フクアリの `main_tread` などは [stands.js](web/stadiums/fukuari/stands.js) の `light` で名前を組み立てます。`each` はスタンド名と部品名を `_` でつなぎます。通路と階段は `aisleName` と `stairName` の名前を使い、一部には `_rest` が付きます。
+  - 味の素の `goal_frames` は、[compose.js](web/src/detail/compose.js) から呼び出す共通の部品です。ゴールの枠は [turf.js](web/src/detail/turf.js) の `goals` で描きます。
   - 例として、埼玉（`saitama`）の `/parts/outside` は [ground.js](web/stadiums/saitama/ground.js) の `outside` です。
   - 豊田の `seat_number` は [chair.js](web/stadiums/toyota/chair.js) の `label` です。
   - 豊田の [match.js](web/stadiums/toyota/match.js) では、`pitch_boards` は `pitchBoards`、`match_cloths` は `cloths`、`supporter_flags` は `supporterFlags` です。

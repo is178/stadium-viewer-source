@@ -200,7 +200,7 @@ export function createNets(shading,venue) {
     }
   }
   for(const s of [-1,1]){
-    const tight=venue==='sanga'
+    const tight=venue==='sanga'||venue==='kashima'
     const lattice=(w,d,t)=>{
       const k=4*t*(1-t),bow=4*d*(1-d),span=1-w*w
       const size=high-.12*d

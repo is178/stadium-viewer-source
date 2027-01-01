@@ -1,4 +1,38 @@
 スタジアム	値の場所	種類	掲載元	資料のページ	説明
+日産スタジアム（横浜国際総合競技場）	/dims/line_width	推定	このサイト		白線の幅。
+日産スタジアム（横浜国際総合競技場）	/dims/goal_net_depth	推定	このサイト		ゴールネットの奥行き。
+日産スタジアム（横浜国際総合競技場）	/dims/track_straight	図と写真から	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	
+日産スタジアム（横浜国際総合競技場）	/dims/track_inner_radius	図と写真から	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	
+日産スタジアム（横浜国際総合競技場）	/dims/touchline_to_front_row_main	図と写真から	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	
+日産スタジアム（横浜国際総合競技場）	/dims/touchline_to_front_row_back	図と写真から	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	
+日産スタジアム（横浜国際総合競技場）	/dims/tier1_front_row_setback	図や空中写真から計測	maps.gsi.go.jp		座席が始まる線（この資料で「最前列」と呼ぶ、距離を測る元の線）から、1列目の中央までの距離。負の値は、線よりピッチ側にあることを表す。1階の前の壁のすぐ後ろに1列目の床を置いた値。航空写真では壁の上の端が線より 1.9 m ピッチ側にある。
+日産スタジアム（横浜国際総合競技場）	/dims/tier1_moat_width	図や空中写真から計測	maps.gsi.go.jp		グラウンドの端から1階の前の壁までの、一段低い通路の幅。グラウンドの緑の舗装の端は、航空写真のバック側で、座席が始まる線の 5.3 m 手前。壁の下の端は、どの写真でもこの通路に隠れていて分からない。
+日産スタジアム（横浜国際総合競技場）	/dims/roof_inner_edge_setback	図と写真から	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	
+日産スタジアム（横浜国際総合競技場）	/dims/roof_inner_edge_setback_end	図と写真から	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	
+日産スタジアム（横浜国際総合競技場）	/dims/eye_height_seated	推定	このサイト		座席の床から着席時の目まで。
+日産スタジアム（横浜国際総合競技場）	/dims/player_height	推定	このサイト		見え方を比べるための仮定。
+日産スタジアム（横浜国際総合競技場）	/dims/goal_line_to_front_row_north	図と写真から	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	
+日産スタジアム（横浜国際総合競技場）	/dims/goal_line_to_front_row_south	図と写真から	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	
+日産スタジアム（横浜国際総合競技場）	/dims/bowl_side_arc_radius	図や空中写真から計測	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	メインとバックの最前列の、ゆるい弧の半径。国土地理院の航空写真で、バックの前の壁を 4 m おきに読むと、まっすぐな線から最大 2.4 m 曲がっていて、半径 1250 m の弧との差は 0.2 m だった。メインの屋根の縁も半径 1220 m で曲がっている。縦の通路は、この弧の中心から放射状に並ぶ。
+日産スタジアム（横浜国際総合競技場）	/dims/bowl_end_arc_radius_north	図と写真から	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	
+日産スタジアム（横浜国際総合競技場）	/dims/bowl_end_arc_radius_south	図と写真から	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	
+日産スタジアム（横浜国際総合競技場）	/layout	図と写真から	maps.gsi.go.jp		
+ニッパツ三ツ沢球技場（三ツ沢公園球技場）	/dims/pitch_length	図や空中写真から計測	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	航空写真の白線に長方形を当てはめて 105.0 m。
+ニッパツ三ツ沢球技場（三ツ沢公園球技場）	/dims/pitch_width	図や空中写真から計測	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	航空写真の白線に長方形を当てはめた結果は 67.8 m。68 m とみなした。
+ニッパツ三ツ沢球技場（三ツ沢公園球技場）	/dims/line_width	推定	このサイト		日産スタジアムと同じ仮定値。
+ニッパツ三ツ沢球技場（三ツ沢公園球技場）	/dims/goal_net_depth	推定	このサイト		日産スタジアムと同じ仮定値。
+ニッパツ三ツ沢球技場（三ツ沢公園球技場）	/dims/eye_height_seated	推定	このサイト		足もとの床から目までの高さ。日産スタジアムと同じ。
+ニッパツ三ツ沢球技場（三ツ沢公園球技場）	/dims/player_height	推定	このサイト		日産スタジアムと同じ仮定値。
+ニッパツ三ツ沢球技場（三ツ沢公園球技場）	/dims/main_side_gap	推定	このサイト		メインの両端の斜めの壁から、いちばん近い席の中心までの、少なくとも空く幅。
+ニッパツ三ツ沢球技場（三ツ沢公園球技場）	/layout/seats	図と写真から（一部は推定）	maps.gsi.go.jp		席の番号から横の位置を出す値。seat 番（.5 は隣の席との間）が at の所にあり、pitch おきに並び、ブロックとブロックの間に aisle の通路が入る。starts は、通路のすぐ右の席の番号。隅の扇形の面では、面の幅から aisle の通路を引いた残りに、counts の数の席（G 列から U 列まで）が等分に並ぶ。counts は、東の隅の24〜34番と35〜45番の区画を写した写真から。Q 列の8席と T 列の10席は椅子を数え、35〜45番の Q 列は通路の札（35 と 42）とも合う。24〜34番の Q 列は、札の右の番号が28で、椅子の数から出る31と合わず、理由は分からない。東のほかの区画と西の隅は、同じ数とみなした推定。corner_back は、バックの隣の面。at は、座って左向きを正とした m。撮影位置が分かっている写真の席番号と、航空写真の通路の位置から決めた。starts は、通路の位置と、写真に写る通路の札（東は 121・133・52、西は 40・52、メイン後段は 19・40 から始まる区画）を合わせて確かめた。
+ニッパツ三ツ沢球技場（三ツ沢公園球技場）	/layout/pitchside	図と写真から（一部は推定）	maps.gsi.go.jp		メインの前にある物と、青い帯の下のくぼみ。x は左右の範囲、y はピッチ側の端。bench は屋根付きのベンチ（seats は、続いた椅子の数。椅子の前後の位置・座面の高さ・幅は、写真では決まらず、見た目に合わせた推定）、shelter は白い枠の半透明の屋根（bays は柱と柱の間の数、y は前と後ろの端）。bench_curve と shelter_curve は、屋根の断面で [前の端から後ろへ何 m, 高さ] の並び。stairs はスタンドから降りる階段、path はコンクリートの通路のピッチ側の端で、half はその左右の端。recess は、くぼみの奥の壁が、いちばん前の壁の面から何 m 後ろかで、openings はその壁の暗い開口、doors は扉と窓 [左, 右, 下, 上]、papers は張り紙 [x, 高さ]、bars は入口の縦の棒。rails は低い柵 [左, 右, y]、pipes は白い縦の管 [x, y]。3か所から5か所の席の写真を、決めた面の真正面の図に直し、どの写真でも同じ場所に重なる面の位置と、左右の位置を読んだ。path は航空写真とも合う。turf_over は、芝の端が 130×74 m から外へ出ている幅。メインの2か所の写真で、芝の端が 0.2〜0.35 m 外にある。2019年の航空写真では寸法のとおりに見え、写真との差の理由は分からない。
+ニッパツ三ツ沢球技場（三ツ沢公園球技場）	/around	図と写真から（一部は推定）	maps.gsi.go.jp		スタジアムの外に見える物。病院（2020年に開院）と boxes（箱の形の建物と、病院の屋上の部屋）は、3〜7か所の席から見た角の光線の交点。木と家は、航空写真の位置と、どの席の写真でも空との境目より上に出ない高さ。北西の箱（病院の別棟）の windows・grooves・stacks は、前の壁の左の端から右へ何 m かで書いた窓・溝・煙突で、[左, 右, 下, 上]（煙突は下を省く）。ほかの物に隠れる家は、まわりの家と同じ高さにした推定。far は、およそ 3 km 先の横浜ランドマークタワーと、その横のビル。メイン後段から見た角と、地図で測った距離から。houses は [x, y, x の幅, y の幅, 高さ, 屋根の色]、trees は [x, y, 半径, 高さ]。poles は電柱 [x, y, 高さ, 腕木の有無] で、2か所の席から見た光線の交点。西の生け垣の高さも、同じ2か所の写真から。
+MUFGスタジアム（国立競技場）	/dims/line_width	推定	このサイト		白線の幅。日産と同じ値。
+MUFGスタジアム（国立競技場）	/dims/track_lanes	写真から	commons.wikimedia.org		トラックのレーンの数。写真で内側と外側を含む境界線を10本数え、9レーンと確認した。
+MUFGスタジアム（国立競技場）	/dims/track_straight	公表値と写真から	maps.gsi.go.jp		直線の長さ。公表されている陸上競技場の規格の値。航空写真は照合に使った。席から撮った写真のレーンの線とも合う。
+MUFGスタジアム（国立競技場）	/dims/roof_edge_radius	写真に合わせた	maps.gsi.go.jp		大屋根の内側の縁の輪の半径。合わせる写真14枚の撮影位置とレンズと一緒に、まとめて解いた値。航空写真から測ると 50.5 m、断面図では 49.3 m。
+MUFGスタジアム（国立競技場）	/dims/roof_outer_radius	図や空中写真から計測	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	大屋根の外側の縁の輪の半径。断面図では 112.3 m。
+MUFGスタジアム（国立競技場）	/dims/eye_height_seated	推定	このサイト		床から、座った人の目まで。日産と同じ値。
 埼玉スタジアム2002	/dims/row_depth	図や空中写真から計測	maps.gsi.go.jp		列の間隔。席が1つずつ描かれた座席図の縮尺を、列の間隔が 0.85 m になるように決めた。角度の合計が 90.00 度で閉じ、前の壁の位置が航空写真と 0.3 m 以内で合う。 2027-01-01 に国土地理院の空中写真3枚に重ねると、屋根の無い南北の1階で、縮尺は 1.000〜1.008 倍。メインとバックは屋根と影で決まらない。
 埼玉スタジアム2002	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。ほかのスタジアムと同じ値。
 埼玉スタジアム2002	/roof	写真から（一部は推定）	maps.gsi.go.jp		
@@ -84,6 +118,67 @@ Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/part
 Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	/parts/sector	写真から	maps.gsi.go.jp		北のゴール裏の、砲丸投げの落下域。灰色の扇形の床
 Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		空中写真から。
 Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	web/stadiums/todoroki/geometry.js の visitors.bowl（バック側の、ビジター席の境）	推定	このサイト		写真では、日によって境の位置が違う。
+味の素スタジアム（東京スタジアム）	/dims/row_depth	図や空中写真から計測	maps.gsi.go.jp		平面図と断面図の段の線、航空写真の席の縞（0.845〜0.865 m）から。
+味の素スタジアム（東京スタジアム）	/dims/roof_edge	図と写真から	maps.gsi.go.jp		
+味の素スタジアム（東京スタジアム）	/ring	図や空中写真から計測	maps.gsi.go.jp	https://maps.gsi.go.jp/	一周の形。国土地理院の航空写真（2009年と2019年）で、前の壁と屋根の縁をなぞって当てた。北と南は end の円、メインとバックは side の円で、なめらかにつながる。どの列も中心は同じで、半径だけが d ぶん大きい。
+味の素スタジアム（東京スタジアム）	/seats	図と写真から	maps.gsi.go.jp		
+味の素スタジアム（東京スタジアム）	/corners/wing	写真から	commons.wikimedia.org		
+味の素スタジアム（東京スタジアム）	/bay	写真に合わせた	commons.wikimedia.org		
+味の素スタジアム（東京スタジアム）	/shell/roof/front	写真から（一部は推定）	commons.wikimedia.org		
+味の素スタジアム（東京スタジアム）	/shell/roof/lattice	写真から	commons.wikimedia.org		
+味の素スタジアム（東京スタジアム）	/shell/rooms/curb	写真に合わせた（一部は推定）	commons.wikimedia.org		
+味の素スタジアム（東京スタジアム）	/shell/rails/post	写真から（一部は推定）	commons.wikimedia.org		
+味の素スタジアム（東京スタジアム）	/shell/rails/bay	写真から	commons.wikimedia.org		
+味の素スタジアム（東京スタジアム）	/shell/rails/upper	写真から（一部は推定）	commons.wikimedia.org		
+味の素スタジアム（東京スタジアム）	/shell/rails/chair	推定	このサイト		車いす席の床の、置くだけの椅子。back は背の下と上の縁の高さ、curve は背の弓なりの深さ。ふつうの椅子からの推定。
+味の素スタジアム（東京スタジアム）	/shell/rails/desk	写真から（一部は推定）	commons.wikimedia.org		
+味の素スタジアム（東京スタジアム）	/shell/rails/divider	写真から（一部は推定）	commons.wikimedia.org		
+味の素スタジアム（東京スタジアム）	/shell/rails/wing	写真から	commons.wikimedia.org		
+味の素スタジアム（東京スタジアム）	/shell/rails/low_fence	写真から（一部は推定）	commons.wikimedia.org		
+味の素スタジアム（東京スタジアム）	/parts/lower_front_wall	写真から	commons.wikimedia.org		下層の1列目の前の壁。幅 0.27 の白い笠木は、外の縁の方が高い。外の面は上が平らで下に縦の筋、足もとは暗いすき間と縁石
+味の素スタジアム（東京スタジアム）	/parts/lower_front_rail	写真から	commons.wikimedia.org		下層の前の壁の上の手すり。ステンレスの丸棒3本、板2枚1組の支柱を約 1.08 m ごと。屋根の柱の線と同じ所に伸縮の切れ目があり、支柱が2本並ぶ
+味の素スタジアム（東京スタジアム）	/parts/main_centre_front_wall	写真から	commons.wikimedia.org		メインの中央（x −48〜50）の、高く奥へ引っこんだ前の壁。前の面 d 3.4、上 z 3.25
+味の素スタジアム（東京スタジアム）	/parts/main_centre_front_rail	写真から	commons.wikimedia.org		メインの中央の前の壁の上の手すり。d 4.0、上の棒 z 3.51。棒と支柱は下層の前の手すりと同じ。両端は、角のそばだけ水平で、そのあとななめに上がる
+味の素スタジアム（東京スタジアム）	/parts/press_desks	写真から（一部は推定）	commons.wikimedia.org		メイン中央の南寄りの、白っぽい机。縦の列8本、11段。どの段にも白い前板。 机の奥行は推定
+味の素スタジアム（東京スタジアム）	/parts/press_seats	推定	このサイト		机の後ろの灰色の椅子。1段に3脚。 向かいの写真では机の後ろに点が3つほど見えるだけ。脚数は幅 1.5 m を1脚 0.5 m で割った
+味の素スタジアム（東京スタジアム）	/parts/main_centre_dividers	写真から	commons.wikimedia.org		中央の席の種類の境の、階段に沿ったななめの低い壁と暗い手すり。4か所
+味の素スタジアム（東京スタジアム）	/parts/main_centre_low_wall	写真から	commons.wikimedia.org		紫の席の後ろの、席の無い白い低い壁。z 8.2〜9.1
+味の素スタジアム（東京スタジアム）	/parts/upper_front_wall	写真から	commons.wikimedia.org		上層の1列目の前の壁。電光のある所だけ、灰色の金属板の笠木（0.44 m ごとに継ぎ目）が電光の上まで伸びる。北と南の真ん中は、壁の上の縁が手すりの後ろに隠れる。内側はベージュのコンクリートのななめの面
+味の素スタジアム（東京スタジアム）	/parts/upper_front_rail	写真から	commons.wikimedia.org		上層の前の壁の上の手すり。丸棒3本（いちばん上が太く、2本目はそのすぐ下）、板2枚1組の支柱。いちばん上の棒は席の側へ 0.22 張り出し、支柱の頭から出た腕が受ける。切れ目は屋根の柱の線
+味の素スタジアム（東京スタジアム）	/parts/corner_wing_rail	写真から	commons.wikimedia.org		帯の内側（席の側）の、ななめに上がる柵。丸棒3本、支柱 0.95 m ごと
+味の素スタジアム（東京スタジアム）	/parts/corner_gate_rail	推定	このサイト		隅の口のまぐさの上の柵。ななめの柵と同じ形で続く。 向かいの写真では細い暗い線しか見えず、棒の数と支柱は確かめられない。両脇のななめの柵が同じ形で続くとみた
+味の素スタジアム（東京スタジアム）	/parts/front_band_top	写真から	commons.wikimedia.org		前の縁の上の暗い帯
+味の素スタジアム（東京スタジアム）	/parts/front_band_low	写真から	commons.wikimedia.org		屋根材の前の端に付く暗い帯
+味の素スタジアム（東京スタジアム）	/parts/front_pipes	写真から	commons.wikimedia.org		前の縁の2つの帯の間の、輪の方向の管、3 本
+味の素スタジアム（東京スタジアム）	/parts/front_arms	写真から	commons.wikimedia.org		前の縁の帯をつなぐ腕（柱の線は太く、間に細い腕が3本ずつ）
+味の素スタジアム（東京スタジアム）	/parts/front_catwalk	写真から（一部は推定）	commons.wikimedia.org		前の縁の上下の帯の間をふさぐ、点検の通路の床の裏。柱の線の間のまん中の半分は灰色の網で、下の端だけ空が見え、両端は暗い材。 柱の線の間を重ねた平均の絵から読んだ。網の目の細かさは推定。床の上は席から見えないので作らない
+味の素スタジアム（東京スタジアム）	/parts/front_railing	写真から	commons.wikimedia.org		前の縁の上の手すり、柱 328 本と横の棒
+味の素スタジアム（東京スタジアム）	/parts/front_low_decks	写真から	commons.wikimedia.org		継ぎ目のそばの、前の縁の上の低い灰の台、4 か所
+味の素スタジアム（東京スタジアム）	/parts/speaker_line_arrays	写真から	commons.wikimedia.org		メインの前の縁の上の、大きい縦長のスピーカー、2 本
+味の素スタジアム（東京スタジアム）	/parts/speaker_line_frame	写真から	commons.wikimedia.org		大きいスピーカーを持つ、灰の管の枠
+味の素スタジアム（東京スタジアム）	/parts/speaker_hung	写真から	commons.wikimedia.org		前の縁の下に吊った黒いスピーカー、2個組で 13 組
+味の素スタジアム（東京スタジアム）	/parts/screen_backs	推定	このサイト		2つの画面の後ろの箱と、床へ下りる支えと、その後ろの席の無い段。 画面の後ろが写った写真が無い。横の席から画面の厚みが見えるので、奥行き 1.0 m の灰色の箱とみた。段は、となりの席の段をそのまま続けた
+味の素スタジアム（東京スタジアム）	/parts/artificial_turf	写真から	commons.wikimedia.org		天然芝の外から縁石までの人工芝。黄みの緑
+味の素スタジアム（東京スタジアム）	/parts/new_turf_patches	写真から	commons.wikimedia.org		メインの前の、鮮やかな緑の新しい人工芝。大きい四角2つと小さい四角1つ
+味の素スタジアム（東京スタジアム）	/parts/futsal_lines	写真から	commons.wikimedia.org		人工芝の色あせた白線。フットサルのコート8面
+味の素スタジアム（東京スタジアム）	/parts/running_loop_line	写真から	commons.wikimedia.org		縁石の内側を回る細い白っぽい線
+味の素スタジアム（東京スタジアム）	/parts/faint_box_lines	写真から	commons.wikimedia.org		人工芝の細い白い四角。バック4、北1、メイン1
+味の素スタジアム（東京スタジアム）	/parts/goal_frames	推定	このサイト		ゴールの枠2つ。 写真は無人の日で、枠がしまってある。共通の部品を使う
+味の素スタジアム（東京スタジアム）	/parts/front_curb	写真から	commons.wikimedia.org		縁石。d −1.38、北・バック・南
+味の素スタジアム（東京スタジアム）	/parts/front_gutter	写真から（一部は推定）	commons.wikimedia.org		縁石と前の壁の間の溝。 深さは推定 0.3 m
+味の素スタジアム（東京スタジアム）	/parts/gate_wing_rails	写真から（一部は推定）	commons.wikimedia.org		翼の下の空きの、低い柵。白い縦の細い棒、高さ約 0.95。 メインとバックの側だけ。棒の間隔は推定
+味の素スタジアム（東京スタジアム）	/parts/wing_pipes	写真から	commons.wikimedia.org		翼の折れ目の、縦の雨どい4本
+味の素スタジアム（東京スタジアム）	/parts/wing_rungs	写真から	commons.wikimedia.org		翼の折れ目の角の、金物の足掛け4組
+味の素スタジアム（東京スタジアム）	/parts/wing_foot_strips	写真から	commons.wikimedia.org		翼の足もとの、灰と青緑の床の帯4か所
+味の素スタジアム（東京スタジアム）	/parts/main_walk_floor	写真から	commons.wikimedia.org		帯の下の、青緑の通路の床
+味の素スタジアム（東京スタジアム）	/parts/main_walk_curb	写真から	commons.wikimedia.org		人工芝と通路の間の、明るい灰の縁
+味の素スタジアム（東京スタジアム）	/parts/main_walk_plates	写真から	commons.wikimedia.org		縁の切れ目の、灰色の床板2か所
+味の素スタジアム（東京スタジアム）	/parts/concourse_floor	推定	このサイト		コンコースの床。z 10.94。 どの席からの写真にも写らない。後ろの壁の上の縁 z 10.9 と、いちばん後ろの列の床 z 10.60 の1段上（0.34 m）から決めた
+味の素スタジアム（東京スタジアム）	/parts/main_room_wall	写真から	commons.wikimedia.org		メインの下層の奥の、白っぽい壁。3つの棟
+味の素スタジアム（東京スタジアム）	/parts/main_room_gaps	写真から	commons.wikimedia.org		棟の間の、黒いすき間2つ
+味の素スタジアム（東京スタジアム）	/parts/main_room_centre	写真から	commons.wikimedia.org		中央の棟の奥の灰色の壁と、窓2つ（桟3本の大きい窓と、小さい窓）
+味の素スタジアム（東京スタジアム）	/parts/main_centre_divider_rails	写真から（一部は推定）	commons.wikimedia.org		メイン中央の、席の種類の境の低い壁の上の、暗い手すり。 壁の上から 0.2 m という高さと、支柱の間隔は推定
+味の素スタジアム（東京スタジアム）	/parts/outside_ground	推定	このサイト		スタジアムの外の地面。通路の窓と、上層の後ろの窓から見下ろした所。 外の地面が分かる写真が無い。高さ z 0 と、ベージュの舗装と緑の色は推定。窓の下の方が空に抜けないように敷いた
 三協フロンテア柏スタジアム（日立柏サッカー場）	/place	図や空中写真から計測	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	ピッチの中央と、+x（ビジターのゴール）の向き。真北から時計回り。国土地理院の2019年の航空写真（約0.48 m/画素）の白線の全部に、長方形を一度に当てた。白線の大きさは 104.86 × 67.77 m と出たので、105 × 68 とした。
 三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。ほかのスタジアムと同じ値。
 三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/eye_height_standing	推定	このサイト		立った人の目の高さ（段の上の面から）。身長 1.7 m の人とした。
@@ -127,6 +222,332 @@ Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	web/s
 三協フロンテア柏スタジアム（日立柏サッカー場）	/parts/gate_away_v2	写真から	maps.gsi.go.jp		V2の黄の階段。同じ向きの2本が並ぶ。奥の1本は最後列の床（z 3.3）へ、手前の1本は踊り場（z 2.1）へ上がり、そこから短い段で 9・10 列へつながる。 横の位置と下の端は、2019年の航空写真から
 三協フロンテア柏スタジアム（日立柏サッカー場）	/parts/far_ground	推定	このサイト		外の地面。z およそ0、アスファルトと土の灰。スタンドのすき間の奥にだけ見える。 スタンドのすき間の奥に少し写るだけで、高さは芝と同じ z0 と仮に置いた
 三協フロンテア柏スタジアム（日立柏サッカー場）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		2019年の空中写真の白線から。/place と同じ値。
+フクダ電子アリーナ（千葉市蘇我球技場）	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。ほかのスタジアムと同じ値。
+フクダ電子アリーナ（千葉市蘇我球技場）	/dims/seat_width	推定	このサイト		使っていない（参考）。席の横の間隔は、区画の間隔から通路の幅を引き、区画の席の数（メイン 16、バック 17）で割って出す（geometry.js）。メイン1階 0.475、2階 0.48、バック 0.45
+フクダ電子アリーナ（千葉市蘇我球技場）	/dims/aisle_width	推定	このサイト		縦の通路の幅。
+フクダ電子アリーナ（千葉市蘇我球技場）	/dims/notch_margin	推定	このサイト		四隅の欠けた所で、前の壁から椅子の真ん中までに空ける長さ（中心から測った向き）。
+フクダ電子アリーナ（千葉市蘇我球技場）	/plan	図や空中写真から計測（一部は推定）	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html	
+フクダ電子アリーナ（千葉市蘇我球技場）	/plan/platforms	見出し			1階の最後列にある車いす席の台。メインに4か所、バックに3か所、北と南に各2か所。台の床の高さは横の通路と同じと仮定した。
+フクダ電子アリーナ（千葉市蘇我球技場）	/plan/boxes	見出し			メイン2階の、幅の広い茶色の椅子の区画（箱席）。stand のスタンドの rows の列に、aisles（縦の通路の真ん中の u、m。大きい順）の間に椅子を counts 脚ずつ、通路の幅（両端は end_aisle、間は aisle）を除いた幅に等しい間隔で並べる。番号は列ごとに 1 から、u の大きい方から。block は blocks.items の区画の code（色と形を変えるときはこの code か name で選ぶ）。この区画の 13 列目と 17 列目には椅子が無い（plan.cuts の seat_box）。床と段は普通の列と同じ所（14〜16列目）として置いた。
+フクダ電子アリーナ（千葉市蘇我球技場）	/stands	図と写真から	maps.gsi.go.jp		
+フクダ電子アリーナ（千葉市蘇我球技場）	/shell/turf	推定	このサイト		
+フクダ電子アリーナ（千葉市蘇我球技場）	/shell/stands	推定	このサイト		
+フクダ電子アリーナ（千葉市蘇我球技場）	/shell/stands/wall	推定	このサイト		
+フクダ電子アリーナ（千葉市蘇我球技場）	/shell/stands/aisle	推定	このサイト		縦の通路は、席の表で、となりの席が widest より近くで離れている所（区画の端の余りの床も入る。widest より広い所は、記者席・大型画面の下・四隅の口で、段を切る）。段は1列に2つ（推定）
+フクダ電子アリーナ（千葉市蘇我球技場）	/shell/stands/rear	推定	このサイト		最後列の後ろ。床の奥行き deep、外の縁の壁の上 top（床から）。南は一段高い台（platform：高さ、奥行き）。後ろの列が無い所（メインの記者席の前の17列目の後ろなど）は、高さ kerb の低い縁だけ（その奥は rooms）。推定
+フクダ電子アリーナ（千葉市蘇我球技場）	/shell/stands/corner	推定	このサイト		隅の口の奥行き（推定）
+フクダ電子アリーナ（千葉市蘇我球技場）	/shell/stands/tunnel	推定	このサイト		選手の出入口の白い箱の、前の壁からの出（推定）
+フクダ電子アリーナ（千葉市蘇我球技場）	/shell/rails/make/entrance	推定	このサイト		入口 A〜P の口の両わきに、壁から横の通路へ reach だけ出す手すり（推定。口のまわりの手すりは写真で確かめていない）
+フクダ電子アリーナ（千葉市蘇我球技場）	/shell/rails/board	推定	このサイト		メインの1階の横の通路の前の手すりに掛かる白い板（上の縁に黄色い帯）。tall は板の高さ、band は帯の高さ（推定）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/north_front_wall	推定	maps.gsi.go.jp		北ゴール裏の1階の1列目の前の壁の、上の縁。横断幕がかかっている所は幕の上の端（壁の手すりに結んである）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/corner_front	推定	maps.gsi.go.jp		四隅の客席の前の縁（斜めに欠けた所）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/north_upper_wall	推定	maps.gsi.go.jp		北ゴール裏の2階の1列目の前の壁（灰色の帯）の上の縁。帯に結んだ黄色い横断幕の上の端ではない
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/north_aisles	推定	このサイト		北ゴール裏の縦の通路と横向きの階段。 north_rails と同じ訳
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/main_tread	推定	このサイト		メインの客席の段の踏み面。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない。踏み面は席の印の 0.19 m 後ろまで（shell.chairs.riser_behind）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/main_riser	推定	このサイト		メインの客席の段の、前の列から上がる面。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/main_end	推定	このサイト		メインの列が途中で終わる所の横の壁と、後ろの列が無い所の低い縁。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない。列の端は席の表の run の端。横の壁は地面まで下ろした
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/main_walkway	推定	このサイト		メインの1階と2階の間の横の通路の床と、12列目から上がる面。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない。床の高さは dims の walk_floor
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/main_rear_wall	推定	このサイト		メインの最後列の後ろの床と外の縁、記者席の箱の前（17列目の後ろ）の低い縁。 奥行きと高さは推定。17列目の後ろの縁の奥は rooms の箱
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/main_front_wall_low	推定	このサイト		メインの1列目の前の壁の、明るい帯より下の暗い面と、壁の裏。 上の縁は main_front_wall の線から帯の高さだけ下。下は地面まで（写真で確かめていない）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/main_front_wall_rest	推定	このサイト		メインの1列目の前の壁のうち、線の無い所（スタンドの端）。 線の端より外の、席の表で1列目がある所。前の縁（板の s 0）に、dims の front_wall_top の高さで置いた
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/main_upper_wall_low	推定	このサイト		メインの2階の前の壁の、明るい帯より下の面（入口の口の両わきと上）と、壁の裏。 上の縁は main_upper_wall の線から帯の高さだけ下。下は横の通路の床（dims の walk_floor）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/main_upper_wall_rest	推定	このサイト		メインの2階の前の壁のうち、線の無い所。 13列目の椅子の線から 0.45 m 前（dims.tier_walk の note の s 13.0）に、dims の upper_front_top の高さで置いた
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_tread	推定	このサイト		バックの客席の段の踏み面。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない。踏み面は席の印の 0.19 m 後ろまで（shell.chairs.riser_behind）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_riser	推定	このサイト		バックの客席の段の、前の列から上がる面。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_end	推定	このサイト		バックの列が途中で終わる所の横の壁と、後ろの列が無い所の低い縁。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない。列の端は席の表の run の端。横の壁は地面まで下ろした
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_walkway	推定	このサイト		バックの1階と2階の間の横の通路の床と、12列目から上がる面。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない。床の高さは dims の walk_floor
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_rear_wall	推定	このサイト		バックの最後列の後ろの床と、外の縁の低い壁
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_front_wall_low	推定	このサイト		バックの1列目の前の壁の、明るい帯より下の暗い面と、壁の裏。 上の縁は back_front_wall の線から帯の高さだけ下。下は地面まで（写真で確かめていない）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_front_wall_rest	推定	このサイト		バックの1列目の前の壁のうち、線の無い所（スタンドの端）。 線の端より外の、席の表で1列目がある所。前の縁（板の s 0）に、dims の front_wall_top の高さで置いた
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_upper_wall_low	推定	このサイト		バックの2階の前の壁の、明るい帯より下の面（入口の口の両わきと上）と、壁の裏。 上の縁は back_upper_wall の線から帯の高さだけ下。下は横の通路の床（dims の walk_floor）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_upper_wall_rest	推定	このサイト		バックの2階の前の壁のうち、線の無い所。 13列目の椅子の線から 0.45 m 前（dims.tier_walk の note の s 13.0）に、dims の upper_front_top の高さで置いた
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_tread	推定	このサイト		南ゴール裏の客席の段の踏み面。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない。踏み面は席の印の 0.19 m 後ろまで（shell.chairs.riser_behind）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_riser	推定	このサイト		南ゴール裏の客席の段の、前の列から上がる面。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_end	推定	このサイト		南ゴール裏の列が途中で終わる所の横の壁と、後ろの列が無い所の低い縁。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない。列の端は席の表の run の端。横の壁は地面まで下ろした
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_walkway	推定	このサイト		南ゴール裏の1階と2階の間の横の通路の床と、12列目から上がる面。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない。床の高さは dims の walk_floor
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_rear_wall	推定	このサイト		南ゴール裏の最後列の後ろの床と、外の縁の低い壁
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_front_wall_low	推定	このサイト		南ゴール裏の1列目の前の壁の、明るい帯より下の暗い面と、壁の裏。 上の縁は south_front_wall の線から帯の高さだけ下。下は地面まで（写真で確かめていない）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_front_wall_rest	推定	このサイト		南ゴール裏の1列目の前の壁のうち、線の無い所（スタンドの端）。 線の端より外の、席の表で1列目がある所。前の縁（板の s 0）に、dims の front_wall_top の高さで置いた
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_upper_wall_low	推定	このサイト		南ゴール裏の2階の前の壁の、明るい帯より下の面（入口の口の両わきと上）と、壁の裏。 上の縁は south_upper_wall の線から帯の高さだけ下。下は横の通路の床（dims の walk_floor）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_upper_wall_rest	推定	このサイト		南ゴール裏の2階の前の壁のうち、線の無い所。 13列目の椅子の線から 0.45 m 前（dims.tier_walk の note の s 13.0）に、dims の upper_front_top の高さで置いた
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/north_tread	推定	このサイト		北ゴール裏の客席の段の踏み面。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない。踏み面は席の印の 0.19 m 後ろまで（shell.chairs.riser_behind）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/north_riser	推定	このサイト		北ゴール裏の客席の段の、前の列から上がる面。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/north_end	推定	このサイト		北ゴール裏の列が途中で終わる所の横の壁と、後ろの列が無い所の低い縁。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない。列の端は席の表の run の端。横の壁は地面まで下ろした
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/north_walkway	推定	このサイト		北ゴール裏の1階と2階の間の横の通路の床と、12列目から上がる面。 席の表（data の dims、写真で決めた列の位置と床の高さ）から計算した。この物の線は無く、写真に重ねて確かめていない。床の高さは dims の walk_floor
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/north_rear_wall	推定	このサイト		北ゴール裏の最後列の後ろの床と、外の縁の低い壁
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/north_front_wall_low	推定	このサイト		北ゴール裏の1列目の前の壁の、明るい帯より下の暗い面と、壁の裏。 上の縁は north_front_wall の線から帯の高さだけ下。下は地面まで（写真で確かめていない）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/north_front_wall_rest	推定	このサイト		北ゴール裏の1列目の前の壁のうち、線の無い所（スタンドの端）。 線の端より外の、席の表で1列目がある所。前の縁（板の s 0）に、dims の front_wall_top の高さで置いた
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/north_upper_wall_low	推定	このサイト		北ゴール裏の2階の前の壁の、明るい帯より下の面（入口の口の両わきと上）と、壁の裏。 上の縁は north_upper_wall の線から帯の高さだけ下。下は横の通路の床（dims の walk_floor）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/north_upper_wall_rest	推定	このサイト		北ゴール裏の2階の前の壁のうち、線の無い所。 13列目の椅子の線から 0.45 m 前（dims.tier_walk の note の s 13.0）に、dims の upper_front_top の高さで置いた
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/north_stairs	推定	このサイト		北ゴール裏の横の通路から2階へ上がる鉄の階段。 北を近くから撮った写真が無い。南と同じ作りとみて、2階の縦の通路1本に1つ置いた（north_aisles と分けた）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/main_corner_ramp_low	推定	このサイト		メインの1階の端の斜めの縁の下の壁（隅の口の外）。 上の縁は main_corner_ramp の線から帯の高さだけ下、下は地面まで。口の上の白い板の下は口なので作らない
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_corner_ramp_low	推定	このサイト		バックの1階の端の白い板の下の壁（口の外）。 main_corner_ramp_low と同じ作り
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/corner_passage_inside	推定	このサイト		隅の口の奥の暗がり（天井、床、奥の面、両わき）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/main_tunnel_box	推定	このサイト		選手の出入口の白い箱の、前の縁より奥の屋根と両わき
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_roof_skylight	推定	maps.gsi.go.jp		南ゴール裏（と南東・南西の隅の一部）の屋根の、光を通す板（ひし形の並び）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/roof_top_plates	推定	maps.gsi.go.jp		屋根の上の面の折板（上から見て三角の折れが並ぶ。白〜明るい灰）。 席からは見えない（下の面しか見えない）。航空写真で、柱1本の間に折れ1つ。山と谷の高さの差は写真で決まらない
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/roof_outer_edge	推定	maps.gsi.go.jp		屋根のいちばん外の縁（上から見てなめらかに回る細い縁）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/roof_front_walk	推定	このサイト		白い梁の上の通路の床。 奥行きは測っていない（2.5 m。照明の線が先の縁から 0.3〜0.9 m 奥なので、その後ろに通路が要る）。上の面は外の縁へまっすぐ下る屋根の上の面の始まり
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/roof_rear_zigzag_more	推定	このサイト		屋根の後ろの下の縁のジグザグのうち、線の無い区間
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/roof_rear_face	推定	このサイト		ジグザグから外の縁までの、屋根の後ろの三角の面（外から見える）。 外の縁（roof_outer_edge の線）とジグザグの間をつないだ。席からは屋根の下の面に隠れる
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/rear_column_more	推定	このサイト		線に無い柱（60 本のうち線の 13 本を除く）。 写真2枚以上で交わった柱はその値、無い柱は番号の目安からのずれを番号でならした。高さ 17.8
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/rear_column_lower	推定	このサイト		柱の、15.0 より下（24列目の段の床まで）。 柱は23列目と24列目の間の、24列目の段の前の縁に立つ。柱の線の下の端（15.0）から、席の表の24列目の床まで延ばした
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/roof_underside_lattice	推定	このサイト		屋根の下の三角の格子の管（頂点からピッチ側の管、縁に平行な3段、斜めの管、白い梁のすぐ奥の明るい骨）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_roof_skylight_under	推定	このサイト		光を通す屋根の下の、明るく見える下の面。 南の光を通す板の範囲（線）の下にある屋根の下の面を、明るい色にした
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_screen_clock	推定	このサイト		大型画面の左（バック側）の時計の黒い板と、丸い時計の目盛り
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/entrance_rail	推定	このサイト		入口 A〜P の口のまわりの手すり
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/main_stairs_rail	推定	このサイト		階段の通路側にある手すり。段の角から約 0.9 m、横棒は約2本と推定した。
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_stairs_rail	推定	このサイト		階段の通路側にある手すり。段の角から約 0.9 m、横棒は約2本と推定した。
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_stairs_rail	推定	このサイト		階段の通路側にある手すり。段の角から約 0.9 m、横棒は約2本と推定した。
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/pitch_lawn_margin	推定	このサイト		タッチラインとゴールラインの外から芝の端までの芝（軽い3Dと検査の床）。 芝の端は pitch_grass_edge の南西の値を4辺に写した
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/outside_buildings	推定	maps.gsi.go.jp		外の工場とショッピングセンターを箱で表した。航空写真の向きに合わせて置いた。高さは測っていない。
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/main_aisle_low_rest	推定	このサイト		メインの1階の縦の通路（階段）。約 8〜9 m おき（写真の線のある通路のほか）。 席の表から計算。同じ作りの代表を写真で確かめた
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_aisle_low_rest	推定	このサイト		バックの1階の縦の通路（階段）（写真の線のある通路のほか）。 席の表から計算。同じ作りの代表を写真で確かめた
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/south_aisles_rest	推定	このサイト		南ゴール裏の1階・2階の縦の通路（写真の線のある通路のほか）。 席の表から計算。同じ作りの代表を写真で確かめた
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_stairs_rest	推定	このサイト		バックの横の通路から2階へ上がる、横向きの鉄の階段（亜鉛めっきの桁、「14〜24列 77〜93番」の札）。2階の縦の通路1本に1つ。北寄りの半分では南へ向かって上がり、通路の下の端に着く（写真の線から 0.9 m より離れた所と、線のある2つのほかの階段）。 席の表から計算。同じ作りの代表を写真で確かめた（線の2つの形を写した）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/back_aisle_up_steps	推定	このサイト		バックの2階の縦の通路の段（明るい灰色の階段）
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/corner_passage_jamb	推定	このサイト		四隅の出入口の両わきの壁。写真から読んだ出入口の外側の面を両わきに 1 m 延ばした。
+フクダ電子アリーナ（千葉市蘇我球技場）	/parts/roof_front_beam	推定	maps.gsi.go.jp		屋根のピッチ側の先の縁を一周する白い梁（白い帯、厚さ 約1 m）。上の面は通路で、手すりと照明が並ぶ
+メルカリスタジアム（カシマ）	/place	図や空中写真から計測	maps.gsi.go.jp		航空写真2枚の白線に、105×68 のピッチを当てた。facing は、+x（北のゴール）の向き。真北から時計回りの度。
+メルカリスタジアム（カシマ）	/dims/row_depth	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		段の奥行。写真12枚に椅子の列を重ねて解くと 0.792±0.012。
+メルカリスタジアム（カシマ）	/dims/chair_width	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		席の間隔。通路の間 5.44 m に 11 席。通路の間隔は写真で 6.41 m、1区画の席の数は写真で数え、座席図の番号と合う。
+メルカリスタジアム（カシマ）	/dims/corner_chair	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		下の層の隅の、端の面の席の間隔。面の長さを、写真で数えた席の数で割った。
+メルカリスタジアム（カシマ）	/dims/aisle	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		縦の通路の幅。通路をはさむ椅子どうしの真ん中の間は、写真で 1.00 m 余分に空く。
+メルカリスタジアム（カシマ）	/dims/chair_from_edge	推定	このサイト		段の前の縁から、席の真ん中（目の位置）まで。奥行 0.8 の段の、ふつうの椅子の位置。写真では椅子の背の上の縁しか見えず、座る人の目の前後の位置は写っていないので、推定のまま。背の上の縁は、写真で段の前の縁から約 0.73 m 後ろ。
+メルカリスタジアム（カシマ）	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。ほかのスタジアムと同じ仮の値。人の体の寸法で、写真には写っていない。
+メルカリスタジアム（カシマ）	/dims/front_wall_top	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		下の層の前の壁の上端（芝から）。4つのスタンドで同じとする。メインは写真2枚でのずれの真ん中は +0.00 m、南は写真9枚でのずれの真ん中は +0.00 m、北は写真2枚でのずれの真ん中は -0.11 m。
+メルカリスタジアム（カシマ）	/dims/front_walk_floor	推定	このサイト		前の壁と1列目の間の、平らな通路の床（芝から）。メインの通路を、壁の上端より低い平らな床として置いた推定。
+メルカリスタジアム（カシマ）	/dims/lower_floor	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		下の層の1列目の段の床の高さ（芝から）。4つのスタンドで同じとする。椅子の背の上（床から約 0.7 m）を写真に重ねた。段の縁の、写真11枚でのずれの真ん中は +0.00 m。
+メルカリスタジアム（カシマ）	/dims/lower_front_rise	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		下の層の、横の通路より前（1〜13列）の1段の高さ。写真で 0.402±0.002。
+メルカリスタジアム（カシマ）	/dims/lower_back_floor	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		下の層の14列目の段の床の高さ（芝から）。椅子の背の上（床から約 0.7 m）を写真に重ねた。
+メルカリスタジアム（カシマ）	/dims/lower_back_rise	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		下の層の、横の通路より後ろ（14列から）の1段の高さ。写真で 0.451±0.001。
+メルカリスタジアム（カシマ）	/dims/corner_floor	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		下の層の隅の1列目の床。下は通路の口なので高い。隅の段の縁の、写真3枚でのずれの真ん中は +0.00 m。
+メルカリスタジアム（カシマ）	/dims/corner_front_rise	図と写真から（一部は推定）	commons.wikimedia.org、maps.gsi.go.jp		隅の1〜5列の1段の高さ。ほかのスタンドの前の列と同じとした。
+メルカリスタジアム（カシマ）	/dims/corner_back_floor	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		隅の6列目の床。隅の段の縁の、写真3枚でのずれの真ん中は +0.00 m。
+メルカリスタジアム（カシマ）	/dims/corner_back_rise	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		隅の6〜11列の1段の高さ。まっすぐなスタンドの後ろの列（写真で 0.451±0.001）とほぼ同じ。
+メルカリスタジアム（カシマ）	/dims/executive_raise	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		エグゼクティブシートの床が、同じ列のふつうの段より高い分。椅子の背は高いが、床の段は続いている。椅子の写真5枚でのずれの真ん中は +0.13 m。
+メルカリスタジアム（カシマ）	/dims/upper_edge	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		上の層の、前の壁の外の面から1列目の段の前の縁まで。上の層の椅子の列の、写真12枚でのずれの真ん中は +0.00 m、横の通路の床は写真4枚でのずれの真ん中は +0.01 m。
+メルカリスタジアム（カシマ）	/dims/upper_first_depth	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		上の層の1列目の段の奥行。上の層の椅子の列の、写真12枚でのずれの真ん中は +0.00 m、横の通路の床は写真4枚でのずれの真ん中は +0.01 m。
+メルカリスタジアム（カシマ）	/dims/upper_walk	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		上の層の、3列目と4列目の間の横の通路の幅。上の層の椅子の列の、写真12枚でのずれの真ん中は +0.00 m、横の通路の床は写真4枚でのずれの真ん中は +0.01 m。
+メルカリスタジアム（カシマ）	/dims/upper_wall_top	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		上の層の前の壁の、コンクリートの上端は芝から 20.1 m。写真12枚に重ねて高さを合わせた。この上にガラスの手すりが付く。
+メルカリスタジアム（カシマ）	/dims/upper_floor	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		上の層の1列目の床（芝から）。段の縁の、写真12枚でのずれの真ん中は +0.00 m。
+メルカリスタジアム（カシマ）	/dims/upper_back_floor	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		上の層の、横の通路より後ろの最初の列（4列目）の床。4列目からの椅子の列を写真に重ねた。3列目との差は 1.54 m。段の縁の、写真12枚でのずれの真ん中は +0.00 m。
+メルカリスタジアム（カシマ）	/dims/upper_rise	図と写真から（一部は推定）	commons.wikimedia.org、maps.gsi.go.jp		上の層の1段の高さ。段の縁の、写真12枚でのずれの真ん中は +0.00 m。1〜3列の間も同じとした。
+メルカリスタジアム（カシマ）	/lower	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		
+メルカリスタジアム（カシマ）	/upper	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		席の番号、出入口の文字、区画の数は、座席図の番号と並びから。前の壁は、角の丸い四角（straight は直線の半分の長さ、radius は隅の丸み）。線の位置は写真12枚に重ねて確かめた（縦の通路の横のずれの真ん中 0.00 m、口の横のずれ −0.10 m）。gates は、番号の小さい端から順に、出入口の文字（null は記者席・放送席で、売らない）と、区画の数。chairs は区画ごとの番号の数。aisles は、縦の通路の [前の端の s, 後ろの端の s, 後ろの端の d]。dividers は、通路の無い仕切りの前の端の s で、divider_gap は、そこから端の席まで。
+メルカリスタジアム（カシマ）	/shell/chairs	図と写真から（一部は推定）	commons.wikimedia.org、maps.gsi.go.jp		
+メルカリスタジアム（カシマ）	/shell/turf	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		ピッチの中央から、天然芝の端までの長さ [x, y]。空中写真の芝の色の変わり目を、白線を 105×68 とした縮尺で読んだ（メイン 38.7、バック 38.7〜38.9、南 57.5、北 57.3）。芝の外は、壁の足もとまで赤茶の土。
+メルカリスタジアム（カシマ）	/shell/roof	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		四半分の対称な形で書く。k は、ゴール裏の中央の骨が 0、メインとバックの中央の骨が 24。tips は骨の先の上の縁、ends は骨の外の端 [x, y, z]。k の表 [[k の並び], [値の並び], …] は、間をまっすぐにつなぐ。柱と節の表の2つの値は、骨の外の端からピッチの側への長さと、骨の先からの高さの差。s は、骨の先から外への長さ（m）。r は骨の番号（北の中央が 0、東まわりに増える。西は負）。 先は新しい写真12枚で、外の端は空中写真の影の無い縁で決めた（±0.4 m）。
+メルカリスタジアム（カシマ）	/shell/roof/skin	推定	commons.wikimedia.org、maps.gsi.go.jp		日を通す割合。材料の資料が無いので推定。南の板は 0.04、白い膜は 0.03。下から見上げると板が明るいのは、板の全体が光って見えるためで、影の濃さとは別。slats は、弧の間（gap）の中の桟の数で、弧の所の桟は、twin だけ離れた二重の線。threads は弧の中の、骨に沿った筋の割合
+メルカリスタジアム（カシマ）	/shell/roof/gear	推定	このサイト		最後列の後ろに立つ物。数は骨の番号。speakers は [x, y, 中が塞がった箱か]。antennas は [真ん中の骨の番号, 台の数]。高さは、最後列の後ろの壁の上の縁から（推定を含む）
+メルカリスタジアム（カシマ）	/shell/stands	写真から	maps.gsi.go.jp		s は、下の層のまっすぐなスタンドではピッチの中央から、隅では centre から、上の層では前の壁から外への長さ。u は座って左への長さ。z は芝からの高さ。床と段は席の表（dims）から計算し、ここには表に無い物だけを書く。
+メルカリスタジアム（カシマ）	/shell/stands/walks	写真から	commons.wikimedia.org		下の層の 13 と 14 列の間（s は 13 列の後ろの縁から 14 列の前の縁まで）は、13 列の床から1段ぶん上がった高さ。上の層は 3 列の床から1段ぶん上。front は、1列目の前の壁の裏の通路。back は、バックの車いすの場所。メインと違って、ピッチぎわは低い壁（wall）だけで、その奥が車いすの床、さらに奥の edge に、2列目の床まで垂直に上がる壁が立つ。floor は床の高さ、edge は奥の壁のピッチの中央からの長さで、金網の柵もここに立つ。wall の s は低い壁の、ピッチの側の面と裏の面。上の縁 top は、中央から flat までが水平で、end の [長さ, 高さ] まで真っすぐ下がる。ramp は、床が下がり始める所と、門の前の地面に着く所。curb は、低い壁の足もとの丸い縁石の奥行きと高さ。paved は、edge から奥へ、濃い灰の床が続く長さ。
+メルカリスタジアム（カシマ）	/shell/stands/aisle	写真から	commons.wikimedia.org		縦の通路の踏み段。列の前の縁から step 手前まで、高さは上がりの半分。end は、スタンドの端の通路の真ん中から袖の壁の内の面まで
+メルカリスタジアム（カシマ）	/shell/stands/landing_upper	写真から（一部は推定）	commons.wikimedia.org		縦の通路を下りきった、4列目の床の高さの踊り場。s は前の面。half は通路の真ん中から端まで。そこから横の通路へ、左右に treads 段で下りる。前の面 s は、高い枠の足がこの段に載る所とした。段の数と奥行きは推定
+メルカリスタジアム（カシマ）	/shell/stands/front_wall	写真から	commons.wikimedia.org		メインと両ゴール裏の、1列目の前の壁。上の段の面が s = lower.stands の wall。下の段は out だけピッチへ出て、その上の面 ledge が白い線に見える。ends は壁の内の面の端の u（side はメインの ±、goal は北。南は符号が逆）。端から先は斜めの壁（gate_corner_flank）。バックだけは形が違い、walks の front.back にある
+メルカリスタジアム（カシマ）	/shell/stands/flank	写真から	commons.wikimedia.org		スタンドの両端の袖の壁。上の縁は、列の前の縁をつないだ線の above 上。横の通路の所で1度折れ、14 列の前の縁から after の所で up だけ上がり、flat で水平になる。inner は内の面の u
+メルカリスタジアム（カシマ）	/shell/stands/back_wall	写真から	commons.wikimedia.org		29 列の後ろの低い壁。壁の前に、1段上がった細い床 floor がある。メインの中央（u ±38.4 の内）は、同じ s で、部屋の下の壁の足もと 15.1 まで
+メルカリスタジアム（カシマ）	/shell/stands/corner	写真から	commons.wikimedia.org		right と left は、メイン・バックの側とゴール裏の側へ、面の端（0 度と 90 度）からはみ出す長さ。side は、6列目から後ろの、ゴール裏の側の袖の壁で、67.5 度の折れ目から off。その先が切れ目（side_corner_gap）で、踊り場 landing から外へ段が下りる。above は、段の前の縁をつないだ線から、コンクリートの上の縁まで（その上は柵）
+メルカリスタジアム（カシマ）	/shell/stands/mouth_lower	写真から	commons.wikimedia.org		出入口の口。真ん中は区画の真ん中（lower.stands の mouths）。s は 14 列の前の縁から、口の外の縁まで。top は両わきの壁の上の縁の、手前と奥の高さで、奥が後ろの壁の上の縁。head は後ろの壁の下の縁で、その下が暗い階段
+メルカリスタジアム（カシマ）	/shell/stands/mouth_upper	写真から	commons.wikimedia.org		上の層の口。幅は upper.mouths の spans（外の幅）。band は、後ろの壁の上の、手前へ出た縁の高さ
+メルカリスタジアム（カシマ）	/shell/stands/exec	写真から	commons.wikimedia.org		メインの中央、22 列の後ろ。22 列の後ろの縁から1段上がった通路 floor が wall の s まで続き、そこから壁が 25 列の床の高さ top まで立つ。縦の通路の所だけ壁が切れてへこみ、左右へ3段（4つの上がり）で上る。口（gate_main_vip）の側には段が無い。side は、中央の両端の壁
+メルカリスタジアム（カシマ）	/shell/stands/vip	写真から	commons.wikimedia.org		特別な席の間の口。u は ± の2つ。wide は外の幅。canopy はひさしの前の面の s と、下と上の高さ。head は奥の壁の下の縁
+メルカリスタジアム（カシマ）	/shell/stands/upper_wall	写真から	commons.wikimedia.org		上の層の前の壁の断面 [s, z]。上の縁の高さは dims の upper_wall_top。ends は、メインの中央で壁が切れる u（±）、led_ends は電光の帯が切れる u（±）。soffit は、メインの中央から北の中央までの [u, 天井の奥の端の s, その z]。back_soffit はバックの [s, z]。隅の開口（62.4〜67.6 と 89.5〜105）では、壁と柱の前まで続いて、通路の天井と同じ高さになる。
+メルカリスタジアム（カシマ）	/shell/stands/press	写真から	commons.wikimedia.org		記者席の段。偶数の列の前の縁から2列ぶんが1段で、床はその奇数の列の高さ。通路の幅の中は、ふつうの段と踏み段のまま
+メルカリスタジアム（カシマ）	/shell/stands/parapet	写真から	commons.wikimedia.org		上の層のいちばん後ろの、低い壁の内の面。line は、メインの中央から北の中央までの [u, s]。ほかの3つの四半分は、同じ形の裏返し。上の縁は、列の床の線（22.4 から 0.8 m ごとに 0.53）に、内の面で above を足した高さ。above はスタンドごと。隅は弧でなめらかにつなぐ
+メルカリスタジアム（カシマ）	/shell/stands/stairs_upper	写真から（一部は推定）	commons.wikimedia.org		隅の、後ろの扉へ下りる階段（upper.stairs）。戸と、その上の最後列の所の前の面（真ん中から左右へ cover m）は、写真では隣の低い小屋と同じ濃い灰色。戸の形は推定
+メルカリスタジアム（カシマ）	/shell/stands/main_wall	写真から	commons.wikimedia.org		メインの前の壁の開口。どれも ± の2つずつ。z は芝から
+メルカリスタジアム（カシマ）	/shell/stands/end_wall	写真から	commons.wikimedia.org		北の壁の y。南の箱は符号が逆、戸は南も同じ y
+メルカリスタジアム（カシマ）	/shell/rooms	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		長さは m。x、y を絶対値で書いた所は、4つの隅や左右で写して使う。s は上の層の前の壁から外への長さ。
+メルカリスタジアム（カシマ）	/shell/rooms/concourse/beyond	推定	このサイト		隅の小さなスタンドの後ろの、踊り場の段が下りる先の床。写真に写らないので推定
+メルカリスタジアム（カシマ）	/shell/rooms/concourse/stair	推定	このサイト		斜めの階段。上の層の隅の弧の、ゴール裏の側からの角度 turn（度）の間を上がる。南東だけ。新しい写真では骨組みまで見分けられず、位置と形は推定
+メルカリスタジアム（カシマ）	/shell/rooms/corner/strut	推定	このサイト		3本目の柱の奥の、細いΛ形の枠と、その後ろの暗い柱（pier）。u は3本目の柱から4本目へ、deep は枠の線から外へ。奥行きと足もとと、南の2つの隅のΛ形は推定。
+メルカリスタジアム（カシマ）	/shell/rooms/outside	推定	このサイト		客席の外。canopy は木の頭の面 [上の層の前の壁からの長さ, 高さ, でこぼこ]。rings は、細かい3Dで木の列を立てる s、tooth は、列の手前の面が立ち上がる高さ（木の高さに対する割合と上限）と奥行き。blue は、北西の、遠い青灰色の帯。hollows は、木の低い所の向き（度。+x から −y へ）と高さ（until まで、外へ行くほど低い）。1つ目は青灰色の帯の手前、2つ目は南東の隅の奥に空が見える所。どの長さと高さも推定
+メルカリスタジアム（カシマ）	/shell/rails	図と写真から	commons.wikimedia.org、maps.gsi.go.jp		長さは m。high は足もとからの高さ、gap は柱の間隔、thick は管の太さ、bend は端の丸み。足もとは、席の表と shell.stands の床・壁の上の縁から計算し、ここには書かない。u と s は pen.js の面と同じ。
+メルカリスタジアム（カシマ）	/shell/rails/front	写真から	commons.wikimedia.org		main は1列目の前の壁の上に立つ。on は壁の面（または壁の内の面）から後ろへの長さ。goal は1列目の段の前の縁に立つ。mesh は shell.stands の walks.front.back.edge に立ち、足もとは2列目の床。棒の上は足もとから 0.80、柱の間は区画の6分の1の 1.067、筒は 0.49 おき、板は床から 0.16 まで。板は席の側が白く、ピッチの側は暗い。柱は壁の前の面を down だけ下り、丸い板で留まる。chair は、車いすの場所の低い壁（shell.stands の walks.front.back.wall）の裏の面に、丸い板で留めた手すり。棒は壁の上の縁から high 上、柱の下の端は low 下。chair の mark は、床の白い線と、線と線の間の番号（s と tall は、壁の内の面から字の頭までの長さと、字の高さ）
+メルカリスタジアム（カシマ）	/shell/rails/walk	写真から	commons.wikimedia.org		front は 13 列の後ろの縁の後ろで、通路の床から。back は 14 列の床の前の縁に立つ。
+メルカリスタジアム（カシマ）	/shell/rails/slope	写真から（一部は推定）	commons.wikimedia.org		[スタンド, u, 上の端の列]。通路の真ん中を、1列目から横の通路を越えて続く。high は推定
+メルカリスタジアム（カシマ）	/shell/rails/mouth	写真から	commons.wikimedia.org		壁の上の縁から high 上。board は通路の床から
+メルカリスタジアム（カシマ）	/shell/rails/box	写真から（一部は推定）	commons.wikimedia.org		rail_hydrant_box。at は [スタンド, 真ん中の u]。size は幅・奥行・高さ。南のうち2つは、北と同じ並びとみた推定
+メルカリスタジアム（カシマ）	/shell/rails/exec	写真から	commons.wikimedia.org		壁の上の縁から。縦の通路では切る。side は通路の真ん中に立つ斜めの板で、写真に写る2か所だけ
+メルカリスタジアム（カシマ）	/shell/rails/green	写真から	commons.wikimedia.org		最後の列の床から。
+メルカリスタジアム（カシマ）	/shell/rails/rooms	写真から	commons.wikimedia.org		seat_box_front。29 列の床から
+メルカリスタジアム（カシマ）	/shell/rails/flank	写真から	commons.wikimedia.org		袖の壁の笠木の上から。fence は、ゴール裏の側の、横の通路より前だけの縦格子
+メルカリスタジアム（カシマ）	/shell/rails/corner	写真から	commons.wikimedia.org		front は前の壁の上の縁から、panel は6列目の前の、横の通路の床から、side は袖の壁の上から
+メルカリスタジアム（カシマ）	/shell/rails/upper	写真から（一部は推定）	commons.wikimedia.org		front は1列目の床から、walk と guard は横の通路の床から、row4 は4列目の床から、loop は踏み段の床から。loop は通路の両側に2列おき。low_loop は、段の縁をまたいで立つ枠。rows は、またぐ縁の後ろの列で、4 は横の通路の前の縁。s と high は、その縁と、後ろの段の床から測る。row4 の柱は、4列目の床の下の立ち上がりの前の面に付き、drop だけ下で、大きさ foot の受けで留まる。guard の足は、踊り場から左右へ下りる段（shell.stands.landing_upper）の1段目に、斜めの棒の途中の柱は、枠から post の所の段に立つ。front の網は、写真ではほとんど透けない緑なので、eye 0.02 に対して wire を太くした。その下の sheet は、下がうっすら透ける、青緑がかった白い布で、下の端（hem）は濃い。weave は布の目の間と糸の太さ。管の太さ、布の目、札の大きさは推定
+メルカリスタジアム（カシマ）	/shell/rails/press	推定	このサイト		写真では細くて見分けられない。高さは、机の板の上に出る位置とした推定
+メルカリスタジアム（カシマ）	/shell/rails/tag	写真から	commons.wikimedia.org		踏み段の前の面に付く、列の札。字は描かない。下の層は縦に細い
+メルカリスタジアム（カシマ）	/shell/rails/boards	写真から	commons.wikimedia.org		無地の白。広告の字とロゴは描かない。back は、バックの金網の下の壁に掛かる
+メルカリスタジアム（カシマ）	/shell/rails/lights	写真から（一部は推定）	commons.wikimedia.org		wall_upper_downlight。at は灯りの下の面の真ん中 [x, y, z]、dir は光の向き。size は上の幅・下の幅・高さ。まっすぐな所は約 6.4 m おき、弧に入るとつまり、隅の丸い柱の並び（4本）の上には無い。写真に重ねると 0.2〜0.6 m ずれる所があり、位置は推定を含む。南とメインは、北とバックと同じ並びとした。
+メルカリスタジアム（カシマ）	/parts/seat_shell	写真から	commons.wikimedia.org		下の層の樹脂の椅子（A型）。メインとバックの両端、北、南、隅
+メルカリスタジアム（カシマ）	/parts/seat_shell_leg	写真から（一部は推定）	commons.wikimedia.org		樹脂の椅子の下の、濃い灰色の細い曲がった脚2本。 脚の間隔 0.11 と太さは推定。白・青・藤の椅子の脚は影に沈むので、同じ物とした
+メルカリスタジアム（カシマ）	/parts/seat_tipup	写真から	commons.wikimedia.org		メインとバックの真ん中6区画の、座が跳ね上がる濃い赤の椅子（B型）
+メルカリスタジアム（カシマ）	/parts/seat_upper	写真から	commons.wikimedia.org		上の層の灰白の椅子
+メルカリスタジアム（カシマ）	/parts/seat_executive	写真から	commons.wikimedia.org		メインの下の層の後ろの、背の高い濃い赤の椅子。来賓席の選べない椅子も同じ形
+メルカリスタジアム（カシマ）	/parts/seat_box_row	写真から	commons.wikimedia.org		バックの真ん中の部屋の前の、赤い椅子の1列（選べない）
+メルカリスタジアム（カシマ）	/parts/seat_press_rear	写真から	commons.wikimedia.org		記者席の外側と後ろに、離れて並ぶ灰白の椅子（選べない）
+メルカリスタジアム（カシマ）	/parts/seat_replaced	写真から	commons.wikimedia.org		1席だけ色の違う、取り替えた椅子
+メルカリスタジアム（カシマ）	/parts/seat_text_kashima	写真から	commons.wikimedia.org		バックの下の層の、白い字 KASHIMA の椅子
+メルカリスタジアム（カシマ）	/parts/seat_text_ibaraki	写真から	commons.wikimedia.org		バックの上の層の、赤い字 IBARAKI の椅子
+メルカリスタジアム（カシマ）	/parts/step_press	写真から（一部は推定）	commons.wikimedia.org		記者席の段。奥行がふつうの段2つぶん。 床の高さは、2つのうち後ろの列の床と同じとした
+メルカリスタジアム（カシマ）	/parts/seat_wheelchair_floor	写真から	commons.wikimedia.org		バックの、低い壁と金網の下の壁の間の、車いすの場所の床。両端は、門の前の地面まで下りる坂。 高さ z 1.05。坂は中央から 51.5 m で始まり、63.6 m で地面に着く
+メルカリスタジアム（カシマ）	/parts/step_tier_lower	写真から	commons.wikimedia.org		下の層の客席の段（コンクリート）
+メルカリスタジアム（カシマ）	/parts/step_tier_corner	写真から	commons.wikimedia.org		隅の小さなスタンドの段と横の通路
+メルカリスタジアム（カシマ）	/parts/step_aisle_lower	写真から	commons.wikimedia.org		下の層の縦の通路の踏み段。1列に2段ぶん。 踏み段の高さは、1列の上がりの半分とした
+メルカリスタジアム（カシマ）	/parts/step_walk_lower	写真から	commons.wikimedia.org		下の層の、13列目と14列目の間の横の通路と、いちばん後ろの細い床。 床は、13列の床から1段ぶん上がった高さ
+メルカリスタジアム（カシマ）	/parts/step_walk_upper	写真から	commons.wikimedia.org		上の層の、3列目と4列目の間の横の通路
+メルカリスタジアム（カシマ）	/parts/wall_upper_cap	写真から	commons.wikimedia.org		上の層の前の壁の、いちばん上の前へふくらんだコンクリートの縁。一周。上の縁 z 20.1
+メルカリスタジアム（カシマ）	/parts/wall_upper_led	写真から	commons.wikimedia.org		縁の下の黒い電光の帯。消えた姿。一周し、メイン中央の x ±31 の内側だけ切れる
+メルカリスタジアム（カシマ）	/parts/wall_upper_foot	写真から	commons.wikimedia.org		電光の帯の下の、細い明るい縁
+メルカリスタジアム（カシマ）	/parts/wall_upper_soffit	写真から	commons.wikimedia.org		縁の下から奥へ下がる天井。奥行き 3 m、板張り。 隅の開口では、壁と柱の前（s 5.6、z 17.42）まで続く
+メルカリスタジアム（カシマ）	/parts/wall_main_white_infill	写真から（一部は推定）	commons.wikimedia.org		メインの、電光の帯の端（x ±31.0）から x ±25.3 までの白い縦じまの板。2か所
+メルカリスタジアム（カシマ）	/parts/wall_lower_back	写真から	commons.wikimedia.org		下の層の最後列の後ろの低いコンクリートの壁。メイン、北、南（バックには無い）
+メルカリスタジアム（カシマ）	/parts/side_corner_seat_backwall	写真から	commons.wikimedia.org		隅の小さなスタンドの後ろの壁。4つ
+メルカリスタジアム（カシマ）	/parts/side_corner_seat_sidewall	写真から（一部は推定）	commons.wikimedia.org		隅の小さなスタンドの、ゴール裏側の袖の壁。4つ。 壁の下の、切れ目の中へ下りる所は見えないので、z 5 まで伸ばした
+メルカリスタジアム（カシマ）	/parts/side_stand_flank	写真から	commons.wikimedia.org		メイン、バック、北、南のスタンドの両端の、斜めの袖の壁。8枚
+メルカリスタジアム（カシマ）	/parts/side_corner_front_wall	写真から	commons.wikimedia.org		隅の小さなスタンドの、門の上の台形の前の壁。4枚
+メルカリスタジアム（カシマ）	/parts/wall_front_main	写真から	commons.wikimedia.org		メインの1列目の前の壁。2段。上の縁 z 1.88。 目地は 3.2 m と 1.3 m を交互にした
+メルカリスタジアム（カシマ）	/parts/wall_front_back	写真から	commons.wikimedia.org		車いすの場所の奥の、金網の柵の下の壁。車いすの床から、椅子のある段（2列目）の床まで垂直に上がる。 中央から 47.35 m、上の縁 z 2.2。両端は、通用口のわきの壁へ続く
+メルカリスタジアム（カシマ）	/parts/wall_front_north	写真から	commons.wikimedia.org		北の1列目の前の壁。上の縁 z 1.88
+メルカリスタジアム（カシマ）	/parts/wall_front_south	写真から	commons.wikimedia.org		南の1列目の前の壁。上の縁 z 1.88。 北と同じ高さ
+メルカリスタジアム（カシマ）	/parts/wall_end_box	写真から（一部は推定）	commons.wikimedia.org		ゴール裏の壁の看板のすぐ外に掛かった灰色の金属の箱と、隣の小さな箱。北は東寄り、南は西寄り。2つ
+メルカリスタジアム（カシマ）	/parts/wall_end_door	写真から（一部は推定）	commons.wikimedia.org		ゴール裏の壁の東寄りの、壁と同じ色の戸と黒いすき間。北と南に1つずつ
+メルカリスタジアム（カシマ）	/parts/wall_main_window	写真から（一部は推定）	commons.wikimedia.org		メインの前の壁の黒い横長の窓。片側14枚、合わせて28枚
+メルカリスタジアム（カシマ）	/parts/gate_main_side	写真から（一部は推定）	commons.wikimedia.org		メインの前の壁の引き戸の出入口と低い台。x ±36.6 の2か所
+メルカリスタジアム（カシマ）	/parts/gate_main_center	写真から（一部は推定）	commons.wikimedia.org		メイン中央の大きな黒い口。x ±1.5〜±6.0 の2つ。選手の出入口は北側
+メルカリスタジアム（カシマ）	/parts/gate_main_vip	写真から（一部は推定）	commons.wikimedia.org		特別な席の間の口。段の穴、両わきの斜めの壁、白いひさし、奥の壁と暗がり。2つ。 奥へ下りる段は見えないので、下の層のほかの口と同じとした
+メルカリスタジアム（カシマ）	/parts/wall_main_vip_front	写真から	commons.wikimedia.org		メインの中央の、22列の後ろの通路と特別な席の間の低い壁
+メルカリスタジアム（カシマ）	/parts/gate_mid_mouth	写真から（一部は推定）	commons.wikimedia.org		下の層の横通路の上の、客席の出入口の口。メイン6、バック6、北4、南4。 南のいちばん西の1つは写真の外で、左右対称とした。中の下りる段の数は推定
+メルカリスタジアム（カシマ）	/parts/gate_upper_mouth	写真から（一部は推定）	commons.wikimedia.org		上の層の横通路の上の、箱形にへこんだ出入口の口。バック6、メイン4、北4、南4。 南の4つ目は北と同じとした。中の下りる段の数は推定
+メルカリスタジアム（カシマ）	/parts/roof_back_parapet	写真から（一部は推定）	commons.wikimedia.org		上の層の最後列の後ろの低い灰色の壁。一周。上の柵は rail_upper_back。 上の縁の高さはスタンドごとに違う（バックが 0.45、南が 0.35、北とメインより低い）。隅でのつなぎ方は推定
+メルカリスタジアム（カシマ）	/parts/screen_side_steps	写真から	commons.wikimedia.org		画面の両脇と後ろの、椅子の無いむき出しの段
+メルカリスタジアム（カシマ）	/parts/step_upper_under	推定	このサイト		上の層の段の裏。口や隅のすき間から見える所をふさぐ面。 写真では暗くて見えない。床の線のすぐ下に、段に沿わせた。写真に写らないか、見分けられない。形と大きさは推定
+メルカリスタジアム（カシマ）	/parts/gate_mid_door	写真から	commons.wikimedia.org		下の層の口の奥の壁の、灰色の板
+メルカリスタジアム（カシマ）	/parts/gate_upper_panel	写真から	commons.wikimedia.org		上の層の口の奥の、白っぽい板
+メルカリスタジアム（カシマ）	/parts/gate_dark	推定	このサイト		出入口の口の奥の暗い面。 写真では黒くて中が見えない。奥行は推定。写真に写らないか、見分けられない。形と大きさは推定
+メルカリスタジアム（カシマ）	/parts/roof_membrane	写真から（一部は推定）	commons.wikimedia.org		一周する白い膜の屋根、弧80個（南の16個は roof_membrane_south）。 日を通す割合 0.03 は推定。材料の資料が無い
+メルカリスタジアム（カシマ）	/parts/roof_membrane_south	写真から（一部は推定）	commons.wikimedia.org		南のゴール裏だけの、透ける板と暗い格子の屋根、弧16個。 日を通す割合 0.04 は推定
+メルカリスタジアム（カシマ）	/parts/roof_front_arch	写真から	commons.wikimedia.org		先の縁の、2本の管のはしご形の弧、96個
+メルカリスタジアム（カシマ）	/parts/roof_stay_wires	写真から（一部は推定）	commons.wikimedia.org		膜の下の細い斜めの張り線
+メルカリスタジアム（カシマ）	/parts/roof_ribs	写真から	commons.wikimedia.org		谷ごとの灰色の鋼の骨、96本
+メルカリスタジアム（カシマ）	/parts/roof_rib_tips	写真から	commons.wikimedia.org		骨の先の明るい灰白の金具、96個
+メルカリスタジアム（カシマ）	/parts/roof_rear_ring	写真から	commons.wikimedia.org		膜の後ろの縁の弧と、骨の外の端をつないで一周する細い管と節
+メルカリスタジアム（カシマ）	/parts/roof_beam_side	写真から	commons.wikimedia.org		メイン・バックの細い横の梁と、縦の束、W形の斜め材（骨 14–15、21–22、26–27、33–34 の間）、東西2本
+メルカリスタジアム（カシマ）	/parts/mast_front	写真から	commons.wikimedia.org		ゴール裏と隅の、太い灰色の前の柱、54本（ピッチ側へ傾く）
+メルカリスタジアム（カシマ）	/parts/mast_rear	写真から	commons.wikimedia.org		ゴール裏と隅の、骨の外の端から下りる細めの後ろの柱、54本
+メルカリスタジアム（カシマ）	/parts/mast_short	写真から	commons.wikimedia.org		メイン・バックの、通路の頭の短い灰色の柱、42本
+メルカリスタジアム（カシマ）	/parts/mast_rear_side	写真から	commons.wikimedia.org		メイン・バックの、骨の外の端から下りる太い2色の柱、42本
+メルカリスタジアム（カシマ）	/parts/mast_outer_truss	写真から	commons.wikimedia.org		メイン・バックの最後列の後ろの、外の三角の骨組みと節（偶数の骨に、片側11）
+メルカリスタジアム（カシマ）	/parts/lamp_truss	写真から（一部は推定）	commons.wikimedia.org		照明の暗い紺灰色の骨組み、東西2本（骨±8〜±40）
+メルカリスタジアム（カシマ）	/parts/lamp_catwalk	写真から	commons.wikimedia.org		照明の骨組みの中の点検の通路（床と手すり）、2本
+メルカリスタジアム（カシマ）	/parts/lamp_floods	写真から（一部は推定）	commons.wikimedia.org		照明の灯りの光る面、2段、東西3まとまりずつ、468台（骨13.4〜17.7と30.3〜34.6には無い）。 1台ごとの照らす先だけは推定。上の段がピッチの向こう側、下の段が手前
+メルカリスタジアム（カシマ）	/parts/mast_flag_bars	写真から（一部は推定）	commons.wikimedia.org		バック中央の骨組みの下の、旗を吊る横の棒、5本
+メルカリスタジアム（カシマ）	/parts/screen_north	写真から	commons.wikimedia.org		北の大型画面、幅19.3×高さ9.7 m、1枚
+メルカリスタジアム（カシマ）	/parts/screen_frame	写真から	commons.wikimedia.org		大型画面の細い灰色の枠と、下の太い横材、2組
+メルカリスタジアム（カシマ）	/parts/screen_sign_north	写真から	commons.wikimedia.org		北の画面の下の白い看板、幅 26.7 m（広告は描かない）
+メルカリスタジアム（カシマ）	/parts/lamp_truss_net	写真から	commons.wikimedia.org		照明の骨組みの裏に張った細い線の網、東西
+メルカリスタジアム（カシマ）	/parts/mast_flag_hoists	写真から	commons.wikimedia.org		バック中央の骨組みの裏の、旗を上げ下げする細い縦の棒と滑車、5本
+メルカリスタジアム（カシマ）	/parts/lamp_truss_bars	写真から（一部は推定）	commons.wikimedia.org		照明の骨組みの縦の枠、手すりの横棒、奥の斜め材
+メルカリスタジアム（カシマ）	/parts/lamp_catwalk_rail	写真から（一部は推定）	commons.wikimedia.org		照明の骨組みの中の通路の、奥の側の手すり
+メルカリスタジアム（カシマ）	/parts/lamp_flood_boxes	写真から（一部は推定）	commons.wikimedia.org		照明の灯りの、光る面の後ろの箱、468台
+メルカリスタジアム（カシマ）	/parts/seat_box_front	写真から	commons.wikimedia.org		バック中央のボックス席の前の、低い壁。 29列目の後ろの縁。高さ 0.75
+メルカリスタジアム（カシマ）	/parts/seat_wheelchair_mark	写真から（一部は推定）	commons.wikimedia.org		車いすの場所の床の白い線。番号は seat_wheelchair_number。 線の間隔 0.9、長さ 1.05 は推定
+メルカリスタジアム（カシマ）	/parts/step_row_tag	写真から（一部は推定）	commons.wikimedia.org		踏み段の前の面の、小さな白い列の札。字は描かない。 字は描かない。大きさと、上の層で2列おきに付けたことは推定
+メルカリスタジアム（カシマ）	/parts/rail_front_main	写真から（一部は推定）	commons.wikimedia.org		メインの1列目の前の壁の上の、横棒2本の手すり。 写真では、1列目の段の縁ではなく、前の壁の上に立つ
+メルカリスタジアム（カシマ）	/parts/rail_wheelchair_front	写真から（一部は推定）	commons.wikimedia.org		バックの低い壁の、席の側の面に付く手すり。棒は壁の上の縁より 0.27 高く、柱の足もとは丸い板で壁に留まる。 棒は壁の上の縁より 0.25 高い。柱の間 1.067 は区画の6分の1。両端の坂に続くかは、写真で分からない
+メルカリスタジアム（カシマ）	/parts/rail_front_back_mesh	写真から（一部は推定）	commons.wikimedia.org		車いすの場所の奥の壁の上に立つ、金網の柵と、足もとの板。 足もとは2列目の床の前の端（y 47.35、z 2.2）。上の管まで 0.8、柱の間 1.067、板の高さ 0.15、柱が壁の前へ下りる長さ 0.35 は推定
+メルカリスタジアム（カシマ）	/parts/rail_front_back_cup	写真から（一部は推定）	commons.wikimedia.org		金網の柵に掛かる、茶色がかった灰の筒。 間隔 0.5 は推定
+メルカリスタジアム（カシマ）	/parts/rail_front_goal	写真から（一部は推定）	commons.wikimedia.org		ゴール裏の前の柵。下は薄い桃と灰の板、上は網、枠は赤。前の壁の上に灰の手すりも並ぶ。 板の色の並びは、写真の色の割合に合わせた作り物
+メルカリスタジアム（カシマ）	/parts/rail_walk_front	写真から（一部は推定）	commons.wikimedia.org		下の層の横の通路の、前の側の手すり。区画ごとに切れ、角が丸い。 床から 1.0
+メルカリスタジアム（カシマ）	/parts/rail_walk_back	写真から（一部は推定）	commons.wikimedia.org		下の層の横の通路の、14列目の前の手すり。 14列目の床から 0.8
+メルカリスタジアム（カシマ）	/parts/rail_aisle_slope	写真から（一部は推定）	commons.wikimedia.org		縦の通路の真ん中を、段に沿って上がる手すり。4本。 横の通路の所も切れずに続く。高さ 0.85 は推定
+メルカリスタジアム（カシマ）	/parts/rail_mouth_lower	写真から（一部は推定）	commons.wikimedia.org		下の層の口のまわりの、低い手すり
+メルカリスタジアム（カシマ）	/parts/rail_mouth_banner_box	写真から	commons.wikimedia.org		口の前の手すりに付く、白い横長の板
+メルカリスタジアム（カシマ）	/parts/rail_mouth_banner_rear	写真から	commons.wikimedia.org		その板の、客席の側の濃い青の面
+メルカリスタジアム（カシマ）	/parts/rail_hydrant_box	写真から（一部は推定）	commons.wikimedia.org		横の通路の手すりの後ろの、白い箱（消火栓）。 南の2つは、北と同じ並びとみた推定
+メルカリスタジアム（カシマ）	/parts/rail_executive_front	写真から	commons.wikimedia.org		メイン中央の後ろの席の前の、白い横長の板
+メルカリスタジアム（カシマ）	/parts/rail_executive_bar	写真から（一部は推定）	commons.wikimedia.org		その板の上の棒と柱、斜めの受け。 縦の通路の所で切れる
+メルカリスタジアム（カシマ）	/parts/rail_executive_side	写真から（一部は推定）	commons.wikimedia.org		メイン中央の後ろの席の、縦の通路に立つ低い板。 写真に写る2か所だけ
+メルカリスタジアム（カシマ）	/parts/rail_back_green	写真から	commons.wikimedia.org		バックのいちばん後ろの、緑の板。 床から 0.8。両端の区画だけ
+メルカリスタジアム（カシマ）	/parts/rail_end_wall	写真から（一部は推定）	commons.wikimedia.org		袖の壁の上の手すりと、ゴール裏の側の縦格子。門のわきの斜めの壁の上も、前の壁まで続く。 縦格子は8〜13列（±1列）
+メルカリスタジアム（カシマ）	/parts/rail_corner_front	写真から（一部は推定）	commons.wikimedia.org		隅の客席の前の壁の上の手すり
+メルカリスタジアム（カシマ）	/parts/rail_corner_panel	写真から	commons.wikimedia.org		隅の横の通路の手すりに付く、灰の板
+メルカリスタジアム（カシマ）	/parts/rail_corner_bar	写真から（一部は推定）	commons.wikimedia.org		隅の横の通路の手すりの棒と柱。 床から 1.05
+メルカリスタジアム（カシマ）	/parts/rail_upper_front_gate	写真から（一部は推定）	commons.wikimedia.org		縦の通路の正面だけ高い、細い逆U字の枠
+メルカリスタジアム（カシマ）	/parts/rail_upper_aisle_loop	写真から	commons.wikimedia.org		上の層の縦の通路の両側の、2列おきの逆U字の手すり
+メルカリスタジアム（カシマ）	/parts/rail_upper_walk_front	写真から	commons.wikimedia.org		上の層の横の通路の、前の側の手すり
+メルカリスタジアム（カシマ）	/parts/rail_upper_mouth_board	写真から	commons.wikimedia.org		口のある区画だけ、その手すりに付く白い板3枚
+メルカリスタジアム（カシマ）	/parts/rail_upper_aisle_guard	写真から（一部は推定）	commons.wikimedia.org		縦の通路を下りきった所に、通路をまたいで立つ高い枠。 足は、左右へ下りる段に立つ
+メルカリスタジアム（カシマ）	/parts/rail_upper_mouth	写真から（一部は推定）	commons.wikimedia.org		上の層の口のまわりの手すり
+メルカリスタジアム（カシマ）	/parts/wall_upper_glass	写真から	commons.wikimedia.org		上の層の前の手すりの、透ける板。 rails.js の clear に入れた
+メルカリスタジアム（カシマ）	/parts/wall_upper_downlight	写真から（一部は推定）	commons.wikimedia.org		上の層の床の裏の、下を向く白い灯り。 位置は、写真の白い点と天井の面の交わり。隅の丸い柱の並びの上には無い
+メルカリスタジアム（カシマ）	/parts/side_board_back_plate	写真から	commons.wikimedia.org		バックの金網の下の壁に掛かる、白い無地の看板。 広告の字とロゴは描かない
+メルカリスタジアム（カシマ）	/parts/rail_press_front	推定	このサイト		記者席のいちばん前の机の前の、細い手すり。 2012年の夜の1枚だけ。写真に写らないか、見分けられない。形と大きさは推定
+メルカリスタジアム（カシマ）	/parts/seat_comfortable_seat	写真から（一部は推定）	commons.wikimedia.org		バックの後ろの帯の、黒いクッションと木の肘の椅子（1人用と2人用）。 数と並び、椅子どうしのすき間は推定
+メルカリスタジアム（カシマ）	/parts/seat_comfortable_screen	写真から	commons.wikimedia.org		ゆったり席の前の、6枚1組の白い仕切り板。 高さ z 14.7〜15.3。1列5枚
+メルカリスタジアム（カシマ）	/parts/seat_press_desk	写真から	commons.wikimedia.org		上の層のメインの真ん中の、記者席の、前に白い板の付いた長い机。 机の数は日によって違う。多い日に合わせた
+メルカリスタジアム（カシマ）	/parts/seat_press_chair	推定	このサイト		記者席の机の後ろの黒い椅子。 机の板に隠れて、脚と、すき間の黒い影しか見えない。ふつうの椅子の大きさとした。写真に写らないか、見分けられない。形と大きさは推定
+メルカリスタジアム（カシマ）	/parts/seat_press_box	写真から（一部は推定）	commons.wikimedia.org		記者席の段の前の面に並ぶ、白い小さな箱
+メルカリスタジアム（カシマ）	/parts/wall_main_panel	写真から（一部は推定）	commons.wikimedia.org		メインのコンコース奥の、明るい灰色の板の壁。左右2枚
+メルカリスタジアム（カシマ）	/parts/wall_end_dark	写真から（一部は推定）	commons.wikimedia.org		北と南のコンコース奥の、明るい所と暗い所が入れ替わる壁。 明るい板は片側1枚（|y| 19.2〜25.6）
+メルカリスタジアム（カシマ）	/parts/side_concourse_column	写真から	commons.wikimedia.org		コンコースの端の丸いコンクリートの柱。バック6本、北と南に6本ずつ。 いちばんゴール裏の側の1本は (91.6, 48.9)。ほかは等しい間隔
+メルカリスタジアム（カシマ）	/parts/side_corner_column	写真から	commons.wikimedia.org		四隅の2段の枠の、丸いコンクリートの柱。1つの隅に5本、合わせて20本
+メルカリスタジアム（カシマ）	/parts/side_corner_blank	写真から	commons.wikimedia.org		四隅の、メインかバックに近い1間をふさぐ灰色の板と腰壁。上下2段
+メルカリスタジアム（カシマ）	/parts/room_corner_window	写真から（一部は推定）	commons.wikimedia.org		北西と南西の隅の上の段の、窓の付いた箱。1つの隅に3つ、合わせて6つ
+メルカリスタジアム（カシマ）	/parts/side_corner_open	写真から	commons.wikimedia.org		四隅の素通しの開口。東の隅の上の段3間ずつと、四隅の下の段3間ずつ
+メルカリスタジアム（カシマ）	/parts/side_corner_ladder	写真から（一部は推定）	commons.wikimedia.org		隅の柱に付いた縦の配管。北西はメイン寄り、南東はゴール裏寄りの柱に1本ずつ
+メルカリスタジアム（カシマ）	/parts/side_corner_pier_back	写真から	commons.wikimedia.org		隅の柱列とメイン・バックの建物をつなぐ、四角いコンクリートの壁と梁。 枠の両端から外へ伸びる壁
+メルカリスタジアム（カシマ）	/parts/side_corner_locker	写真から（一部は推定）	commons.wikimedia.org		隅の柱の列のすぐ外の、白や灰色の四角い物（室外機）。 柱の列のすぐ外に置いた
+メルカリスタジアム（カシマ）	/parts/gate_corner_opening	写真から（一部は推定）	commons.wikimedia.org		四隅の、小さなスタンドの下の通用口。幅 3.7 m、高さ 3.6 m。 位置は、客席の部品のそでの壁に合わせた
+メルカリスタジアム（カシマ）	/parts/gate_corner_flank	写真から（一部は推定）	commons.wikimedia.org		通用口のわきの、折れて奥へ上がる壁と手すり。西の2つの隅は両わき、東の2つの隅は、ゴール裏の側だけ
+メルカリスタジアム（カシマ）	/parts/room_bench_long	写真から	commons.wikimedia.org		屋根つきの長いベンチ。8間、2つ
+メルカリスタジアム（カシマ）	/parts/room_bench_short	写真から	commons.wikimedia.org		同じ作りの2間の短いベンチ。2つ
+メルカリスタジアム（カシマ）	/parts/room_main_box	写真から	commons.wikimedia.org		メイン中央の、上の層の前の白い箱（放送・記録の部屋）。x ±19.2、斜め面で ±25.3 まで
+メルカリスタジアム（カシマ）	/parts/room_main_box_window	写真から（一部は推定）	commons.wikimedia.org		白い箱の窓の帯のガラス。3組
+メルカリスタジアム（カシマ）	/parts/room_main_glass	写真から（一部は推定）	commons.wikimedia.org		白い箱の下の、下の層の後ろのガラスの部屋の列。x −38.5〜+38.4
+メルカリスタジアム（カシマ）	/parts/room_main_vip_wall	写真から	commons.wikimedia.org		ガラスの部屋の下の、明るいコンクリートの帯
+メルカリスタジアム（カシマ）	/parts/room_main_camera_deck	写真から（一部は推定）	commons.wikimedia.org		机の席のいちばん上の、カメラを置く白い壁の台
+メルカリスタジアム（カシマ）	/parts/side_turf_margin	写真から	commons.wikimedia.org		白線の外の芝。端はメイン y −38.7、バック y +38.8、北と南 x ±57.4
+メルカリスタジアム（カシマ）	/parts/side_clay	写真から	commons.wikimedia.org		芝の外の赤茶の帯。壁の足もとまで一周
+メルカリスタジアム（カシマ）	/parts/side_clay_white_dash	写真から	commons.wikimedia.org		メインの前の白い点線（ベンチの範囲の印）。 形は長方形とした
+メルカリスタジアム（カシマ）	/parts/side_clay_lid	推定	commons.wikimedia.org		赤土の南東の角の近くにある丸いふた2つ。形と大きさは推定。
+メルカリスタジアム（カシマ）	/parts/side_board_back_led	写真から	commons.wikimedia.org		バックの芝のすぐ外の黒い電光の板。x −51.5〜+51.1
+メルカリスタジアム（カシマ）	/parts/side_board_back_strip	写真から	commons.wikimedia.org		バックの低い壁の前の、細い電光の板。 x −47.8〜47.6、z 0.5〜1.48。広告の字とロゴは描かない
+メルカリスタジアム（カシマ）	/parts/side_board_goal_low	写真から	commons.wikimedia.org		ゴールの後ろの白い低い看板。北と南に1列ずつ
+メルカリスタジアム（カシマ）	/parts/far_corner_woods	写真から（一部は推定）	commons.wikimedia.org		四隅の開口とコンコースの端から見える、木の茂った低い丘。 木までの長さと高さは推定。開口の奥に空だけが写る向きに合わせた
+メルカリスタジアム（カシマ）	/parts/side_corner_strut	写真から（一部は推定）	commons.wikimedia.org		四隅の下の段の開口の奥の、細いΛ形の枠。北西・南西・南東に1組ずつ。 奥行きは推定。北東は、開口の奥に空だけが写るので作らない
+メルカリスタジアム（カシマ）	/parts/side_concourse_floor	写真から	commons.wikimedia.org		上の層の下の通路の床
+メルカリスタジアム（カシマ）	/parts/side_concourse_edge	写真から	commons.wikimedia.org		通路の床の縁と、低い立ち上がり
+メルカリスタジアム（カシマ）	/parts/side_concourse_ceiling	写真から	commons.wikimedia.org		通路の天井と、外の縁の下がり梁。 バックの両端だけ、梁の下の端が低い（z 16.48）。手前の端（s 5.6）より前は wall_upper_soffit
+メルカリスタジアム（カシマ）	/parts/side_concourse_wall	写真から（一部は推定）	commons.wikimedia.org		通路の外の線に立つ暗い壁と柱、部屋との境の壁、東の隅の外の暗い壁。 東の隅の外の壁の、上の端と奥行きは推定
+メルカリスタジアム（カシマ）	/parts/wall_end_pale	写真から（一部は推定）	commons.wikimedia.org		北と南の奥の壁の、明るい板
+メルカリスタジアム（カシマ）	/parts/wall_end_recess	写真から（一部は推定）	commons.wikimedia.org		北と南の奥の壁の、へこんだ暗い所
+メルカリスタジアム（カシマ）	/parts/seat_comfortable_red_back	写真から	commons.wikimedia.org		白い仕切り板の後ろの、赤い背の列
+メルカリスタジアム（カシマ）	/parts/room_main_wall	写真から（一部は推定）	commons.wikimedia.org		ガラスの部屋の列の間の、白い壁
+メルカリスタジアム（カシマ）	/parts/room_main_box_bright	写真から（一部は推定）	commons.wikimedia.org		白い箱の窓の、明るいガラス
+メルカリスタジアム（カシマ）	/parts/room_main_camera_roof	写真から	commons.wikimedia.org		カメラの台の上の黒い覆い
+メルカリスタジアム（カシマ）	/parts/room_bench_roof	写真から	commons.wikimedia.org		ベンチの、透ける屋根
+メルカリスタジアム（カシマ）	/parts/room_bench_wood	写真から	commons.wikimedia.org		ベンチの後ろの、木の板の帯
+メルカリスタジアム（カシマ）	/parts/side_corner_locker_base	写真から（一部は推定）	commons.wikimedia.org		四角い物の下の、コンクリートの台
+メルカリスタジアム（カシマ）	/parts/gate_corner_floor	写真から（一部は推定）	commons.wikimedia.org		門の前から奥までの床と、隅の小さなスタンドの後ろの床。 スタンドの後ろの床の高さは、写真に写らないので推定
+メルカリスタジアム（カシマ）	/parts/far_ground	推定	このサイト		建物の足もとの、外の地面。 写真に写らない。高さはピッチと同じ、色は舗装の灰色とした。写真に写らないか、見分けられない。形と大きさは推定
+メルカリスタジアム（カシマ）	/parts/room_main_frame	写真から（一部は推定）	commons.wikimedia.org		ガラスの部屋の窓の枠
+メルカリスタジアム（カシマ）	/parts/room_main_box_frame	写真から（一部は推定）	commons.wikimedia.org		白い箱の窓の枠と、板の継ぎ目
+メルカリスタジアム（カシマ）	/parts/room_main_camera_rail	写真から（一部は推定）	commons.wikimedia.org		カメラの台の手すり
+メルカリスタジアム（カシマ）	/parts/room_bench_frame	写真から（一部は推定）	commons.wikimedia.org		ベンチの白い枠と、長椅子の脚
+メルカリスタジアム（カシマ）	/parts/room_corner_window_frame	写真から（一部は推定）	commons.wikimedia.org		隅の箱の窓の白い枠
+メルカリスタジアム（カシマ）	/parts/side_corner_rail	写真から（一部は推定）	commons.wikimedia.org		隅の開口の細い手すり
+メルカリスタジアム（カシマ）	/parts/side_board_legs	推定	このサイト		看板の裏の支え。 裏は写真に写らない。ふつうの看板の支えの形とした。写真に写らないか、見分けられない。形と大きさは推定
+メルカリスタジアム（カシマ）	/parts/step_riser_upper	写真から	commons.wikimedia.org		上の層の横の通路の奥の、4列目の床までの立ち上がり。 上の 0.17 m が床の板の厚みで、その下に細い目地が通る
+メルカリスタジアム（カシマ）	/parts/step_landing_upper	写真から（一部は推定）	commons.wikimedia.org		上の層の縦の通路を下りた所の踊り場と、横の通路へ左右に下りる段。 段は左右に6つの上がり。奥行き 0.5 m と段の形は推定。ほとんどが椅子の後ろに隠れる
+メルカリスタジアム（カシマ）	/parts/gate_upper_door	写真から（一部は推定）	commons.wikimedia.org		上の層の隅の、後ろへ下りる階段の先の戸と、その上の濃い灰色の面。 椅子の抜けた所が、濃い灰色の面に見える。戸は椅子に隠れるので、色だけ同じにした
+メルカリスタジアム（カシマ）	/parts/step_front_back	写真から	commons.wikimedia.org		バックの2列目の足もとの床（椅子と金網の柵の間）。 奥行き 1.0。継ぎ目の無い濃い灰
+メルカリスタジアム（カシマ）	/parts/wall_front_back_inner	写真から（一部は推定）	commons.wikimedia.org		バックの低い壁の、席の側の面。 茶色がかった灰。車いすの床から 0.38
+メルカリスタジアム（カシマ）	/parts/wall_front_back_top	写真から	commons.wikimedia.org		バックの低い壁の、水平な所の上の面。 濃い灰
+メルカリスタジアム（カシマ）	/parts/step_aisle_upper_end	写真から（一部は推定）	commons.wikimedia.org		上の層の縦の通路の、椅子が終わる所から後ろの壁までの、段の無い濃い灰の面。 短い柱の足もとで踏み段が終わる。傾きは客席の段と同じとした
+メルカリスタジアム（カシマ）	/parts/seat_shell_cup	写真から（一部は推定）	commons.wikimedia.org		A型の椅子の背の裏の右下に付く、黒い筒の飲み物入れ。1席に1つ。 大きさは推定。白・青・藤の椅子（北・南・隅）は、裏から撮った写真が無いので、付いていると推定
+メルカリスタジアム（カシマ）	/parts/wall_front_back_low	写真から	commons.wikimedia.org		バックのピッチの側の、低い壁の前の面。上の縁は中央から 52 m まで z 1.43 の水平で、その先は門の手前（62.4 m、z 0.15）まで真っすぐ下がる。下がる所は、壁の上の面も同じ色。 ピッチの側の面は中央から 44.19 m、裏の面は 44.42 m
+メルカリスタジアム（カシマ）	/parts/side_board_back_strip_top	写真から	commons.wikimedia.org		バックの細い電光の板の、灰色の上の面
 豊田スタジアム	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。ほかのスタジアムと同じ値。写真には人が写っておらず、撮った人の姿勢も分からないので、写真からは決められない。
 豊田スタジアム	/shell/chairs	写真から（一部は推定）	commons.wikimedia.org		
 豊田スタジアム	/shell/roof	写真から	commons.wikimedia.org		x と y はピッチの中央からの絶対値（m）、z はピッチの面から。メインとバック、南と北は鏡に映した同じ形で、片側にだけある物は、その節に書く。高さの誤差は ±0.5 m。

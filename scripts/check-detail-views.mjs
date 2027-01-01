@@ -33,7 +33,7 @@ for (const load of Object.values(stadiums)) {
   }
 }
 finish(data, [target])
-for (const id of [target, 'toyota']) {
+for (const id of [target, 'toyota', 'kokuritsu']) {
   assert.throws(() => finish(data.filter(s => s.id !== id || s.key !== 'roof'), [target]), /撮影が不足/)
 }
 if (other) assert.throws(() => finish(data, [target, other]), /全て変更前と同じ/)

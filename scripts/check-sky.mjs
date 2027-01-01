@@ -60,5 +60,9 @@ for (let n = 0; n < checked; n++) {
 report('屋根の答えが、じかに引いた線と 98% 以上合う', leaks.length > checked * 0.02 ? [share(leaks.length, checked), ...leaks] : [], `${checked} 席のうち ${share(leaks.length, checked)}。${words.map((word, i) => `${word} ${(roofs[i] / checked * 100).toFixed(0)}%`).join('、')}`)
 for (const text of leaks.slice(0, most(leaks.length))) console.log('  ' + text)
 
-
+if (id === 'kokuritsu') {
+  const seen = { 131: 24, 134: 24, 137: 24, 139: 24, 142: 0, 144: 0, 237: 8, 238: 9, 239: 8, 240: 8, 241: 9, 242: 8, 243: 8, 244: 6, 245: 4, 246: 3, 247: 0, 250: 0, 253: 0 }, sun = sunAt('2022-06-25', 924, place)
+  const read = Object.entries(seen).map(([block, last]) => { const rows = stadium.rows(block, 0.5), first = rows.findIndex(row => !sunny(table, { block, row, t: 0.5 }, sun)); return { block, last, said: first < 0 ? rows.at(-1) : first ? rows[first - 1] : 0 } })
+  report('写真に写った日なたの列と、1列より大きく違わない', read.filter(r => Math.abs(r.said - r.last) > 1).map(r => `${r.block}ブロックは${r.last}列目までのはずが、${r.said}列目まで`), `${read.length} ブロック`)
+}
 finish()

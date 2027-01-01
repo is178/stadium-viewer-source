@@ -1,0 +1,1199 @@
+{
+ "dims": {
+  "pitch_length": {
+   "value": 105
+  },
+  "pitch_width": {
+   "value": 68
+  },
+  "penalty_area_width": {
+   "value": 40.32
+  },
+  "penalty_area_depth": {
+   "value": 16.5
+  },
+  "goal_area_width": {
+   "value": 18.32
+  },
+  "goal_area_depth": {
+   "value": 5.5
+  },
+  "centre_circle_radius": {
+   "value": 9.15
+  },
+  "penalty_spot": {
+   "value": 11
+  },
+  "goal_width": {
+   "value": 7.32
+  },
+  "goal_height": {
+   "value": 2.44
+  },
+  "corner_radius": {
+   "value": 1
+  },
+  "line_width": {
+   "value": 0.12
+  },
+  "goal_net_depth": {
+   "value": 2
+  },
+  "track_lanes": {
+   "value": 9
+  },
+  "lane_width": {
+   "value": 1.22
+  },
+  "track_straight": {
+   "value": 80
+  },
+  "track_inner_radius": {
+   "value": 37.898
+  },
+  "touchline_to_front_row_main": {
+   "value": 33.3
+  },
+  "touchline_to_front_row_back": {
+   "value": 33.3
+  },
+  "tier1_rows": {
+   "value": 31
+  },
+  "tier1_row_depth": {
+   "value": 0.9
+  },
+  "tier1_riser": {
+   "value": 0.255
+  },
+  "tier1_cross_aisle_rise": {
+   "value": 0.464
+  },
+  "tier1_front_row_height": {
+   "value": 0.75
+  },
+  "tier1_front_row_setback": {
+   "value": -1.45
+  },
+  "tier1_wall_top_height": {
+   "value": 1.23
+  },
+  "tier1_moat_width": {
+   "value": 3.6
+  },
+  "tier2_rows": {
+   "value": 29
+  },
+  "tier2_rows_side": {
+   "value": 28
+  },
+  "tier2_row_depth": {
+   "value": 0.9
+  },
+  "tier2_riser": {
+   "value": 0.5196
+  },
+  "tier2_front_row_height": {
+   "value": 12.36
+  },
+  "tier2_front_row_setback": {
+   "value": 17.3
+  },
+  "tier2_slope_change_row": {
+   "value": 13
+  },
+  "tier2_cross_aisle_width": {
+   "value": 0.9
+  },
+  "tier2_cross_aisle_step": {
+   "value": 0.74
+  },
+  "tier2_fence_top": {
+   "value": 1
+  },
+  "tier2_aisle_rail_height": {
+   "value": 1.28
+  },
+  "tier2_fence_height": {
+   "value": 0.76
+  },
+  "tier2_front_edge_setback": {
+   "value": 15.8
+  },
+  "tier2_band_bottom_height": {
+   "value": 11.65
+  },
+  "tier2_box_edge_setback": {
+   "value": 17.4
+  },
+  "tier2_box_bottom_height": {
+   "value": 11.85
+  },
+  "tier2_band_top_height": {
+   "value": 12.9
+  },
+  "tier2_ceiling_edge_setback": {
+   "value": 38.1
+  },
+  "tier2_ceiling_edge_height": {
+   "value": 29.5
+  },
+  "tier2_ceiling_bend_setback": {
+   "value": 41.5
+  },
+  "tier2_window_setback": {
+   "value": 45.1
+  },
+  "tier2_window_top_height": {
+   "value": 29.95
+  },
+  "tier2_window_height": {
+   "value": 1.2
+  },
+  "roof_edge_height_side_mid": {
+   "value": 41.2
+  },
+  "roof_edge_height_side_half": {
+   "value": 40.4
+  },
+  "roof_edge_height_end_mid": {
+   "value": 41.4
+  },
+  "roof_edge_height_end_half": {
+   "value": 40
+  },
+  "roof_edge_height_corner": {
+   "value": 36.3
+  },
+  "screen_width": {
+   "value": 23.3
+  },
+  "screen_bottom_height": {
+   "value": 23.95
+  },
+  "screen_top_height": {
+   "value": 33.25
+  },
+  "screen_setback": {
+   "value": 34.6
+  },
+  "roof_inner_edge_setback": {
+   "value": 12.2
+  },
+  "roof_inner_edge_setback_end": {
+   "value": 20.7
+  },
+  "roof_frame_setback": {
+   "value": 15
+  },
+  "roof_frame_drop": {
+   "value": 5.63
+  },
+  "roof_front_truss_height": {
+   "value": 2
+  },
+  "eye_height_seated": {
+   "value": 1.2
+  },
+  "player_height": {
+   "value": 1.8
+  },
+  "goal_line_to_front_row_north": {
+   "value": 49.5
+  },
+  "goal_line_to_front_row_south": {
+   "value": 43.5
+  },
+  "bowl_side_arc_radius": {
+   "value": 1250
+  },
+  "bowl_end_arc_radius_north": {
+   "value": 97
+  },
+  "bowl_end_arc_radius_south": {
+   "value": 102
+  },
+  "tier1_riser_rear": {
+   "value": 0.3
+  },
+  "tier1_slope_change_row": {
+   "value": 18
+  },
+  "tier1_cross_aisle_width": {
+   "value": 1.3
+  },
+  "tier1_cross_aisle_step": {
+   "value": 0.38
+  }
+ },
+ "layout": {
+  "aisle_width": 1.2,
+  "aisles": {
+   "main": [
+    -82.36,
+    -74.58,
+    -66.8,
+    -59.02,
+    -51.24,
+    -43.46,
+    -35.68,
+    -27.9,
+    -20.12,
+    -12.34,
+    -4.56,
+    1.84,
+    8.24,
+    16.02,
+    23.8,
+    31.58,
+    39.36,
+    47.14,
+    54.92,
+    62.7,
+    70.48,
+    78.26,
+    86.04
+   ],
+   "back": [
+    -82.36,
+    -74.58,
+    -66.8,
+    -59.02,
+    -51.24,
+    -43.46,
+    -35.68,
+    -27.9,
+    -20.12,
+    -12.34,
+    -4.56,
+    1.84,
+    8.24,
+    16.02,
+    23.8,
+    31.58,
+    39.36,
+    47.14,
+    54.92,
+    62.7,
+    70.48,
+    78.26,
+    86.04
+   ],
+   "north": [
+    -48.11,
+    -45.17,
+    -41.93,
+    -38.68,
+    -35.07,
+    -30.85,
+    -26.56,
+    -22.28,
+    -18.05,
+    -13.8,
+    -9.57,
+    -5.31,
+    -1.69,
+    1.69,
+    5.31,
+    9.57,
+    13.8,
+    18.05,
+    22.28,
+    26.56,
+    30.85,
+    35.07,
+    38.68,
+    41.93,
+    45.17,
+    48.11
+   ],
+   "south": [
+    -45.89,
+    -42.66,
+    -39.63,
+    -36.45,
+    -32.85,
+    -28.86,
+    -24.86,
+    -20.85,
+    -16.83,
+    -12.82,
+    -8.9,
+    -5.3,
+    -1.64,
+    1.64,
+    5.3,
+    8.9,
+    12.82,
+    16.83,
+    20.85,
+    24.86,
+    28.86,
+    32.85,
+    36.45,
+    39.63,
+    42.66,
+    45.89
+   ],
+   "main_tier1": [
+    -82.36,
+    -74.58,
+    -66.8,
+    -59.02,
+    -51.24,
+    -43.46,
+    -35.68,
+    -27.9,
+    -20.12,
+    -12.34,
+    -7.1,
+    0.1,
+    3.3,
+    10.5,
+    16.02,
+    23.8,
+    31.58,
+    39.36,
+    47.14,
+    54.92,
+    62.7,
+    70.48,
+    78.26,
+    86.04
+   ],
+   "main_tier1_rear": [
+    -82.36,
+    -74.58,
+    -66.8,
+    -59.02,
+    -51.24,
+    -47.35,
+    -17.5,
+    -12.6,
+    -6.73,
+    -0.85,
+    5.03,
+    10.9,
+    16.78,
+    23.8,
+    31.58,
+    39.36,
+    47.14,
+    54.92,
+    62.7,
+    70.48,
+    78.26,
+    86.04
+   ],
+   "north_tier1_rear": [
+    -48.11,
+    -45.17,
+    -41.93,
+    -38.68,
+    -35.07,
+    -30.85,
+    -26.56,
+    -22.28,
+    -18.05,
+    -13.8,
+    -9.57,
+    -5.31,
+    -1.6,
+    1.6,
+    5.31,
+    9.57,
+    13.8,
+    18.05,
+    22.28,
+    26.56,
+    30.85,
+    35.07,
+    38.68,
+    41.93,
+    45.17,
+    48.11
+   ],
+   "south_tier1_rear": [
+    -45.89,
+    -42.66,
+    -39.63,
+    -36.45,
+    -32.85,
+    -28.86,
+    -24.86,
+    -20.85,
+    -16.83,
+    -12.82,
+    -8.9,
+    -5.3,
+    -1.45,
+    1.45,
+    5.3,
+    8.9,
+    12.82,
+    16.83,
+    20.85,
+    24.86,
+    28.86,
+    32.85,
+    36.45,
+    39.63,
+    42.66,
+    45.89
+   ],
+   "north_tier1": [
+    -48.11,
+    -45.17,
+    -41.93,
+    -38.68,
+    -35.07,
+    -30.85,
+    -26.56,
+    -22.28,
+    -18.05,
+    -13.8,
+    -9.57,
+    -5.31,
+    0,
+    5.31,
+    9.57,
+    13.8,
+    18.05,
+    22.28,
+    26.56,
+    30.85,
+    35.07,
+    38.68,
+    41.93,
+    45.17,
+    48.11
+   ],
+   "south_tier1": [
+    -45.89,
+    -42.66,
+    -39.63,
+    -36.45,
+    -32.85,
+    -28.86,
+    -24.86,
+    -20.85,
+    -16.83,
+    -12.82,
+    -8.9,
+    -5.3,
+    0,
+    5.3,
+    8.9,
+    12.82,
+    16.83,
+    20.85,
+    24.86,
+    28.86,
+    32.85,
+    36.45,
+    39.63,
+    42.66,
+    45.89
+   ]
+  },
+  "entrances": {
+   "tier1": {
+    "main": [
+     -70.69,
+     -47.35,
+     -17.5,
+     20.9,
+     51.03,
+     74.37
+    ],
+    "back": [
+     -70.69,
+     -39.57,
+     -8.45,
+     12.13,
+     43.25,
+     74.37
+    ],
+    "north": [
+     -32.97,
+     -20.19,
+     -7.39,
+     7.39,
+     20.19,
+     32.97
+    ],
+    "south": [
+     -30.9,
+     -18.95,
+     -7.1,
+     7.1,
+     18.95,
+     30.9
+    ]
+   },
+   "tier2": {
+    "main": [
+     -70.69,
+     -39.57,
+     -8.45,
+     12.13,
+     43.25,
+     74.37
+    ],
+    "back": [
+     -70.69,
+     -39.57,
+     -8.45,
+     12.13,
+     43.25,
+     74.37
+    ],
+    "north": [
+     -32.88,
+     -20.14,
+     -7.37,
+     7.37,
+     20.14,
+     32.88
+    ],
+    "south": [
+     -30.96,
+     -18.84,
+     -6.89,
+     6.89,
+     18.84,
+     30.96
+    ]
+   }
+  },
+  "fences": {
+   "main": "LHLHLHLHLHHHHLHLHLHLHL",
+   "back": "LHLHLHLHLHHHHLHLHLHLHL",
+   "north": "HLHLHLMHLMHLPLHMLHMLHLHLH",
+   "south": "HLHLHLMHLMHLPLHMLHMLHLHLH"
+  },
+  "gates": {
+   "north": [
+    -31.7,
+    33.6
+   ],
+   "south": [
+    -28.9,
+    31
+   ]
+  },
+  "boxes": [
+   -44.8,
+   47.5
+  ],
+  "main_rear": {
+   "pairs": {
+    "from": -45,
+    "pitch": 2.205,
+    "width": 1.64,
+    "count": 12
+   },
+   "range": [
+    -48.9,
+    22.45
+   ],
+   "last_row": 27,
+   "wall": [
+    -15.95,
+    19.35
+   ],
+   "wall_top": 6.6,
+   "desks": [
+    -6.1,
+    10.2
+   ]
+  },
+  "main_turf": {
+   "x": [
+    -40,
+    40
+   ],
+   "y": -57.5
+  },
+  "lamps": {
+   "setback": 14.9,
+   "centre": 1.75,
+   "pitch": 10.39,
+   "spacing": 1.04,
+   "rows": [
+    4.8,
+    5.65
+   ],
+   "corner_rows": [
+    4.6,
+    5.45,
+    6.25
+   ],
+   "end_gaps": [
+    5,
+    14.2
+   ],
+   "speaker": [
+    18.2,
+    2.4,
+    6
+   ]
+  },
+  "ground": {
+   "extension": 75.2,
+   "bulge": [
+    52,
+    -0.5,
+    42.5
+   ],
+   "turf": [
+    53.5,
+    36.2
+   ],
+   "margin": 55.4,
+   "runway": [
+    32.5,
+    2.05
+   ],
+   "back_runway": [
+    0,
+    54.87
+   ],
+   "main_runway": [
+    10.9,
+    -55.4
+   ]
+  },
+  "screen_rows": 18,
+  "screen_half_angle": {
+   "north": 5.36,
+   "south": 5.29
+  }
+ },
+ "blocks": {
+  "items": [
+   {
+    "code": "N11",
+    "stand": "north",
+    "tier": 1,
+    "angle": 31.64,
+    "from": 25.49,
+    "to": 35.41
+   },
+   {
+    "code": "N12",
+    "stand": "north",
+    "tier": 1,
+    "angle": 19.35,
+    "from": 13.21,
+    "to": 25.49
+   },
+   {
+    "code": "N13",
+    "stand": "north",
+    "tier": 1,
+    "angle": 7.08,
+    "from": 0,
+    "to": 13.21
+   },
+   {
+    "code": "N14",
+    "stand": "north",
+    "tier": 1,
+    "angle": 352.92,
+    "from": 346.79,
+    "to": 0
+   },
+   {
+    "code": "N15",
+    "stand": "north",
+    "tier": 1,
+    "angle": 340.65,
+    "from": 334.51,
+    "to": 346.79
+   },
+   {
+    "code": "N16",
+    "stand": "north",
+    "tier": 1,
+    "angle": 328.36,
+    "from": 324.59,
+    "to": 334.51
+   },
+   {
+    "code": "E11",
+    "stand": "back",
+    "tier": 1,
+    "angle": 131.44,
+    "from": 124.28,
+    "to": 143.62
+   },
+   {
+    "code": "E12",
+    "stand": "back",
+    "tier": 1,
+    "angle": 115.9,
+    "from": 106.34,
+    "to": 124.28
+   },
+   {
+    "code": "E13",
+    "stand": "back",
+    "tier": 1,
+    "angle": 95.89,
+    "from": 88.75,
+    "to": 106.34
+   },
+   {
+    "code": "E14",
+    "stand": "back",
+    "tier": 1,
+    "angle": 81.64,
+    "from": 71.38,
+    "to": 88.75
+   },
+   {
+    "code": "E15",
+    "stand": "back",
+    "tier": 1,
+    "angle": 62.11,
+    "from": 54.05,
+    "to": 71.38
+   },
+   {
+    "code": "E16",
+    "stand": "back",
+    "tier": 1,
+    "angle": 47.19,
+    "from": 35.41,
+    "to": 54.05
+   },
+   {
+    "code": "S11",
+    "stand": "south",
+    "tier": 1,
+    "angle": 212.46,
+    "from": 206.21,
+    "to": 216.38
+   },
+   {
+    "code": "S12",
+    "stand": "south",
+    "tier": 1,
+    "angle": 199.94,
+    "from": 193.72,
+    "to": 206.21
+   },
+   {
+    "code": "S13",
+    "stand": "south",
+    "tier": 1,
+    "angle": 187.48,
+    "from": 180,
+    "to": 193.72
+   },
+   {
+    "code": "S14",
+    "stand": "south",
+    "tier": 1,
+    "angle": 172.52,
+    "from": 166.28,
+    "to": 180
+   },
+   {
+    "code": "S15",
+    "stand": "south",
+    "tier": 1,
+    "angle": 160.06,
+    "from": 153.79,
+    "to": 166.28
+   },
+   {
+    "code": "S16",
+    "stand": "south",
+    "tier": 1,
+    "angle": 147.54,
+    "from": 143.62,
+    "to": 153.79
+   },
+   {
+    "code": "W11",
+    "stand": "main",
+    "tier": 1,
+    "angle": 312.81,
+    "from": 307.77,
+    "to": 324.59
+   },
+   {
+    "code": "W12",
+    "stand": "main",
+    "tier": 1,
+    "angle": 302.07,
+    "from": 293.7,
+    "to": 307.77
+   },
+   {
+    "code": "W13",
+    "stand": "main",
+    "tier": 1,
+    "angle": 284.25,
+    "from": 271.16,
+    "to": 293.7
+   },
+   {
+    "code": "W14",
+    "stand": "main",
+    "tier": 1,
+    "angle": 257.95,
+    "from": 248.35,
+    "to": 271.16
+   },
+   {
+    "code": "W15",
+    "stand": "main",
+    "tier": 1,
+    "angle": 239.76,
+    "from": 233.82,
+    "to": 248.35
+   },
+   {
+    "code": "W16",
+    "stand": "main",
+    "tier": 1,
+    "angle": 228.56,
+    "from": 216.38,
+    "to": 233.82
+   },
+   {
+    "code": "N21",
+    "stand": "north",
+    "tier": 2,
+    "angle": 31.69,
+    "from": 25.54,
+    "to": 35.56
+   },
+   {
+    "code": "N22",
+    "stand": "north",
+    "tier": 2,
+    "angle": 19.39,
+    "from": 13.24,
+    "to": 25.54
+   },
+   {
+    "code": "N23",
+    "stand": "north",
+    "tier": 2,
+    "angle": 7.09,
+    "from": 0,
+    "to": 13.24
+   },
+   {
+    "code": "N24",
+    "stand": "north",
+    "tier": 2,
+    "angle": 352.91,
+    "from": 346.76,
+    "to": 0
+   },
+   {
+    "code": "N25",
+    "stand": "north",
+    "tier": 2,
+    "angle": 340.61,
+    "from": 334.46,
+    "to": 346.76
+   },
+   {
+    "code": "N26",
+    "stand": "north",
+    "tier": 2,
+    "angle": 328.31,
+    "from": 324.44,
+    "to": 334.46
+   },
+   {
+    "code": "E21",
+    "stand": "back",
+    "tier": 2,
+    "angle": 127.34,
+    "from": 120.54,
+    "to": 143.81
+   },
+   {
+    "code": "E22",
+    "stand": "back",
+    "tier": 2,
+    "angle": 112.82,
+    "from": 104.28,
+    "to": 120.54
+   },
+   {
+    "code": "E23",
+    "stand": "back",
+    "tier": 2,
+    "angle": 95.13,
+    "from": 88.93,
+    "to": 104.28
+   },
+   {
+    "code": "E24",
+    "stand": "back",
+    "tier": 2,
+    "angle": 82.76,
+    "from": 73.74,
+    "to": 88.93
+   },
+   {
+    "code": "E25",
+    "stand": "back",
+    "tier": 2,
+    "angle": 65.39,
+    "from": 57.91,
+    "to": 73.74
+   },
+   {
+    "code": "E26",
+    "stand": "back",
+    "tier": 2,
+    "angle": 51.34,
+    "from": 35.56,
+    "to": 57.91
+   },
+   {
+    "code": "S21",
+    "stand": "south",
+    "tier": 2,
+    "angle": 212.35,
+    "from": 206.04,
+    "to": 216.19
+   },
+   {
+    "code": "S22",
+    "stand": "south",
+    "tier": 2,
+    "angle": 199.72,
+    "from": 193.47,
+    "to": 206.04
+   },
+   {
+    "code": "S23",
+    "stand": "south",
+    "tier": 2,
+    "angle": 187.22,
+    "from": 180,
+    "to": 193.47
+   },
+   {
+    "code": "S24",
+    "stand": "south",
+    "tier": 2,
+    "angle": 172.78,
+    "from": 166.53,
+    "to": 180
+   },
+   {
+    "code": "S25",
+    "stand": "south",
+    "tier": 2,
+    "angle": 160.28,
+    "from": 153.96,
+    "to": 166.53
+   },
+   {
+    "code": "S26",
+    "stand": "south",
+    "tier": 2,
+    "angle": 147.65,
+    "from": 143.81,
+    "to": 153.96
+   },
+   {
+    "code": "W21",
+    "stand": "main",
+    "tier": 2,
+    "angle": 308.66,
+    "from": 302.09,
+    "to": 324.44
+   },
+   {
+    "code": "W22",
+    "stand": "main",
+    "tier": 2,
+    "angle": 294.61,
+    "from": 286.26,
+    "to": 302.09
+   },
+   {
+    "code": "W23",
+    "stand": "main",
+    "tier": 2,
+    "angle": 277.24,
+    "from": 271.07,
+    "to": 286.26
+   },
+   {
+    "code": "W24",
+    "stand": "main",
+    "tier": 2,
+    "angle": 264.87,
+    "from": 255.72,
+    "to": 271.07
+   },
+   {
+    "code": "W25",
+    "stand": "main",
+    "tier": 2,
+    "angle": 247.18,
+    "from": 239.46,
+    "to": 255.72
+   },
+   {
+    "code": "W26",
+    "stand": "main",
+    "tier": 2,
+    "angle": 232.66,
+    "from": 216.19,
+    "to": 239.46
+   }
+  ]
+ },
+ "ticket_areas": {
+  "items": [
+   {
+    "name": "メインSSS",
+    "blocks": [
+     "W12",
+     "W13",
+     "W14"
+    ]
+   },
+   {
+    "name": "メインSS",
+    "blocks": [
+     "W13",
+     "W14",
+     "W23",
+     "W24"
+    ]
+   },
+   {
+    "name": "メインSA",
+    "blocks": [
+     "W12",
+     "W15",
+     "W22",
+     "W25"
+    ]
+   },
+   {
+    "name": "メインサイド",
+    "blocks": [
+     "W11",
+     "W21",
+     "N25",
+     "N26"
+    ]
+   },
+   {
+    "name": "デラックスシート",
+    "blocks": [
+     "W23",
+     "W24"
+    ]
+   },
+   {
+    "name": "カウンターシート",
+    "blocks": [
+     "W23",
+     "W24"
+    ]
+   },
+   {
+    "name": "ペアシート",
+    "blocks": [
+     "W23",
+     "W24"
+    ]
+   },
+   {
+    "name": "バックSB",
+    "blocks": [
+     "E13",
+     "E14",
+     "E23",
+     "E24"
+    ]
+   },
+   {
+    "name": "バックSC",
+    "blocks": [
+     "E13",
+     "E14",
+     "E15"
+    ]
+   },
+   {
+    "name": "バックアッパー",
+    "blocks": [
+     "E22",
+     "E23",
+     "E24",
+     "E25"
+    ]
+   },
+   {
+    "name": "バックサイド",
+    "blocks": [
+     "E16",
+     "E21",
+     "E26",
+     "N21",
+     "N22"
+    ]
+   },
+   {
+    "name": "ファミリーシート",
+    "blocks": [
+     "E12"
+    ]
+   },
+   {
+    "name": "ファミリーシートサイド",
+    "blocks": [
+     "E11"
+    ]
+   },
+   {
+    "name": "サポーターズシート",
+    "blocks": [
+     "N11",
+     "N12",
+     "N13",
+     "N14",
+     "N15",
+     "N16",
+     "N23",
+     "N24"
+    ]
+   },
+   {
+    "name": "ビジターサポーターズシート",
+    "blocks": [
+     "S11",
+     "S12",
+     "S13",
+     "S14",
+     "S15",
+     "S16",
+     "S21",
+     "S22",
+     "S23",
+     "S24",
+     "S25",
+     "S26"
+    ]
+   }
+  ]
+ }
+}

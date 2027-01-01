@@ -5,3 +5,7 @@ dist/
 dist-og/
 .vercel
 web/og/
+.env
+.env.*
+.npmrc
+scripts/operate.json

@@ -12,12 +12,12 @@ import { score, standard, worse } from './quality.mjs'
 import { serve } from './serve.mjs'
 
 // スタジアムごとに、座る席と、そこから飛んでいく席。row を書かなければ、そのブロックを開いたときの列。
-const seats = { saitama: ['204', '505'], todoroki: ['108', '2階J'], kashiwa: ['SF89-114', 'SR77-96'], toyota: ['E12', 'S24'], sanga: ['W9', 'E30'], suita: ['A10', 'C32'], sakura: ['下層98-109', '上層188-204'], kobe: ['E1-181', 'W3-171'], hiroshima: ['104', '505'] }
+const seats = { nissan: ['W13', 'S25'], mitsuzawa: ['メイン前102-122', '東サイド後109-120'], kokuritsu: ['108', '349'], saitama: ['204', '505'], todoroki: ['108', '2階J'], ajinomoto: ['下層B221', '上層N121'], kashiwa: ['SF89-114', 'SR77-96'], fukuari: ['ML49-104', 'NU82-157'], kashima: ['下層E', '上層K'], toyota: ['E12', 'S24'], sanga: ['W9', 'E30'], suita: ['A10', 'C32'], sakura: ['下層98-109', '上層188-204'], kobe: ['E1-181', 'W3-171'], hiroshima: ['104', '505'] }
 // 1つのスタジアムの時間（ミリ秒）。座って hold、go で飛び、また座り、最後の fade で次のスタジアムへ溶ける。
 const TIME = { each: 4200, hold: 900, go: 2100, fade: 450 }, FPS = 30, SHAPES = { wide: { size: [1120, 700], fov: 74, pitch: 0.02 }, tall: { size: [540, 1168], fov: 46, pitch: -0.06 } }
 
-// 基準（quality.mjs の standard.film）より13%軽く、座っている場面でも飛んでいる場面でも、どの項目も基準より落ちない。crf 34 と psy-rd 0.6 は14%軽いが、飛ぶ間の白線が薄くなる。refs と bf を増やすとさらに軽くなるが、古い端末の再生の部品が扱えるコマ数（レベル 3.1）を超える。
-// 会場が増えると、同じ数でも基準を下回ることがある（14会場で、飛ぶ場面の白線）。そのときは、crf を 0.4 ずつ下げて、通るまで書き出し直す。
+// 動画の容量を抑えながら、飛ぶ場面でも白線が薄くならない設定にする。古い端末でも再生できるように、refs と bf はレベル 3.1 の範囲に収める。
+// 会場を増やしたら、座っている場面と飛ぶ場面を quality.mjs の standard.film と比べる。どれかが基準を下回ったら、crf を 0.4 ずつ下げ、通るまで書き出し直す。
 const FILM = crf => ['-pix_fmt', 'yuv420p', '-c:v', 'libx264', '-crf', crf.toFixed(1), '-preset', 'veryslow', '-refs', '5', '-bf', '8', '-g', '600', '-psy-rd', '0.5:0', '-aq-strength', '0.9']
 
 const root = fileURLToPath(new URL('../', import.meta.url)), out = root + 'web/top/', still = process.argv.includes('--still'), ffmpeg = process.env.FFMPEG ?? 'ffmpeg'
@@ -103,7 +103,7 @@ try {
     const [width, height] = shape.size, size = width * height * 3, some = async file => (await promisify(execFile)(ffmpeg, ['-loglevel', 'error', '-i', file, '-vf', "select='not(mod(n,19))',scale=out_range=full,format=rgb24", '-fps_mode', 'passthrough', '-f', 'rawvideo', '-'], { encoding: 'buffer', maxBuffer: 4e9 })).stdout
     let [source, now, base] = await Promise.all([frames, made, usual].map(some)), n = source.length / size
     if (now.length !== source.length || base.length !== source.length || n !== Math.ceil(count / 19)) throw Error(`${name} のコマの数が合わない`)
-    // 座っている場面と飛んでいる場面を分ける。まとめて平均すると、飛ぶ間の白線が薄くなっても、座っている場面の良さに隠れる（2026-12-26 に起きた）。
+    // 座っている場面と飛んでいる場面を分ける。まとめて平均すると、飛ぶ間の白線が薄くなっても、座っている場面の良さに隠れる。
     const flying = i => { const u = i * 19 * 1000 / FPS % TIME.each; return u > TIME.hold && u < TIME.hold + TIME.go }
     const average = (film, fly) => { const all = Array.from({ length: n }, (_, i) => i).filter(i => flying(i) === fly).map(i => score(source.subarray(i * size, (i + 1) * size), film.subarray(i * size, (i + 1) * size), width, height)); return Object.fromEntries(Object.keys(all[0]).map(key => [key, all.reduce((sum, one) => sum + one[key], 0) / all.length])) }
     const check = () => [false, true].flatMap(fly => worse(average(now, fly), average(base, fly)).map(text => (fly ? '飛ぶ場面の' : '座る場面の') + text))
