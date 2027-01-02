@@ -21,11 +21,15 @@ const venueId = id => typeof id === 'string' && /^[a-z][a-z0-9-]*$/.test(id)
 
 // 各会場の大型画面の中心付近（ピッチ中心からの m）。角にある画面も正面に捉える。
 const screens = {
+  nagasaki: [67, -51, 18.6],
+  okayama: [99.4, -.8, 9.75],
+  shimizu: [97.6, 3.01, 25.8],
+  machida: [105, 0, 14],
   nissan: [130, 0, 30], mitsuzawa: [-88, 30, 15], kokuritsu: [134, 3, 33],
   saitama: [116, 0, 25], todoroki: [113, 0, 15], ajinomoto: [126, 4, 23],
   kashiwa: [69, 0, 10], fukuari: [-83, 0, 16], kashima: [99, 0, 33],
   toyota: [92, 0, 26], sanga: [65, 52, 17], suita: [81, 61, 27],
-  sakura: [-80, -3, 13], kobe: [-74, -53, 11], hiroshima: [65, 0, 20]
+  sakura: [-80, -3, 13], kobe: [-74, -53, 11], hiroshima: [65, 0, 20], fukuoka: [97, 0, 11.4]
 }
 
 // 描いた版の印。3Dを作るファイルの、道と中身の番号（git の blob と同じ）を並べたもの。コミットの側は、同じ道の git ls-tree と比べられる。

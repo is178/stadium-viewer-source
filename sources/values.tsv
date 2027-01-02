@@ -179,6 +179,42 @@ Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	web/s
 味の素スタジアム（東京スタジアム）	/parts/main_room_centre	写真から	commons.wikimedia.org		中央の棟の奥の灰色の壁と、窓2つ（桟3本の大きい窓と、小さい窓）
 味の素スタジアム（東京スタジアム）	/parts/main_centre_divider_rails	写真から（一部は推定）	commons.wikimedia.org		メイン中央の、席の種類の境の低い壁の上の、暗い手すり。 壁の上から 0.2 m という高さと、支柱の間隔は推定
 味の素スタジアム（東京スタジアム）	/parts/outside_ground	推定	このサイト		スタジアムの外の地面。通路の窓と、上層の後ろの窓から見下ろした所。 外の地面が分かる写真が無い。高さ z 0 と、ベージュの舗装と緑の色は推定。窓の下の方が空に抜けないように敷いた
+町田GIONスタジアム（町田市立陸上競技場）	/dims/eye_height_seated	推定	このサイト		着席時の床から目まで。体格と姿勢で変わる。
+町田GIONスタジアム（町田市立陸上競技場）	/dims/back_front	図と写真から	maps.gsi.go.jp		バック中央の位置を配置図から読み、既存部分を空中写真と正面からの写真で確認した。
+町田GIONスタジアム（町田市立陸上競技場）	/dims/end_tread	推定	maps.gsi.go.jp		既存のスタンドの断面と空中写真から両ゴール裏の列の間隔を推定した。
+町田GIONスタジアム（町田市立陸上競技場）	/dims/end_riser	推定	このサイト		両ゴール裏の段差。既存スタンドの両端の段を延長。
+町田GIONスタジアム（町田市立陸上競技場）	/dims/end_floor	推定	このサイト		両ゴール裏の最前列。バック1階の端と前壁を結ぶ。
+町田GIONスタジアム（町田市立陸上競技場）	/ends	推定	maps.gsi.go.jp		両ゴール裏の前縁（/ends）は概算。空中写真とのずれは約1 m以内だった。
+町田GIONスタジアム（町田市立陸上競技場）	/parts/rear	推定	このサイト		最上段の背面の壁 横通路と後方の外壁の間を閉じる位置は推定
+町田GIONスタジアム（町田市立陸上競技場）	/parts/underDeck	推定	このサイト		張り出した床の裏 先端と後壁の間の見えない部分を直線補間
+町田GIONスタジアム（町田市立陸上競技場）	/parts/stair	推定	このサイト		階段の中間踏段 席の間の通路に段差を半分ずつ割り付けた
+町田GIONスタジアム（町田市立陸上競技場）	/parts/guard	推定	このサイト		最前列の手すり 材の太さと高さは未計測
+町田GIONスタジアム（町田市立陸上競技場）	/parts/aisleRail	推定	このサイト		横通路の手すり 通路と階段の間に配置
+町田GIONスタジアム（町田市立陸上競技場）	/parts/backlessSeat	推定	このサイト		ゴール裏とバック下段の座面 長椅子の一人分の幅は列内を等分
+町田GIONスタジアム（町田市立陸上競技場）	/parts/curb	推定	このサイト		ゴール裏とバック1階の低い前壁 手前の幕と手すりで上端が見えず、東西に同じ高さを適用
+町田GIONスタジアム（町田市立陸上競技場）	/parts/apron	推定	このサイト		走路外側の緑の舗装と内側の助走路 トラック外側から客席までを補間
+町田GIONスタジアム（町田市立陸上競技場）	/parts/lane	推定	このサイト		走路の白い境界線 8レーンで等分
+町田GIONスタジアム（町田市立陸上競技場）	/parts/pressGlass	推定	このサイト		各階の窓と記者席のガラス 窓割りと厚みは推定
+町田GIONスタジアム（町田市立陸上競技場）	/parts/pressFrame	推定	このサイト		窓枠 階ごとに等間隔
+町田GIONスタジアム（町田市立陸上競技場）	/parts/fascia	推定	このサイト		庇の化粧板 前面の窓の幅から推定
+町田GIONスタジアム（町田市立陸上競技場）	/parts/suite	推定	このサイト		中央上部の放送室 室内は見えない
+町田GIONスタジアム（町田市立陸上競技場）	/parts/access	推定	このサイト		メインの選手出入口 正面中央の階段の下
+町田GIONスタジアム（町田市立陸上競技場）	/parts/deepWall	推定	このサイト		各層の背面と外壁 階高と隣の位置から補間
+町田GIONスタジアム（町田市立陸上競技場）	/parts/benches	推定	このサイト		選手ベンチ2基 陸上トラックの内側、試合ごとに変わる
+町田GIONスタジアム（町田市立陸上競技場）	/parts/boards	推定	このサイト		広告板 位置と数は試合により変わるため、両ゴール脇とバック前に寄せ、文字は一般的な言葉を使う
+町田GIONスタジアム（町田市立陸上競技場）	/parts/roof_main_column	推定	このサイト		メインの後部柱 後方の壁と梁の位置から9本を仮置き。前面には柱が見えない
+町田GIONスタジアム（町田市立陸上競技場）	/parts/roof_wing_truss	推定	commons.wikimedia.org	https://commons.wikimedia.org/wiki/File:Machida-Gion_20211003.jpg	両翼の立体トラス 西側の庇の内端では、梁の下面を前端から柱まで直線とみなした。
+町田GIONスタジアム（町田市立陸上競技場）	/parts/roof_wing_foot	推定	このサイト		両翼屋根の柱脚 後壁から柱へつなぐ支持材として仮定
+町田GIONスタジアム（町田市立陸上競技場）	/parts/tower_mast	推定	maps.gsi.go.jp		四隅の照明塔の鋼管 メイン西の軸を空中写真と架台の写真から推定した。ほかの3本も概算。
+町田GIONスタジアム（町田市立陸上競技場）	/parts/lamp_face	推定	このサイト		照明のレンズ 塔4段と前縁1段をもとに312灯と推定
+町田GIONスタジアム（町田市立陸上競技場）	/parts/lamp_case	推定	このサイト		照明の筐体 レンズの向きと直径から推定
+町田GIONスタジアム（町田市立陸上競技場）	/parts/lamp_rail	推定	このサイト		照明を支える横材 前縁の灯具に沿って配置
+町田GIONスタジアム（町田市立陸上競技場）	/parts/screen_frame	推定	このサイト		映像装置の周りの枠 表示面の寸法から補間
+町田GIONスタジアム（町田市立陸上競技場）	/parts/screen_legs	推定	このサイト		映像装置の支柱 後方の脚の位置は未計測
+町田GIONスタジアム（町田市立陸上競技場）	/parts/passageRail	推定	このサイト		出入口の袖壁上の手すり 開口の高さから上の段への上がりを推定。パイプ径と本数は未確認
+町田GIONスタジアム（町田市立陸上競技場）	/parts/stairRail	推定	このサイト		バック上段の階段沿いの丸手すり ZGで確認した形を列の欠番と階段幅から対称に配置。各列の端での長さは推定
+町田GIONスタジアム（町田市立陸上競技場）	/parts/edgeRail	推定	commons.wikimedia.org	https://commons.wikimedia.org/wiki/File:Machida-Gion_20211003.jpg	バック屋根前縁の柵と桁、中央屋根脇の保守通路 写真から保守通路の位置を読み取った。幅と床の厚さ、支柱の間隔は推定。
+町田GIONスタジアム（町田市立陸上競技場）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		空中写真でピッチの白線を読み取った。
 三協フロンテア柏スタジアム（日立柏サッカー場）	/place	図や空中写真から計測	maps.gsi.go.jp	https://maps.gsi.go.jp/development/ichiran.html#nendo	ピッチの中央と、+x（ビジターのゴール）の向き。真北から時計回り。国土地理院の2019年の航空写真（約0.48 m/画素）の白線の全部に、長方形を一度に当てた。白線の大きさは 104.86 × 67.77 m と出たので、105 × 68 とした。
 三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。ほかのスタジアムと同じ値。
 三協フロンテア柏スタジアム（日立柏サッカー場）	/dims/eye_height_standing	推定	このサイト		立った人の目の高さ（段の上の面から）。身長 1.7 m の人とした。
@@ -548,6 +584,40 @@ Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）	web/s
 メルカリスタジアム（カシマ）	/parts/seat_shell_cup	写真から（一部は推定）	commons.wikimedia.org		A型の椅子の背の裏の右下に付く、黒い筒の飲み物入れ。1席に1つ。 大きさは推定。白・青・藤の椅子（北・南・隅）は、裏から撮った写真が無いので、付いていると推定
 メルカリスタジアム（カシマ）	/parts/wall_front_back_low	写真から	commons.wikimedia.org		バックのピッチの側の、低い壁の前の面。上の縁は中央から 52 m まで z 1.43 の水平で、その先は門の手前（62.4 m、z 0.15）まで真っすぐ下がる。下がる所は、壁の上の面も同じ色。 ピッチの側の面は中央から 44.19 m、裏の面は 44.42 m
 メルカリスタジアム（カシマ）	/parts/side_board_back_strip_top	写真から	commons.wikimedia.org		バックの細い電光の板の、灰色の上の面
+IAIスタジアム日本平（清水日本平運動公園球技場）	/dims/eye_height_seated	推定	このサイト		着座時の床からの高さ。姿勢によって変わる
+IAIスタジアム日本平（清水日本平運動公園球技場）	/dims/fronts	図や空中写真から計測	maps.gsi.go.jp		空中写真でピッチ中央から各スタンドの前壁までを測った。順にメイン、バック、西、東。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/dims/sections	推定	maps.gsi.go.jp		空中写真と客席からの写真を使い、各列の段差と奥行きを推定した。西の2階は東の2階を参考にした。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/shell/rails	推定	maps.gsi.go.jp		空中写真から前壁の位置を読み、柵の高さや支柱の間隔は推定した。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/stand_terrace	推定	maps.gsi.go.jp		メイン、バック、東西1階・2階の段床と横通路 段の奥行きや高さに空中写真と各列の高さを使った。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/stand_fence	推定	maps.gsi.go.jp		バックと東西1階の最前壁、手すり、端部の開き戸 空中写真で前壁の位置を確認した。高さや戸の数は一部を推定した。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/westScreen	推定	maps.gsi.go.jp		西2階最上段の後ろの大型画面。上の出と下帯を含む 空中写真と西の2階の最後列を手がかりに位置を推定した。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/floodMast	推定	maps.gsi.go.jp		ゴール裏両端の照明塔4基。太い単柱と根元の台座 空中写真と対角にある塔の位置から推定した。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/stand_skirt	推定	このサイト		段床の側面と基礎、前面の帯の下の壁 測った外周から地面または段裏まで下ろす
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/stand_crossing	推定	このサイト		横通路の床と階段の取り付き 前後列と出入口の底を接続。バックは高低差に合わせて段数を増やした
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/stand_rampCover	推定	このサイト		車いす通路の青い上板 車いす通路の両袖の上端を結んだ。板厚は推定
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/stand_rear	推定	このサイト		最後列のパネルと側壁の下部 側壁の天端から段床まで。背面のパネル割りは推定
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/stand_vipBand	推定	このサイト		バックのVIP室の赤橙の上帯 室の前面と側面の角に合わせた
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/stand_vipSide	推定	このサイト		VIP室側面の窓 正面のガラスを側面へ回した。奥行きは最後列から推定
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/stand_officeWall	推定	このサイト		本部室の白い柱、窓台と外壁 中央窓の高い窓台と時計に合わせた。室の奥行きは推定
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/stand_mullion	推定	このサイト		本部室とVIP室の窓枠 ガラス面の区切りから枠の幅を補間
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/stand_pressDeck	推定	このサイト		記者席の段床と背後の平場 白い囲いの縁と本部室の位置から奥行きを補間
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/stand_suiteDeck	推定	このサイト		ボックスと車いす区画の床 ボックス席前面と最後列に合わせた平場
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/stand_fence_base	推定	maps.gsi.go.jp		バックと東西1階の最前列の低い壁、両端の開き戸の敷居 空中写真で見える前壁と最前列の床から高さと厚みを推定した。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/apronOuter	推定	このサイト		芝沿いの通路から前壁まで続く赤茶の舗装 芝の端と四面の前壁に合わせた。隅の面取りと継ぎ目は推定。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/grassMargin	推定	このサイト		競技線の外の緑の余白 共通の芝と通路の縁に挟まれた範囲。芝の種類の境は不明。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/fieldOutside	推定	このサイト		客席の外側、隅と段の下から見える地面 通路外側の地盤を前壁の足元まで延長。色と範囲は推定。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/signEnds	推定	このサイト		ゴール裏の三角看板の側面 正面の斜辺に合わせ、奥行きから裏の傾斜を推定。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/eastVideo	推定	このサイト		東の大型画面の映像部 東の箱の開口に合わせて配置。時計を含めず表示する。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/westVideo	推定	このサイト		西の大型画面の映像部 西の黒い外装と時計の幅から映像の占める範囲を推定。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/westLip	推定	このサイト		西の大型画面の上下の橙の帯 上端の張り出しと下端の帯。時期で違う色は橙を採用。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/eastFoot	推定	このサイト		東の大型画面の横桁を受ける基礎 黄の桁の下は見えにくいため主柱の通りに合わせた。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/summitSnow	推定	このサイト		富士山の冠雪部 山頂と左右の肩から雪線を補間。雲と時期で変わるため雪筋は推定。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/screenTrim	推定	このサイト		東西の大型画面の映像枠 映像境界の黒い縁。太さと出幅は推定。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/westLadder	推定	このサイト		西の大型画面の右端の保守用の縦枠 箱の高さと枠の幅から横桟の間隔を推定。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/shelterGlass	推定	このサイト		チームと中央小型ベンチの透明な覆い 正面枠から後ろの壁までの余白で曲面と側面を推定。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/panelLegs	推定	このサイト		電光板と置き看板の支脚 連続する支脚の間隔と板の高さから奥への張り出しを推定。
+IAIスタジアム日本平（清水日本平運動公園球技場）	/parts/netTies	推定	このサイト		網支柱とゴールネットの上端をつなぐロープ ポール上部の金具と共通ゴール網の奥の角を結んだ。
+IAIスタジアム日本平（清水日本平運動公園球技場）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		空中写真でピッチの白線を読み取った。
 豊田スタジアム	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。ほかのスタジアムと同じ値。写真には人が写っておらず、撮った人の姿勢も分からないので、写真からは決められない。
 豊田スタジアム	/shell/chairs	写真から（一部は推定）	commons.wikimedia.org		
 豊田スタジアム	/shell/roof	写真から	commons.wikimedia.org		x と y はピッチの中央からの絶対値（m）、z はピッチの面から。メインとバック、南と北は鏡に映した同じ形で、片側にだけある物は、その節に書く。高さの誤差は ±0.5 m。
@@ -1047,6 +1117,23 @@ YANMAR HANASAKA STADIUM（長居球技場）	web/stadiums/sakura/support.js の 
 ノエビアスタジアム神戸（御崎公園球技場）	/parts/seat_pitch_chair	推定	このサイト		THE PITCH の椅子（えんじ）。 大きく写った写真が無い。VIP と同じ形とした
 ノエビアスタジアム神戸（御崎公園球技場）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		空中写真から。
 ノエビアスタジアム神戸（御崎公園球技場）	web/stadiums/kobe/index.js の kit（服の色）	推定	このサイト		描いた絵の見え方で調整した。
+JFE晴れの国スタジアム	/dims/origin	図や空中写真から計測	maps.gsi.go.jp		空中写真から読んだピッチ中央の緯度、経度と長手方向の方位角。
+JFE晴れの国スタジアム	/dims/main_wings	推定	maps.gsi.go.jp		メイン両端の位置は空中写真で確認した。区画は直線部分の両端から放射状に配置した。
+JFE晴れの国スタジアム	/dims/main_front	写真に合わせた	maps.gsi.go.jp		前壁の上端。中央の3点は空中写真の位置と、客席の写真から求めた。
+JFE晴れの国スタジアム	/dims/back_wings	推定	maps.gsi.go.jp		空中写真に写る階段と出入口の位置を使い、両端の区画の幅を推定した。
+JFE晴れの国スタジアム	/dims/back_front	図や空中写真から計測	maps.gsi.go.jp		空中写真に写る白い縁から読み取った。
+JFE晴れの国スタジアム	/dims/roof_rearPlan	推定	maps.gsi.go.jp		空中写真の後縁の位置を前縁のずれに合わせて補正した。背面の高さは推定。
+JFE晴れの国スタジアム	/dims/roof_postGrid	推定	このサイト		中央の柱組はx=0.4±(0.5+i)×5.7、y=-88.6、組内の間隔1.25。両端はpostsを参照
+JFE晴れの国スタジアム	/dims/north_bank	推定	maps.gsi.go.jp		北側の地面の断面を、空中写真と芝生や大型画面の下が見える写真から推定した。
+JFE晴れの国スタジアム	/rows/B-N	推定	このサイト		バックスタンド北側の211〜360番は、南側の同じ列の1〜150番を左右に反転し、361から南側の席番号を引いて求めた。
+JFE晴れの国スタジアム	/parts/canopy	写真から（一部は推定）	maps.gsi.go.jp		メイン屋根上面と軒先 空中写真から後縁の位置と勾配を推定した。
+JFE晴れの国スタジアム	/parts/soffit	推定	maps.gsi.go.jp		屋根下面 屋根の後縁は空中写真で確認した。部材の寸法は推定。
+JFE晴れの国スタジアム	/parts/posts	推定	maps.gsi.go.jp		上段後方の白い対の柱 屋根の後縁は空中写真で確認した。部材の寸法は推定。
+JFE晴れの国スタジアム	/parts/truss	推定	maps.gsi.go.jp		屋根の弦材と斜材 屋根の後縁は空中写真で確認した。部材の寸法は推定。
+JFE晴れの国スタジアム	/parts/purlins	推定	maps.gsi.go.jp		母屋材と屋根の継ぎ目 屋根の後縁は空中写真で確認した。部材の寸法は推定。
+JFE晴れの国スタジアム	/parts/windows	推定	maps.gsi.go.jp		諸室のガラスと窓枠 屋根の後縁は空中写真で確認した。部材の寸法は推定。
+JFE晴れの国スタジアム	/parts/lighting	推定	maps.gsi.go.jp		屋根前面の灯具 屋根の後縁は空中写真で確認した。部材の寸法は推定。
+JFE晴れの国スタジアム	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		空中写真でピッチの白線を読み取った。
 エディオンピースウイング広島（広島サッカースタジアム）	/dims/eye_height_seated	推定	このサイト		座った人の目の高さ（床から）。ほかのスタジアムと同じ値。
 エディオンピースウイング広島（広島サッカースタジアム）	/dims/eye_height_wheelchair	推定	このサイト		車いすに座った人の目の高さ。仮の値。
 エディオンピースウイング広島（広島サッカースタジアム）	/dims/roof_inner_north	写真に合わせた	maps.gsi.go.jp		北の屋根の前の縁まで。写真から測り直した /shell/roof/edge と同じ。平面図では 58.5、確認に使った国土地理院の空中写真では 60.0。
@@ -1251,3 +1338,25 @@ YANMAR HANASAKA STADIUM（長居球技場）	web/stadiums/sakura/support.js の 
 エディオンピースウイング広島（広島サッカースタジアム）	/parts/wall_south_end	写真から	commons.wikimedia.org		南の上の段の、両端の壁
 エディオンピースウイング広島（広島サッカースタジアム）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		向きは、工事中の空中写真の屋根の骨組みから。中央は、その写真を図面と座席図に合わせて決めた。撮影の時、白線はまだ無かった。
 エディオンピースウイング広島（広島サッカースタジアム）	web/stadiums/hiroshima/index.js の kit（服の色）	推定	このサイト		何から決めたかの記録は残っていない。
+ベスト電器スタジアム（東平尾公園博多の森球技場）	/dims/pitch_length	図や空中写真から計測	maps.gsi.go.jp		空中写真でゴールライン間を測ると104.97 m。105 mとした。
+ベスト電器スタジアム（東平尾公園博多の森球技場）	/dims/pitch_width	図や空中写真から計測	maps.gsi.go.jp		両タッチラインの外側の間隔。
+ベスト電器スタジアム（東平尾公園博多の森球技場）	/dims/eye_height_seated	推定	このサイト		座位の目の高さ。撮影者が立った位置や手持ちカメラの高さとは別。
+ベスト電器スタジアム（東平尾公園博多の森球技場）	/dims/back_first	図と写真から	maps.gsi.go.jp		バックの座席の色が変わる位置を空中写真と客席からの写真で照合した。
+ベスト電器スタジアム（東平尾公園博多の森球技場）	/dims/end_step	図と写真から	maps.gsi.go.jp		空中写真で青い部分の奥行きを約16 mと読み、客席の写真で最後列を確認した。
+ベスト電器スタジアム（東平尾公園博多の森球技場）	/dims/end_rise	図と写真から	maps.gsi.go.jp		南の19列の座面の高低差を18で割った。北は空中写真の段数と客席の写真を照合した。
+ベスト電器スタジアム（東平尾公園博多の森球技場）	/dims/arch_front	図と写真から	maps.gsi.go.jp		空中写真で屋根が中心からずれて写る分を補正し、客席から見た前面と照合した。
+ベスト電器スタジアム（東平尾公園博多の森球技場）	/dims/arch_width	図や空中写真から計測	maps.gsi.go.jp		空中写真で、アーチの中央付近にある灰色の帯の幅を測った。
+ベスト電器スタジアム（東平尾公園博多の森球技場）	/plan/end	図や空中写真から計測（一部は推定）	maps.gsi.go.jp		空中写真でゴール裏の青い部分の奥行きを測った。外側の席の番号は推定。
+ベスト電器スタジアム（東平尾公園博多の森球技場）	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		空中写真でピッチの白線を読み取った。
+PEACE STADIUM Connected by SoftBank	/dims/eye_height_seated	推定	このサイト		既存会場と同じ着座時の床からの高さ
+PEACE STADIUM Connected by SoftBank	/dims/north_azimuth	図や空中写真から計測	maps.gsi.go.jp		空中写真の白線から、北ゴールに向かう方位角を度で求めた。
+PEACE STADIUM Connected by SoftBank	/parts/bowlTread	推定	このサイト		全段の踏面。斜め区画を含む 座席表の列心の前後に踏面の半分。隅は列端どうしを補間。
+PEACE STADIUM Connected by SoftBank	/parts/bowlRiser	推定	このサイト		各列の蹴上げと隅の側面 隣接する列の床高差。入口に接する端は側壁まで下ろす。
+PEACE STADIUM Connected by SoftBank	/parts/bowlAisle	推定	このサイト		上段3列後の横通路、段床の前後の平場、隅の渡り床 sectionsの通路幅と前後の列境界に合わせる。
+PEACE STADIUM Connected by SoftBank	/parts/bowlReveal	推定	このサイト		出入口の奥行き、側壁、見込み、開口端の袖壁 入口の奥は隠れるため、段床までの距離と入口の幅から推定。
+PEACE STADIUM Connected by SoftBank	/parts/hotelBase	推定	このサイト		ホテル下の壁と低層部の壁、両端の斜めの壁 下段の最後列の後端55.9を超える所に壁を仮置き。斜めの壁は327・328の客席に重ならないよう両端を(±73,47.2)と推定
+PEACE STADIUM Connected by SoftBank	/parts/cityHills	図や空中写真から計測（一部は推定）	maps.gsi.go.jp、registry.opendata.aws	https://maps.gsi.go.jp/development/ichiran.html#dem https://registry.opendata.aws/dataforgood-fb-forests/ https://registry.opendata.aws/terrain-tiles	手前の山腹と樹冠 ホテル側の近景は標高に木の高さを足し、方位2度ごとに距離250〜1,700 mで最も高く見える点を選んだ。ほかの近景には Terrain Tiles を使った。
+PEACE STADIUM Connected by SoftBank	/parts/cityRidge	図や空中写真から計測（一部は推定）	registry.opendata.aws	https://registry.opendata.aws/terrain-tiles	奥の青灰色の稜線 Terrain Tiles の標高から、方位2度ごとに距離1,700〜12,500 mで最も高く見える点を選んだ。1,800 mより遠い点は、見上げる角度を変えずに1,800 mまで近づけた。
+PEACE STADIUM Connected by SoftBank	/parts/roofTop	図と写真から（一部は推定）	maps.gsi.go.jp		メイン、北、南の折板屋根。空に接する内縁と両端の折れ 外周は空中写真から読み取った。内縁の位置は客席からの写真で補った。
+PEACE STADIUM Connected by SoftBank	/parts/roofTail	推定	このサイト		両ゴール裏のV字支点より後ろで引張材につながる梁 V字支点の奥は写真に写らない。外縁から0.55 m内側の引張材まで下弦を延ばした。
+PEACE STADIUM Connected by SoftBank	web/stadiums/index.js の places と facing（ピッチの中央と向き）	図や空中写真から計測	maps.gsi.go.jp		空中写真でピッチの白線を読み取った。

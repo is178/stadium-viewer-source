@@ -1,0 +1,98 @@
+{
+ "names": {
+  "official": "PEACE STADIUM Connected by SoftBank"
+ },
+ "capacity": {
+  "total": 20268
+ },
+ "dims": {
+  "eye_height_seated": {
+   "value": 1.2
+  },
+  "seat_pitch": {
+   "value": 0.5
+  },
+  "north_azimuth": {
+   "value": 327.5
+  }
+ },
+ "ticket_areas": {},
+ "sections": {
+  "main": [
+   {
+    "first": 40.558,
+    "floor": 0.45,
+    "tread": 0.894,
+    "rise": 0.37,
+    "last": 20
+   },
+   {
+    "first": 54.45,
+    "floor": 11.05,
+    "tread": 0.85,
+    "rise": 0.58,
+    "last": 14,
+    "aisle": {
+     "after": 3,
+     "depth": 1.6,
+     "rise": 1.445
+    }
+   }
+  ],
+  "back": [
+   {
+    "first": 40.42,
+    "floor": 0.6,
+    "tread": 0.86,
+    "rise": 0.373,
+    "last": 19,
+    "rear": {
+     "after": 10,
+     "rise": 0.452
+    }
+   }
+  ],
+  "north": [
+   {
+    "first": 58.2,
+    "floor": 0.26,
+    "tread": 0.8,
+    "rise": 0.361,
+    "last": 22
+   },
+   {
+    "first": 72.6,
+    "floor": 11.03,
+    "tread": 0.76,
+    "rise": 0.605,
+    "last": 13,
+    "aisle": {
+     "after": 3,
+     "depth": 2.94,
+     "rise": 1.62
+    }
+   }
+  ],
+  "south": [
+   {
+    "first": 57.9,
+    "floor": 0.25,
+    "tread": 0.8,
+    "rise": 0.361,
+    "last": 22
+   },
+   {
+    "first": 72.6,
+    "floor": 11.03,
+    "tread": 0.76,
+    "rise": 0.605,
+    "last": 13,
+    "aisle": {
+     "after": 3,
+     "depth": 2.94,
+     "rise": 1.62
+    }
+   }
+  ]
+ }
+}

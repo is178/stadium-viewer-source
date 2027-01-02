@@ -18,7 +18,7 @@
 
 ## 国土地理院「地理院タイル」
 
-国土地理院がウェブで公開している、地図と空中写真です。空中写真から、ピッチの向きと位置を読み取りました。一部の会場では、スタンド、屋根、まわりの物の位置も読み取りました。空中写真や地図そのものは載せていません。味の素では、標高タイルから高さも読み取りました。吹田は、空中写真ではなく、標準地図から読み取りました。広島は、工事中の空中写真を使いました。
+国土地理院がウェブで公開している、地図と空中写真です。空中写真から、ピッチの向きと位置を読み取りました。一部の会場では、スタンド、屋根、まわりの物の位置も読み取りました。空中写真や地図そのものは載せていません。味の素では、標高タイルから高さも読み取りました。吹田は、空中写真ではなく、標準地図から読み取りました。広島は、工事中の空中写真を使いました。長崎では、標高タイル（DEM5A、DEM10B）を加工して、ホテル側に見える手前の山の形を作りました。
 
 <https://maps.gsi.go.jp/development/ichiran.html>（利用規約 <https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html>）
 
@@ -30,15 +30,20 @@
 - 埼玉スタジアム2002
 - Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）
 - 味の素スタジアム（東京スタジアム）
+- 町田GIONスタジアム（町田市立陸上競技場）
 - 三協フロンテア柏スタジアム（日立柏サッカー場）
 - フクダ電子アリーナ（千葉市蘇我球技場）
 - メルカリスタジアム（カシマ）
+- IAIスタジアム日本平（清水日本平運動公園球技場）
 - 豊田スタジアム
 - サンガスタジアム by KYOCERA（京都府立京都スタジアム）
 - パナソニック スタジアム 吹田（市立吹田サッカースタジアム）
 - YANMAR HANASAKA STADIUM（長居球技場）
 - ノエビアスタジアム神戸（御崎公園球技場）
+- JFE晴れの国スタジアム
 - エディオンピースウイング広島（広島サッカースタジアム）
+- ベスト電器スタジアム（東平尾公園博多の森球技場）
+- PEACE STADIUM Connected by SoftBank
 
 ## Wikimedia Commons の写真
 
@@ -74,6 +79,10 @@ Wikimedia Commons は、写真などを、使ってよい条件と一緒に公�
 - [Ajinomoto Stadium2c.jpg](https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium2c.jpg) 江戸村のとくぞう、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
 - [Ajisuta-track1.jpg](https://commons.wikimedia.org/wiki/File:Ajisuta-track1.jpg) 大谷 実、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
 - [Ajisuta-track2.jpg](https://commons.wikimedia.org/wiki/File:Ajisuta-track2.jpg) 大谷 実、CC BY-SA 4.0（<https://creativecommons.org/licenses/by-sa/4.0/>）
+
+### 町田GIONスタジアム（町田市立陸上競技場）
+
+- [Machida-Gion 20211003.jpg](https://commons.wikimedia.org/wiki/File:Machida-Gion_20211003.jpg) TSUBAME98、CC0（<http://creativecommons.org/publicdomain/zero/1.0/deed.en>）
 
 ### 三協フロンテア柏スタジアム（日立柏サッカー場）
 
@@ -170,6 +179,16 @@ Wikimedia Commons は、写真などを、使ってよい条件と一緒に公�
 
 <https://www.moaru.net/>
 
+## 長崎の山の形に使った標高と木の高さ
+
+PEACE STADIUM Connected by SoftBankのホテル側に見える手前の山は、木の高さを国土地理院の標高に足して作りました。
+木の高さには、High Resolution Canopy Height Maps（Meta and World Resources Institute (WRI)、2024年、CC BY 4.0）を使いました。データを取得した日は2027年1月1日です。
+Source imagery for CHM © 2016 Maxar. 衛星画像そのものは使っていません。
+そのほかの手前の山と、奥の稜線には、Terrain Tiles の標高を使いました。出典は次の「日本の地図の絵」の「標高と海の深さ」にあります。
+手前と奥でそれぞれ、方位2度ごとに最も高く見える点を選びました。1,800 m より遠い点は、見上げる角度を変えずに 1,800 m まで近づけました。
+
+<https://registry.opendata.aws/dataforgood-fb-forests/>（利用条件 <https://creativecommons.org/licenses/by/4.0/>）
+
 ## 日本の地図の絵
 
 スタジアムへ移るときに出る、日本の地図の絵（`web/fly/`）の元のデータです。「画素」は絵を作る点の1つずつ、「補間」はまわりの値から間の値を計算することです。
@@ -177,7 +196,7 @@ Wikimedia Commons は、写真などを、使ってよい条件と一緒に公�
 標高と海の深さ  
 Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration  
 GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey  
-Terrain Tiles was accessed on 2026-12-23 and 2026-12-25 from https://registry.opendata.aws/terrain-tiles  
+Terrain Tiles was accessed on 2026-12-23, 2026-12-25 and 2026-12-31 from https://registry.opendata.aws/terrain-tiles  
 日本の地図では、Terrain Tiles の標高に 3,800 m の上限を設け、画素ごとに高さを補間しました。海面より低い平野や明石沖の一部を補正し、地形をなめらかにして、起伏に陰影を付けました。  
 陸の色、湖、市街地  
 Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com  
@@ -201,17 +220,17 @@ three.js（Copyright © 2010-2024 three.js authors、MIT License）の一部を�
 
 ### 種類ごとの行数
 
-表は 1,252 行です。
+表は 1,361 行です。
 
 | 種類 | 行 | うち一部は推定 |
 |---|--:|--:|
 | 公表値 | 1 |  |
 | 公表値と写真から | 1 |  |
-| 図と写真から | 45 | 6 |
-| 図や空中写真から計測 | 25 | 2 |
-| 写真から | 840 | 169 |
-| 写真に合わせた | 161 | 37 |
-| 推定 | 171 |  |
+| 図と写真から | 51 | 7 |
+| 図や空中写真から計測 | 40 | 5 |
+| 写真から | 841 | 170 |
+| 写真に合わせた | 162 | 37 |
+| 推定 | 257 |  |
 | 見出し | 8 |  |
 
 「推定」は、資料だけでは決まらず、このサイトの制作者が決めた値です。掲載元が書いてあっても、その資料に値が載っているわけではありません。
@@ -220,31 +239,40 @@ three.js（Copyright © 2010-2024 three.js authors、MIT License）の一部を�
 
 1つの行に掲載元が2つあるときは、両方に数えています。
 
-| 会場 | [commons.wikimedia.org](https://commons.wikimedia.org/) | [maps.gsi.go.jp](https://maps.gsi.go.jp/) | [www.city.kobe.lg.jp](https://www.city.kobe.lg.jp/) |
-|---|--:|--:|--:|
-| 日産スタジアム（横浜国際総合競技場） |  | 14 |  |
-| ニッパツ三ツ沢球技場（三ツ沢公園球技場） |  | 5 |  |
-| MUFGスタジアム（国立競技場） | 1 | 3 |  |
-| 埼玉スタジアム2002 |  | 3 |  |
-| Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場） |  | 73 |  |
-| 味の素スタジアム（東京スタジアム） | 50 | 4 |  |
-| 三協フロンテア柏スタジアム（日立柏サッカー場） | 6 | 28 |  |
-| フクダ電子アリーナ（千葉市蘇我球技場） |  | 10 |  |
-| メルカリスタジアム（カシマ） | 223 | 31 |  |
-| 豊田スタジアム | 170 | 1 |  |
-| サンガスタジアム by KYOCERA（京都府立京都スタジアム） | 26 | 2 |  |
-| パナソニック スタジアム 吹田（市立吹田サッカースタジアム） | 121 | 3 |  |
-| YANMAR HANASAKA STADIUM（長居球技場） | 84 | 8 |  |
-| ノエビアスタジアム神戸（御崎公園球技場） | 63 | 2 | 1 |
-| エディオンピースウイング広島（広島サッカースタジアム） | 196 | 2 |  |
-| 合計 | 940 | 189 | 1 |
-| 合計のうち、推定を含む行 | 204 | 38 |  |
+| 会場 | [commons.wikimedia.org](https://commons.wikimedia.org/) | [maps.gsi.go.jp](https://maps.gsi.go.jp/) | [registry.opendata.aws](https://registry.opendata.aws/) | [www.city.kobe.lg.jp](https://www.city.kobe.lg.jp/) |
+|---|--:|--:|--:|--:|
+| 日産スタジアム（横浜国際総合競技場） |  | 14 |  |  |
+| ニッパツ三ツ沢球技場（三ツ沢公園球技場） |  | 5 |  |  |
+| MUFGスタジアム（国立競技場） | 1 | 3 |  |  |
+| 埼玉スタジアム2002 |  | 3 |  |  |
+| Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場） |  | 73 |  |  |
+| 味の素スタジアム（東京スタジアム） | 50 | 4 |  |  |
+| 町田GIONスタジアム（町田市立陸上競技場） | 2 | 5 |  |  |
+| 三協フロンテア柏スタジアム（日立柏サッカー場） | 6 | 28 |  |  |
+| フクダ電子アリーナ（千葉市蘇我球技場） |  | 10 |  |  |
+| メルカリスタジアム（カシマ） | 223 | 31 |  |  |
+| IAIスタジアム日本平（清水日本平運動公園球技場） |  | 9 |  |  |
+| 豊田スタジアム | 170 | 1 |  |  |
+| サンガスタジアム by KYOCERA（京都府立京都スタジアム） | 26 | 2 |  |  |
+| パナソニック スタジアム 吹田（市立吹田サッカースタジアム） | 121 | 3 |  |  |
+| YANMAR HANASAKA STADIUM（長居球技場） | 84 | 8 |  |  |
+| ノエビアスタジアム神戸（御崎公園球技場） | 63 | 2 |  | 1 |
+| JFE晴れの国スタジアム |  | 15 |  |  |
+| エディオンピースウイング広島（広島サッカースタジアム） | 196 | 2 |  |  |
+| ベスト電器スタジアム（東平尾公園博多の森球技場） |  | 9 |  |  |
+| PEACE STADIUM Connected by SoftBank |  | 4 | 2 |  |
+| 合計 | 942 | 231 | 2 | 1 |
+| 合計のうち、推定を含む行 | 206 | 62 | 2 |  |
 
 表の「資料のページ」の欄にあるアドレスは、次のとおりです。
 
+- <https://commons.wikimedia.org/wiki/File:Machida-Gion_20211003.jpg>
 - <https://maps.gsi.go.jp/development/ichiran.html>
 - <https://maps.gsi.go.jp/>
 - <https://maps.gsi.go.jp/development/ichiran.html#nendo>
+- <https://maps.gsi.go.jp/development/ichiran.html#dem>
+- <https://registry.opendata.aws/dataforgood-fb-forests/>
+- <https://registry.opendata.aws/terrain-tiles>
 - <https://www.city.kobe.lg.jp/a05822/kigyorenkei/namingrights.html>
 
 ### 「値の場所」の欄の読み方

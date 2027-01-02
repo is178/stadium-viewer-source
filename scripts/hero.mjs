@@ -12,7 +12,7 @@ import { score, standard, worse } from './quality.mjs'
 import { serve } from './serve.mjs'
 
 // スタジアムごとに、座る席と、そこから飛んでいく席。row を書かなければ、そのブロックを開いたときの列。
-const seats = { nissan: ['W13', 'S25'], mitsuzawa: ['メイン前102-122', '東サイド後109-120'], kokuritsu: ['108', '349'], saitama: ['204', '505'], todoroki: ['108', '2階J'], ajinomoto: ['下層B221', '上層N121'], kashiwa: ['SF89-114', 'SR77-96'], fukuari: ['ML49-104', 'NU82-157'], kashima: ['下層E', '上層K'], toyota: ['E12', 'S24'], sanga: ['W9', 'E30'], suita: ['A10', 'C32'], sakura: ['下層98-109', '上層188-204'], kobe: ['E1-181', 'W3-171'], hiroshima: ['104', '505'] }
+const seats = { nissan: ['W13', 'S25'], mitsuzawa: ['メイン前102-122', '東サイド後109-120'], kokuritsu: ['108', '349'], saitama: ['204', '505'], todoroki: ['108', '2階J'], ajinomoto: ['下層B221', '上層N121'], machida: ['ZD', '西F'], kashiwa: ['SF89-114', 'SR77-96'], fukuari: ['ML49-104', 'NU82-157'], kashima: ['下層E', '上層K'], shimizu: ['SSS', 'P2'], toyota: ['E12', 'S24'], sanga: ['W9', 'E30'], suita: ['A10', 'C32'], sakura: ['下層98-109', '上層188-204'], kobe: ['E1-181', 'W3-171'], okayama: ['M9', 'B14'], hiroshima: ['104', '505'], fukuoka: ['M2', 'N2'], nagasaki: ['109', '333'] }
 // 1つのスタジアムの時間（ミリ秒）。座って hold、go で飛び、また座り、最後の fade で次のスタジアムへ溶ける。
 const TIME = { each: 4200, hold: 900, go: 2100, fade: 450 }, FPS = 30, SHAPES = { wide: { size: [1120, 700], fov: 74, pitch: 0.02 }, tall: { size: [540, 1168], fov: 46, pitch: -0.06 } }
 

@@ -3,7 +3,7 @@
 標高と海の深さ
 Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration
 GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey
-Terrain Tiles was accessed on 2026-12-23 and 2026-12-25 from https://registry.opendata.aws/terrain-tiles
+Terrain Tiles was accessed on 2026-12-23, 2026-12-25 and 2026-12-31 from https://registry.opendata.aws/terrain-tiles
 日本の地図では、Terrain Tiles の標高に 3,800 m の上限を設け、画素ごとに高さを補間しました。海面より低い平野や明石沖の一部を補正し、地形をなめらかにして、起伏に陰影を付けました。
 
 陸の色、湖、市街地

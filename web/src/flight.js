@@ -5,16 +5,22 @@ import { places } from '../stadiums/index.js'
 import { PITCH } from './field.js'
 
 const MAPS = {
+  nagasakibay: [130, 32.759034, 129.864947],
+  hizen: [700, 32.759034, 129.864947],
+  bizen: [130, 34.680666, 133.919649],
+  suruga: [130, 34.984678, 138.481243],
   japan: [3600, 35.55, 139.65],
   honshu: [700, 35.55, 139.65],
   tokai: [700, 35.0846, 137.1708],
   kinki: [700, 34.82, 135.40],
   chugoku: [700, 34.4010, 132.4536],
+  kyushu: [700, 33.585897, 130.460792],
   bay: [130, 35.55, 139.65],
   kashimanada: [130, 35.9917, 140.6403],
   mikawa: [130, 35.0846, 137.1708],
   aki: [130, 34.4010, 132.4536],
-  kansai: [130, 34.82, 135.40]
+  kansai: [130, 34.82, 135.40],
+  hakata: [130, 33.585897, 130.460792]
 }
 const CENTRE = MAPS.japan.slice(1), SIDE = { town: 0.64, pitch: 0.212 }   // SIDE は、スタジアムの絵の一辺の長さ（km）
 const html = document.documentElement, box = document.querySelector('#flight'), rad = Math.PI / 180, mix = (a, b, k) => a + (b - a) * k

@@ -49,7 +49,7 @@
     }
     // トップページか、ほかのスタジアムから来たときは、移動の映像（src/flight.js）で始める。映像の最初の絵だけ、画面が出る前に置いておく。前のページで映像を飛ばしていたら（#direct）、流さない。
     {
-      const root = document.documentElement, at = url => (url.pathname + url.search).match(/(?:^\/|stadium=)(nissan|mitsuzawa|kokuritsu|saitama|todoroki|ajinomoto|kashiwa|fukuari|kashima|toyota|sanga|suita|sakura|kobe|hiroshima)\b/)?.[1], from = document.referrer && new URL(document.referrer), direct = location.hash === '#direct'
+      const root = document.documentElement, at = url => (url.pathname + url.search).match(/(?:^\/|stadium=)(nissan|mitsuzawa|kokuritsu|saitama|todoroki|ajinomoto|machida|kashiwa|fukuari|kashima|shimizu|toyota|sanga|suita|sakura|kobe|okayama|hiroshima|fukuoka|nagasaki)\b/)?.[1], from = document.referrer && new URL(document.referrer), direct = location.hash === '#direct'
       if (direct) history.replaceState(null, '', location.pathname + location.search)
       const id = !direct && from && from.origin === location.origin && performance.getEntriesByType('navigation')[0]?.type === 'navigate' && canFly() && (at(from) ?? (/^\/(web\/)?(index\.html)?$/.test(from.pathname) && 'top'))
       const box = document.querySelector('#flight')

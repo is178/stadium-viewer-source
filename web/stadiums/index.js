@@ -5,15 +5,20 @@ export const names = {
   saitama: '埼玉スタジアム2002',
   todoroki: 'Uvanceとどろきスタジアム by Fujitsu（等々力陸上競技場）',
   ajinomoto: '味の素スタジアム（東京スタジアム）',
+  machida: '町田GIONスタジアム（町田市立陸上競技場）',
   kashiwa: '三協フロンテア柏スタジアム（日立柏サッカー場）',
   fukuari: 'フクダ電子アリーナ（千葉市蘇我球技場）',
   kashima: 'メルカリスタジアム（カシマ）',
+  shimizu: 'IAIスタジアム日本平（清水日本平運動公園球技場）',
   toyota: '豊田スタジアム',
   sanga: 'サンガスタジアム by KYOCERA（京都府立京都スタジアム）',
   suita: 'パナソニック スタジアム 吹田（市立吹田サッカースタジアム）',
   sakura: 'YANMAR HANASAKA STADIUM（長居球技場）',
   kobe: 'ノエビアスタジアム神戸（御崎公園球技場）',
-  hiroshima: 'エディオンピースウイング広島（広島サッカースタジアム）'
+  okayama: 'JFE晴れの国スタジアム',
+  hiroshima: 'エディオンピースウイング広島（広島サッカースタジアム）',
+  fukuoka: 'ベスト電器スタジアム（東平尾公園博多の森球技場）',
+  nagasaki: 'PEACE STADIUM Connected by SoftBank'
 }
 export const stadiums = {
   nissan: () => import('./nissan/index.js'),
@@ -22,15 +27,20 @@ export const stadiums = {
   saitama: () => import('./saitama/index.js'),
   todoroki: () => import('./todoroki/index.js'),
   ajinomoto: () => import('./ajinomoto/index.js'),
+  machida: () => import('./machida/index.js'),
   kashiwa: () => import('./kashiwa/index.js'),
   fukuari: () => import('./fukuari/index.js'),
   kashima: () => import('./kashima/index.js'),
+  shimizu: () => import('./shimizu/index.js'),
   toyota: () => import('./toyota/index.js'),
   sanga: () => import('./sanga/index.js'),
   suita: () => import('./suita/index.js'),
   sakura: () => import('./sakura/index.js'),
   kobe: () => import('./kobe/index.js'),
-  hiroshima: () => import('./hiroshima/index.js')
+  okayama: () => import('./okayama/index.js'),
+  hiroshima: () => import('./hiroshima/index.js'),
+  fukuoka: () => import('./fukuoka/index.js'),
+  nagasaki: () => import('./nagasaki/index.js')
 }
 // ピッチの中央の、緯度と経度。移動の映像（web/src/flight.js）で、日本のどこへ降りるかに使う。
 export const places = {
@@ -40,15 +50,20 @@ export const places = {
   saitama: [35.9031, 139.7176],
   todoroki: [35.5858, 139.6527],
   ajinomoto: [35.6643, 139.5271],
+  machida: [35.592564, 139.438890],
   kashiwa: [35.848448, 139.97510],
   fukuari: [35.57752, 140.12286],
   kashima: [35.99199, 140.6404],
+  shimizu: [34.984678, 138.481243],
   toyota: [35.08455, 137.17089],
   sanga: [35.017195, 135.584861],
   suita: [34.802727, 135.538161],
   sakura: [34.615347, 135.516445],
   kobe: [34.656687, 135.16898],
-  hiroshima: [34.401661, 132.453754]
+  okayama: [34.6806656, 133.9196491],
+  hiroshima: [34.401661, 132.453754],
+  fukuoka: [33.585897, 130.460792],
+  nagasaki: [32.759034, 129.864947]
 }
 export const facing = {
   nissan: 320.35,
@@ -57,13 +72,18 @@ export const facing = {
   saitama: -0.1,
   todoroki: -0.13,
   ajinomoto: 343.19,
+  machida: 299.83,
   kashiwa: 132.46,
   fukuari: 349,
   kashima: 10.21,
+  shimizu: 261.75748,
   toyota: 345.87,
   sanga: 356.07,
   suita: 15.6,
   sakura: 26.75,
   kobe: 352.95,
-  hiroshima: 18.3
+  okayama: 356.4,
+  hiroshima: 18.3,
+  fukuoka: 15.84,
+  nagasaki: 327.5
 }

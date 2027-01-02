@@ -80,15 +80,20 @@
       <a href="./stadium.html?stadium=saitama"><img src="./top/saitama.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>埼玉<wbr>スタジアム2002</b></a>
       <a href="./stadium.html?stadium=todoroki"><img src="./top/todoroki.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>Uvanceとどろき<wbr>スタジアム <small lang="en">by Fujitsu</small><small>（等々力陸上競技場）</small></b></a>
       <a href="./stadium.html?stadium=ajinomoto"><img src="./top/ajinomoto.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>味の素<wbr>スタジアム<small>（東京スタジアム）</small></b></a>
+      <a href="./stadium.html?stadium=machida"><img src="./top/machida.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>町田GION<wbr>スタジアム<small>（町田市立<wbr>陸上競技場）</small></b></a>
       <a href="./stadium.html?stadium=kashiwa"><img src="./top/kashiwa.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>三協フロンテア<wbr>柏スタジアム<small>（日立柏サッカー場）</small></b></a>
       <a href="./stadium.html?stadium=fukuari"><img src="./top/fukuari.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>フクダ電子<wbr>アリーナ<small>（千葉市<wbr>蘇我球技場）</small></b></a>
       <a href="./stadium.html?stadium=kashima"><img src="./top/kashima.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>メルカリ<wbr>スタジアム<small>（カシマ）</small></b></a>
+      <a href="./stadium.html?stadium=shimizu"><img src="./top/shimizu.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>IAIスタジアム<wbr>日本平<small>（清水日本平<wbr>運動公園球技場）</small></b></a>
       <a href="./stadium.html?stadium=toyota"><img src="./top/toyota.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>豊田<wbr>スタジアム</b></a>
       <a href="./stadium.html?stadium=sanga"><img src="./top/sanga.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>サンガ<wbr>スタジアム <small lang="en">by KYOCERA</small><small>（京都府立<wbr>京都スタジアム）</small></b></a>
       <a href="./stadium.html?stadium=suita"><img src="./top/suita.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>パナソニック <wbr>スタジアム <wbr>吹田<small>（市立吹田<wbr>サッカースタジアム）</small></b></a>
       <a href="./stadium.html?stadium=sakura"><img src="./top/sakura.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>YANMAR <wbr>HANASAKA <wbr>STADIUM<small>（長居球技場）</small></b></a>
       <a href="./stadium.html?stadium=kobe"><img src="./top/kobe.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>ノエビア<wbr>スタジアム<wbr>神戸<small>（御崎公園球技場）</small></b></a>
+      <a href="./stadium.html?stadium=okayama"><img src="./top/okayama.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>JFE晴れの国<wbr>スタジアム</b></a>
       <a href="./stadium.html?stadium=hiroshima"><img src="./top/hiroshima.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>エディオン<wbr>ピースウイング<wbr>広島<small>（広島サッカー<wbr>スタジアム）</small></b></a>
+      <a href="./stadium.html?stadium=fukuoka"><img src="./top/fukuoka.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>ベスト電器<wbr>スタジアム<small>（東平尾公園<wbr>博多の森球技場）</small></b></a>
+      <a href="./stadium.html?stadium=nagasaki"><img src="./top/nagasaki.webp" alt="" width="400" height="230" loading="lazy" fetchpriority="low"><b>PEACE STADIUM<small> Connected by SoftBank</small></b></a>
     </nav>
     <footer><a href="./credits/">出典</a></footer>
   </main>
@@ -122,7 +127,7 @@
         tall.addEventListener('change', from); from()
       }
       // 画面の絵が出そろってから、移動の映像の絵と、次のページのプログラム（公開版で data-next に入る）を読み、そのあとで動画を読む。スタジアムごとの絵は、指かカーソルが乗ったときに読む。
-      const picture = name => Object.assign(new Image(), { src: `./fly/${name}.webp` }).decode(), far = { kashima: ['kashimanada'], toyota: ['tokai', 'mikawa'], hiroshima: ['chugoku', 'aki'], suita: ['kinki', 'kansai'], sakura: ['kinki', 'kansai'], kobe: ['kinki', 'kansai'], sanga: ['kinki', 'kansai'] }   // far は、関東の外のスタジアムの近くの地図（src/flight.js の MAPS）
+      const picture = name => Object.assign(new Image(), { src: `./fly/${name}.webp` }).decode(), far = { nagasaki: ['hizen', 'nagasakibay'], okayama: ['kinki', 'bizen'], shimizu: ['tokai', 'suruga'], kashima: ['kashimanada'], toyota: ['tokai', 'mikawa'], hiroshima: ['chugoku', 'aki'], suita: ['kinki', 'kansai'], sakura: ['kinki', 'kansai'], kobe: ['kinki', 'kansai'], sanga: ['kinki', 'kansai'], fukuoka: ['kyushu', 'hakata'] }   // far は、関東の外のスタジアムの近くの地図（src/flight.js の MAPS）
       addEventListener('load', async () => {
         if (frugal) return
         for (const href of document.documentElement.dataset.next?.split(' ') ?? []) document.head.append(Object.assign(document.createElement('link'), { rel: 'modulepreload', href }))

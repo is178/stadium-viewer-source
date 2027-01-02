@@ -57,6 +57,37 @@ PolyForm Noncommercial License 1.0.0 と CC BY-NC 4.0 は、このサイトの�
    配るときは、3つの出典と、このサイトが標高をどう変えたかの説明を残してください。
    陸の色、湖、市街地に使った Natural Earth の出典も載せていますが、Natural Earth は表示を求めていません。
 
+【長崎の山の形の、元のデータ】　木の高さと標高
+   長崎のスタジアム（PEACE STADIUM Connected by SoftBank）の3Dで、まわりに見える山の形です。
+   web/stadiums/nagasaki/ridge.js の一部
+
+   手前の山のうち、スタジアムの隣のホテルがある側は、木の高さを、国土地理院の標高タイルの値に足して作りました。
+   そのほかの手前の山と、奥の稜線は、Terrain Tiles の標高から作りました。
+   どの山も、ピッチの中央から見て方位2度ごとに、最も高く見える点を選びました。
+   ピッチの中央から 1,800 m より遠い点は、見上げる角度を変えずに 1,800 m まで近づけました。
+
+   木の高さ　High Resolution Canopy Height Maps
+   Meta and World Resources Institute (WRI)、2024年（2027年1月1日に取得）
+   https://registry.opendata.aws/dataforgood-fb-forests/
+   Source imagery for CHM © 2016 Maxar.
+   Creative Commons 表示 4.0 国際（CC BY 4.0）　https://creativecommons.org/licenses/by/4.0/
+   配るときは、この出典と許諾の表示、上の変更の説明を残してください。
+   さらに変えたときは、変えたことも書いてください。
+
+   標高　国土地理院の標高タイル
+   https://maps.gsi.go.jp/development/ichiran.html#dem
+   国土地理院は、出典と、加工したことを書くよう求めています。
+   加工した物を、国土地理院が作ったように見せることは禁じています。
+
+   標高　Terrain Tiles
+   Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration
+   GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey
+   Terrain Tiles は、上の2行の出典の表示を求めています。
+   GMTED2010 は、データを変えた人に、どう変えたかを書くことも求めています。
+   Terrain Tiles の取得日とアドレスは web/fly/credits.txt の「標高と海の深さ」にあります。
+
+   くわしい出典は SOURCES.md の「長崎の山の形に使った標高と木の高さ」にあります。
+
 
 ■ ここには入れていない部品
 
